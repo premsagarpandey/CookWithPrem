@@ -75,8 +75,10 @@ std::string getMimeType(const std::string& path) {
     if (path.find(".css") != std::string::npos) return "text/css";
     if (path.find(".js") != std::string::npos) return "application/javascript";
     if (path.find(".json") != std::string::npos) return "application/json";
+    if (path.find(".xml") != std::string::npos) return "application/xml";
     if (path.find(".png") != std::string::npos) return "image/png";
     if (path.find(".jpg") != std::string::npos || path.find(".jpeg") != std::string::npos) return "image/jpeg";
+    if (path.find(".webp") != std::string::npos) return "image/webp";
     if (path.find(".svg") != std::string::npos) return "image/svg+xml";
     if (path.find(".gif") != std::string::npos) return "image/gif";
     if (path.find(".ico") != std::string::npos) return "image/x-icon";
@@ -185,6 +187,10 @@ void handleClient(SOCKET clientSocket, const std::string& clientIP) {
         if (cleanPath.find("/api/") == 0) {
             std::string filename = cleanPath.substr(5);
             if (!filename.empty() && filename.back() == '/') filename.pop_back();
+            // Handle case where .json is already part of the requested path
+            if (filename.length() >= 5 && filename.substr(filename.length() - 5) == ".json") {
+                filename = filename.substr(0, filename.length() - 5);
+            }
             responseBody = readFile(filename + ".json");
             contentType = "application/json";
             if (responseBody.empty()) {

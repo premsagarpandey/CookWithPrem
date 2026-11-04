@@ -174,14 +174,15 @@
         document.getElementById("contact-form").addEventListener("submit", function(e) {
             e.preventDefault();
             
-            const name = document.getElementById("name").value;
+            const name = (document.getElementById("name").value || "").trim();
+            const displayName = name || 'there';
             
             const feedback = document.getElementById("form-feedback");
             feedback.style.display = "block";
             feedback.style.backgroundColor = "#edf2ed";
             feedback.style.color = "#276749";
             feedback.style.border = "1px solid #c6f6d5";
-            feedback.textContent = `Thank you, ${name}! Your message has been sent successfully. Prem will respond soon.`;
+            feedback.textContent = `Thank you, ${displayName}! Your message has been sent successfully. Prem will respond soon.`;
             
             // Clear form
             document.getElementById("contact-form").reset();

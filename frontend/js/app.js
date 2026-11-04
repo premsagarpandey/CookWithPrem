@@ -177,6 +177,15 @@ function setupEventListeners() {
             searchQuery = e.target.value.toLowerCase();
             applyFilters();
         });
+
+        // Allow clearing search with Escape key
+        searchInput.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && searchInput.value) {
+                searchInput.value = "";
+                searchQuery = "";
+                applyFilters();
+            }
+        });
     }
 
     // Book Navigation Events
@@ -204,6 +213,7 @@ function setupEventListeners() {
 
         const closeMobileMenu = () => {
             navToggle.classList.remove("open");
+            navToggle.setAttribute("aria-expanded", "false");
             navLinks.classList.remove("open");
             if (backdrop) backdrop.classList.remove("open");
             document.body.classList.remove("nav-open");
@@ -211,6 +221,7 @@ function setupEventListeners() {
 
         const openMobileMenu = () => {
             navToggle.classList.add("open");
+            navToggle.setAttribute("aria-expanded", "true");
             navLinks.classList.add("open");
             if (backdrop) backdrop.classList.add("open");
             document.body.classList.add("nav-open");
@@ -241,6 +252,13 @@ function setupEventListeners() {
             }
         });
 
+        // Close menu on Escape key
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && navToggle.classList.contains("open")) {
+                closeMobileMenu();
+            }
+        });
+
         // Close menu if resized back to desktop breakpoint
         window.addEventListener("resize", () => {
             if (window.innerWidth > 768 && navToggle.classList.contains("open")) {
@@ -248,6 +266,29 @@ function setupEventListeners() {
             }
         }, { passive: true });
     }
+
+    // Browser History (Back / Forward) Navigation Support
+    window.addEventListener("popstate", () => {
+        const urlParams = new URLSearchParams(window.location.search);
+        const cat = urlParams.get('cat');
+        const recipe = urlParams.get('recipe');
+        currentCategory = cat ? cat.toLowerCase() : 'all';
+        
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        filterButtons.forEach(btn => {
+            if (btn.getAttribute("data-category") === currentCategory) {
+                btn.classList.add("active");
+            } else {
+                btn.classList.remove("active");
+            }
+        });
+
+        if (recipe) {
+            loadRecipes(recipe);
+        } else {
+            applyFilters();
+        }
+    });
 
     // Mobile Tabs for Recipe Book
     const tabBtns = document.querySelectorAll(".mobile-tab-btn");
@@ -346,6 +387,14 @@ function renderCategoryButtons() {
     const categoryList = document.getElementById("category-list");
     if (!categoryList) return; // Skip if not on recipes page
     
+    // Ensure currentCategory is valid; if invalid slug was in URL, fallback safely to 'all'
+    if (currentCategory !== 'all') {
+        const catExists = categories.some(cat => cat.slug.toLowerCase() === currentCategory.toLowerCase());
+        if (!catExists) {
+            currentCategory = 'all';
+        }
+    }
+
     categoryList.innerHTML = "";
     
     const categoryIcons = {
@@ -568,18 +617,25 @@ function fuzzyMatchRecipe(recipe, query) {
     const q = query.toLowerCase().trim();
     if (!q) return true;
     
+    // Ingredients text compilation so searching ingredients works as advertised
+    const ingredientsText = (recipe.ingredients || []).map(ing => {
+        if (typeof ing === 'string') return ing;
+        return `${ing.name || ing.title || ''} ${ing.quantity || ing.qty || ''} ${ing.unit || ''}`;
+    }).join(' ');
+
     // Exact substring match first (fastest)
     if (recipe.title && recipe.title.toLowerCase().includes(q)) return true;
     if (recipe.description && recipe.description.toLowerCase().includes(q)) return true;
     if (recipe.tags && recipe.tags.some(tag => tag.toLowerCase().includes(q))) return true;
+    if (ingredientsText && ingredientsText.toLowerCase().includes(q)) return true;
 
-    // Fuzzy word-by-word match
-    const queryWords = q.split(/\s+/).filter(w => w.length > 2);
+    // Fuzzy word-by-word match (allow 2-letter words like tea, om, da, po)
+    const queryWords = q.split(/\s+/).filter(w => w.length >= 2);
     if (queryWords.length === 0) return false;
 
-    // Get all searchable words from recipe
-    const searchableText = `${recipe.title || ''} ${recipe.description || ''} ${(recipe.tags || []).join(' ')}`.toLowerCase();
-    const textWords = searchableText.split(/[^a-z0-9]+/).filter(w => w.length > 2);
+    // Get all searchable words from recipe (title, description, tags, ingredients)
+    const searchableText = `${recipe.title || ''} ${recipe.description || ''} ${(recipe.tags || []).join(' ')} ${ingredientsText}`.toLowerCase();
+    const textWords = searchableText.split(/[^a-z0-9]+/).filter(w => w.length >= 2);
 
     // Every significant word in the query must match at least one word in the recipe closely
     for (const qw of queryWords) {
@@ -597,8 +653,11 @@ function fuzzyMatchRecipe(recipe, query) {
     return true;
 }
 
-// Turn Page (Navigation)
+// Turn Page (Navigation with animation lock and smooth reset)
+let isPageTurning = false;
+
 function turnPage(direction) {
+    if (isPageTurning) return;
     const newIndex = currentRecipeIndex + direction;
     if (newIndex < 0 || newIndex >= filteredRecipes.length) return;
     
@@ -612,6 +671,7 @@ function turnPage(direction) {
         return;
     }
 
+    isPageTurning = true;
     const isNext = direction === 1;
     const currentRecipe = filteredRecipes[currentRecipeIndex];
     const newRecipe = filteredRecipes[newIndex];
@@ -629,15 +689,15 @@ function turnPage(direction) {
     if (isNext) {
         // Turning to the right (next page)
         flipFront.innerHTML = generateRightPageHtml(currentRecipe);
-        flipBack.innerHTML = generateLeftPageHtml(newRecipe);
+        flipBack.innerHTML = generateLeftPageHtml(newRecipe, newIndex);
         // Actual right page updates instantly
         rightPage.innerHTML = generateRightPageHtml(newRecipe);
     } else {
         // Turning to the left (prev page)
-        flipFront.innerHTML = generateLeftPageHtml(currentRecipe);
+        flipFront.innerHTML = generateLeftPageHtml(currentRecipe, currentRecipeIndex);
         flipBack.innerHTML = generateRightPageHtml(newRecipe);
         // Actual left page updates instantly
-        leftPage.innerHTML = generateLeftPageHtml(newRecipe);
+        leftPage.innerHTML = generateLeftPageHtml(newRecipe, newIndex);
     }
     
     flipPage.appendChild(flipFront);
@@ -653,20 +713,24 @@ function turnPage(direction) {
     setTimeout(() => {
         currentRecipeIndex = newIndex;
         if (isNext) {
-            leftPage.innerHTML = generateLeftPageHtml(newRecipe);
+            leftPage.innerHTML = generateLeftPageHtml(newRecipe, newIndex);
         } else {
             rightPage.innerHTML = generateRightPageHtml(newRecipe);
         }
+        leftPage.scrollTop = 0;
+        rightPage.scrollTop = 0;
         flipPage.remove();
         updatePaginationButtons();
+        isPageTurning = false;
     }, 850);
 }
 
 function updatePaginationButtons() {
     const prevBtn = document.getElementById("prev-page");
     const nextBtn = document.getElementById("next-page");
-    if (prevBtn) prevBtn.disabled = currentRecipeIndex === 0;
-    if (nextBtn) nextBtn.disabled = currentRecipeIndex === filteredRecipes.length - 1;
+    const total = filteredRecipes ? filteredRecipes.length : 0;
+    if (prevBtn) prevBtn.disabled = total === 0 || currentRecipeIndex <= 0;
+    if (nextBtn) nextBtn.disabled = total === 0 || currentRecipeIndex >= total - 1;
 }
 
 function resetBookMobileTabs() {
@@ -704,8 +768,10 @@ function renderBookPage() {
 
     const recipe = filteredRecipes[currentRecipeIndex];
     try {
-        leftPage.innerHTML = generateLeftPageHtml(recipe);
+        leftPage.innerHTML = generateLeftPageHtml(recipe, currentRecipeIndex);
         rightPage.innerHTML = generateRightPageHtml(recipe);
+        leftPage.scrollTop = 0;
+        rightPage.scrollTop = 0;
     } catch (renderErr) {
         console.error("Error rendering recipe page:", renderErr);
         leftPage.innerHTML = `<div class="empty-book">Error displaying recipe.</div>`;
@@ -715,7 +781,7 @@ function renderBookPage() {
     resetBookMobileTabs();
 }
 
-function generateLeftPageHtml(recipe) {
+function generateLeftPageHtml(recipe, index) {
     if (!recipe) return '';
     const ingredientsHtml = (recipe.ingredients || []).map(ing => {
         if (typeof ing === 'string') {
@@ -730,11 +796,12 @@ function generateLeftPageHtml(recipe) {
     const prepVal = typeof recipe.prepTime === 'number' ? `${recipe.prepTime}m` : (recipe.prepTime || 'N/A');
     const cookVal = typeof recipe.cookTime === 'number' ? `${recipe.cookTime}m` : (recipe.cookTime || 'N/A');
     const isVegLabel = recipe.isVeg === false ? 'Non-Veg 🍗' : 'Veg 🌱';
+    const pageIndexDisplay = (typeof index === 'number' ? index : currentRecipeIndex) + 1;
 
     return `
         <div class="book-recipe-header">
             <h2 class="book-recipe-title">${escapeHTML(recipe.title || 'Untitled')}</h2>
-            <span class="recipe-index-indicator">${currentRecipeIndex + 1} / ${filteredRecipes.length}</span>
+            <span class="recipe-index-indicator">${pageIndexDisplay} / ${filteredRecipes.length}</span>
         </div>
         <div class="book-recipe-badges">
             <span class="detail-badge">${escapeHTML(recipe.category || 'General')}</span>
@@ -1328,7 +1395,7 @@ function initThreeJSCookingScene() {
     }
 
     window.addEventListener('resize', () => {
-        if (!container) return;
+        if (!container || container.clientWidth === 0 || container.clientHeight === 0) return;
         camera.aspect = container.clientWidth / container.clientHeight;
         camera.updateProjectionMatrix();
         renderer.setSize(container.clientWidth, container.clientHeight);

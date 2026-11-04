@@ -41,7 +41,8 @@
 
     // 3. Console Scrubber & Anti-Tamper Notice
     const noop = function () {};
-    const originalClear = console.clear;
+    const originalClear = (typeof console !== 'undefined' && console.clear) ? console.clear.bind(console) : null;
+    const originalWarn = (typeof console !== 'undefined' && console.warn) ? console.warn.bind(console) : null;
 
     function scrubConsole() {
         if (typeof console !== 'undefined') {
@@ -62,13 +63,16 @@
     let devtoolsOpen = false;
 
     function detectDevTools() {
+        if (typeof window === 'undefined' || !window.outerWidth || !window.innerWidth) return;
         const widthThreshold = window.outerWidth - window.innerWidth > 160;
         const heightThreshold = window.outerHeight - window.innerHeight > 160;
 
         if ((widthThreshold || heightThreshold) && !devtoolsOpen) {
             devtoolsOpen = true;
             if (originalClear) originalClear();
-            console.warn('%c⚠️ SECURITY NOTICE: Source Code & DevTools Inspection Restricted on CookWithPrem.', 'color: #e74c3c; font-size: 16px; font-weight: bold;');
+            if (originalWarn) {
+                originalWarn('%c⚠️ SECURITY NOTICE: Source Code & DevTools Inspection Restricted on CookWithPrem.', 'color: #e74c3c; font-size: 16px; font-weight: bold;');
+            }
         } else if (!widthThreshold && !heightThreshold) {
             devtoolsOpen = false;
         }
