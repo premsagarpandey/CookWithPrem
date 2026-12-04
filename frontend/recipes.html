@@ -8,12 +8,13 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <link rel="manifest" href="manifest.json">
-    <title>Digital Recipe Book — CookWithPrem | Paneer, Chai, Biryani, Khana Kaise Banaye</title>
-    <meta name="description" content="Browse CookWithPrem (Cook With Prem / coock with prem) Digital Recipe Book: Step-by-step instructions on Paneer kaise banaye, Chai kaise banaye, Khana kaise banaye, Biryani, Samosa by Prem Sagar Pandey.">
-    <meta name="keywords" content="CookWithPrem, Cook With Prem, coock with prem, coockwithprem, CookWithPrem Recipes, Recipe Book, Digital Recipe Book, Paneer kaise banaye, Chai kaise banaye, Khana kaise banaye, Samosa recipe, Biryani recipe, Indian recipes step by step">
+    <title>Digital Recipe Book (88 Recipes) — CookWithPrem | Cook With Prem</title>
+    <meta name="description" content="Browse all 88 step-by-step recipes in the CookWithPrem (Cook With Prem) Digital Recipe Book by Prem Sagar Pandey: Paneer Butter Masala, Biryani, Masala Chai, Samosa, Poha, Indo-Chinese, and student meals.">
+    <meta name="keywords" content="CookWithPrem, Cook With Prem, CookWithPrem Recipes, Digital Recipe Book, Paneer Butter Masala recipe, Chai kaise banaye, Khana kaise banaye, Samosa recipe, Veg Biryani recipe, Easy Indian recipes for beginners, Student recipes">
     <meta name="author" content="Prem Sagar Pandey">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://cook-with-prem.vercel.app/recipes">
+    <link rel="alternate" type="text/plain" title="CookWithPrem LLMs Context" href="https://cook-with-prem.vercel.app/llms.txt">
     <meta name="google-site-verification" content="google34f11aa0dbe2f8c0" />
     <!-- Favicon / Browser Tab Logo Icon -->
     <link rel="icon" type="image/svg+xml" href="images/logo.svg">
@@ -21,28 +22,591 @@
     <link rel="apple-touch-icon" href="images/logo.svg">
 
     <!-- Open Graph / Social Media Sharing -->
+    <meta property="og:site_name" content="CookWithPrem">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Digital Recipe Book — CookWithPrem">
-    <meta property="og:description" content="Browse CookWithPrem Digital Recipe Book: Step-by-step instructions on Paneer kaise banaye, Chai kaise banaye, Biryani, Samosa by Prem Sagar Pandey.">
+    <meta property="og:title" content="Digital Recipe Book (88 Recipes) — CookWithPrem">
+    <meta property="og:description" content="Browse CookWithPrem Digital Recipe Book: 88 step-by-step recipes including Paneer Butter Masala, Masala Chai, Biryani, and Samosa by Prem Sagar Pandey.">
     <meta property="og:url" content="https://cook-with-prem.vercel.app/recipes">
     <meta property="og:image" content="https://cook-with-prem.vercel.app/images/samosa.png">
 
     <!-- Twitter Card Meta -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Digital Recipe Book — CookWithPrem">
-    <meta name="twitter:description" content="Step-by-step easy Indian cooking recipes for students & beginners.">
+    <meta name="twitter:description" content="88 step-by-step easy Indian cooking recipes for students & beginners.">
     <meta name="twitter:image" content="https://cook-with-prem.vercel.app/images/samosa.png">
 
     <!-- Schema.org Structured Data -->
+    <!-- RECIPE_ITEMLIST_JSONLD_START -->
     <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "CollectionPage",
-      "name": "CookWithPrem Recipes",
+      "@id": "https://cook-with-prem.vercel.app/recipes",
+      "name": "CookWithPrem Digital Recipe Book — All 88 Recipes",
       "url": "https://cook-with-prem.vercel.app/recipes",
-      "description": "Step-by-step digital recipe book collection for beginners and students by Prem Sagar Pandey."
+      "description": "Browse all 88 beginner-friendly Indian and global recipes across 7 categories on CookWithPrem by Prem Sagar Pandey.",
+      "isPartOf": {
+        "@id": "https://cook-with-prem.vercel.app/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cook-with-prem.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Recipes",
+          "item": "https://cook-with-prem.vercel.app/recipes"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "CookWithPrem Complete Recipe Catalog",
+      "numberOfItems": 88,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Classic Truffle Pasta",
+          "url": "https://cook-with-prem.vercel.app/recipe/classic-truffle-pasta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dal Makhani",
+          "url": "https://cook-with-prem.vercel.app/recipe/dal-makhani"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Paneer Butter Masala",
+          "url": "https://cook-with-prem.vercel.app/recipe/paneer-butter-masala"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Shahi Paneer",
+          "url": "https://cook-with-prem.vercel.app/recipe/shahi-paneer"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Kadai Paneer",
+          "url": "https://cook-with-prem.vercel.app/recipe/kadai-paneer"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Palak Paneer",
+          "url": "https://cook-with-prem.vercel.app/recipe/palak-paneer"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Matar Paneer",
+          "url": "https://cook-with-prem.vercel.app/recipe/matar-paneer"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Paneer Tikka",
+          "url": "https://cook-with-prem.vercel.app/recipe/paneer-tikka"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Chilli Paneer",
+          "url": "https://cook-with-prem.vercel.app/recipe/chilli-paneer"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Malai Kofta",
+          "url": "https://cook-with-prem.vercel.app/recipe/malai-kofta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Restaurant Style Dal Tadka",
+          "url": "https://cook-with-prem.vercel.app/recipe/dal-tadka"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Aloo Gobi",
+          "url": "https://cook-with-prem.vercel.app/recipe/aloo-gobi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Jeera Aloo",
+          "url": "https://cook-with-prem.vercel.app/recipe/jeera-aloo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "Kashmiri Dum Aloo",
+          "url": "https://cook-with-prem.vercel.app/recipe/dum-aloo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Bhindi Masala",
+          "url": "https://cook-with-prem.vercel.app/recipe/bhindi-masala"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "Baingan Bharta",
+          "url": "https://cook-with-prem.vercel.app/recipe/baingan-bharta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "Mix Veg Sabzi",
+          "url": "https://cook-with-prem.vercel.app/recipe/mix-veg"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "Veg Kolhapuri",
+          "url": "https://cook-with-prem.vercel.app/recipe/veg-kolhapuri"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "Veg Jalfrezi",
+          "url": "https://cook-with-prem.vercel.app/recipe/veg-jalfrezi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "Lauki Ki Sabzi",
+          "url": "https://cook-with-prem.vercel.app/recipe/lauki-ki-sabzi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "Tinda Masala Sabzi",
+          "url": "https://cook-with-prem.vercel.app/recipe/tinda-sabzi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "Hyderabadi Veg Biryani",
+          "url": "https://cook-with-prem.vercel.app/recipe/veg-biryani"
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "name": "Veg Pulao",
+          "url": "https://cook-with-prem.vercel.app/recipe/veg-pulao"
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "name": "Jeera Rice",
+          "url": "https://cook-with-prem.vercel.app/recipe/jeera-rice"
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "name": "Veg Fried Rice",
+          "url": "https://cook-with-prem.vercel.app/recipe/fried-rice"
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "name": "South Indian Lemon Rice",
+          "url": "https://cook-with-prem.vercel.app/recipe/lemon-rice"
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "name": "Curd Rice",
+          "url": "https://cook-with-prem.vercel.app/recipe/curd-rice"
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "name": "Coconut Rice",
+          "url": "https://cook-with-prem.vercel.app/recipe/coconut-rice"
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "name": "Tomato Rice (Thakkali Sadam)",
+          "url": "https://cook-with-prem.vercel.app/recipe/tomato-rice"
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "name": "Moong Dal Khichdi",
+          "url": "https://cook-with-prem.vercel.app/recipe/khichdi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 31,
+          "name": "Masala Rice",
+          "url": "https://cook-with-prem.vercel.app/recipe/masala-rice"
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "name": "Indori Kanda Poha",
+          "url": "https://cook-with-prem.vercel.app/recipe/poha"
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "name": "Suji Upma",
+          "url": "https://cook-with-prem.vercel.app/recipe/upma"
+        },
+        {
+          "@type": "ListItem",
+          "position": 34,
+          "name": "Punjabi Aloo Paratha",
+          "url": "https://cook-with-prem.vercel.app/recipe/aloo-paratha"
+        },
+        {
+          "@type": "ListItem",
+          "position": 35,
+          "name": "Paneer Paratha",
+          "url": "https://cook-with-prem.vercel.app/recipe/paneer-paratha"
+        },
+        {
+          "@type": "ListItem",
+          "position": 36,
+          "name": "Gobhi Paratha",
+          "url": "https://cook-with-prem.vercel.app/recipe/gobhi-paratha"
+        },
+        {
+          "@type": "ListItem",
+          "position": 37,
+          "name": "Mooli Paratha",
+          "url": "https://cook-with-prem.vercel.app/recipe/mooli-paratha"
+        },
+        {
+          "@type": "ListItem",
+          "position": 38,
+          "name": "Besan Chilla",
+          "url": "https://cook-with-prem.vercel.app/recipe/besan-chilla"
+        },
+        {
+          "@type": "ListItem",
+          "position": 39,
+          "name": "Moong Dal Chilla",
+          "url": "https://cook-with-prem.vercel.app/recipe/moong-dal-chilla"
+        },
+        {
+          "@type": "ListItem",
+          "position": 40,
+          "name": "Soft Steamed Idli",
+          "url": "https://cook-with-prem.vercel.app/recipe/idli"
+        },
+        {
+          "@type": "ListItem",
+          "position": 41,
+          "name": "Crispy Masala Dosa",
+          "url": "https://cook-with-prem.vercel.app/recipe/dosa"
+        },
+        {
+          "@type": "ListItem",
+          "position": 42,
+          "name": "Punjabi Samosa",
+          "url": "https://cook-with-prem.vercel.app/recipe/samosa"
+        },
+        {
+          "@type": "ListItem",
+          "position": 43,
+          "name": "Khasta Kachori",
+          "url": "https://cook-with-prem.vercel.app/recipe/kachori"
+        },
+        {
+          "@type": "ListItem",
+          "position": 44,
+          "name": "Bread Pakora",
+          "url": "https://cook-with-prem.vercel.app/recipe/bread-pakora"
+        },
+        {
+          "@type": "ListItem",
+          "position": 45,
+          "name": "Crispy Onion Pakoda",
+          "url": "https://cook-with-prem.vercel.app/recipe/onion-pakoda"
+        },
+        {
+          "@type": "ListItem",
+          "position": 46,
+          "name": "Aloo Tikki",
+          "url": "https://cook-with-prem.vercel.app/recipe/aloo-tikki"
+        },
+        {
+          "@type": "ListItem",
+          "position": 47,
+          "name": "Crispy Veg Cutlet",
+          "url": "https://cook-with-prem.vercel.app/recipe/veg-cutlet"
+        },
+        {
+          "@type": "ListItem",
+          "position": 48,
+          "name": "Veg Spring Roll",
+          "url": "https://cook-with-prem.vercel.app/recipe/spring-roll"
+        },
+        {
+          "@type": "ListItem",
+          "position": 49,
+          "name": "Veg Steamed Momos",
+          "url": "https://cook-with-prem.vercel.app/recipe/veg-momos"
+        },
+        {
+          "@type": "ListItem",
+          "position": 50,
+          "name": "Dahi Vada",
+          "url": "https://cook-with-prem.vercel.app/recipe/dahi-vada"
+        },
+        {
+          "@type": "ListItem",
+          "position": 51,
+          "name": "Mumbai Pav Bhaji",
+          "url": "https://cook-with-prem.vercel.app/recipe/pav-bhaji"
+        },
+        {
+          "@type": "ListItem",
+          "position": 52,
+          "name": "Street Style Veg Noodles",
+          "url": "https://cook-with-prem.vercel.app/recipe/veg-noodles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 53,
+          "name": "Veg Hakka Noodles",
+          "url": "https://cook-with-prem.vercel.app/recipe/hakka-noodles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 54,
+          "name": "Schezwan Noodles",
+          "url": "https://cook-with-prem.vercel.app/recipe/schezwan-noodles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 55,
+          "name": "Veg Manchurian Gravy",
+          "url": "https://cook-with-prem.vercel.app/recipe/veg-manchurian"
+        },
+        {
+          "@type": "ListItem",
+          "position": 56,
+          "name": "Chilli Potato",
+          "url": "https://cook-with-prem.vercel.app/recipe/chilli-potato"
+        },
+        {
+          "@type": "ListItem",
+          "position": 57,
+          "name": "Honey Chilli Potato",
+          "url": "https://cook-with-prem.vercel.app/recipe/honey-chilli-potato"
+        },
+        {
+          "@type": "ListItem",
+          "position": 58,
+          "name": "Classic Veg Fried Rice",
+          "url": "https://cook-with-prem.vercel.app/recipe/veg-fried-rice-chinese"
+        },
+        {
+          "@type": "ListItem",
+          "position": 59,
+          "name": "Gobi Manchurian",
+          "url": "https://cook-with-prem.vercel.app/recipe/gobi-manchurian"
+        },
+        {
+          "@type": "ListItem",
+          "position": 60,
+          "name": "Crispy Corn",
+          "url": "https://cook-with-prem.vercel.app/recipe/crispy-corn"
+        },
+        {
+          "@type": "ListItem",
+          "position": 61,
+          "name": "Indo-Chinese Spring Rolls",
+          "url": "https://cook-with-prem.vercel.app/recipe/veg-spring-rolls-chinese"
+        },
+        {
+          "@type": "ListItem",
+          "position": 62,
+          "name": "Gulab Jamun",
+          "url": "https://cook-with-prem.vercel.app/recipe/gulab-jamun"
+        },
+        {
+          "@type": "ListItem",
+          "position": 63,
+          "name": "Rasmalai",
+          "url": "https://cook-with-prem.vercel.app/recipe/rasmalai"
+        },
+        {
+          "@type": "ListItem",
+          "position": 64,
+          "name": "Bengali Rasgulla",
+          "url": "https://cook-with-prem.vercel.app/recipe/rasgulla"
+        },
+        {
+          "@type": "ListItem",
+          "position": 65,
+          "name": "Gajar Ka Halwa",
+          "url": "https://cook-with-prem.vercel.app/recipe/gajar-ka-halwa"
+        },
+        {
+          "@type": "ListItem",
+          "position": 66,
+          "name": "Suji Ka Halwa",
+          "url": "https://cook-with-prem.vercel.app/recipe/suji-halwa"
+        },
+        {
+          "@type": "ListItem",
+          "position": 67,
+          "name": "Traditional Rice Kheer",
+          "url": "https://cook-with-prem.vercel.app/recipe/kheer"
+        },
+        {
+          "@type": "ListItem",
+          "position": 68,
+          "name": "Chawal Ki Kheer",
+          "url": "https://cook-with-prem.vercel.app/recipe/rice-kheer"
+        },
+        {
+          "@type": "ListItem",
+          "position": 69,
+          "name": "Instant Jalebi",
+          "url": "https://cook-with-prem.vercel.app/recipe/jalebi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 70,
+          "name": "Lachha Rabri",
+          "url": "https://cook-with-prem.vercel.app/recipe/rabri"
+        },
+        {
+          "@type": "ListItem",
+          "position": 71,
+          "name": "Moong Dal Halwa",
+          "url": "https://cook-with-prem.vercel.app/recipe/moong-dal-halwa"
+        },
+        {
+          "@type": "ListItem",
+          "position": 72,
+          "name": "Mango Shake",
+          "url": "https://cook-with-prem.vercel.app/recipe/mango-shake"
+        },
+        {
+          "@type": "ListItem",
+          "position": 73,
+          "name": "Banana Milkshake",
+          "url": "https://cook-with-prem.vercel.app/recipe/banana-shake"
+        },
+        {
+          "@type": "ListItem",
+          "position": 74,
+          "name": "Cafe Style Cold Coffee",
+          "url": "https://cook-with-prem.vercel.app/recipe/cold-coffee"
+        },
+        {
+          "@type": "ListItem",
+          "position": 75,
+          "name": "Sweet Punjabi Lassi",
+          "url": "https://cook-with-prem.vercel.app/recipe/lassi"
+        },
+        {
+          "@type": "ListItem",
+          "position": 76,
+          "name": "Honey Lemon Green Tea",
+          "url": "https://cook-with-prem.vercel.app/recipe/green-tea"
+        },
+        {
+          "@type": "ListItem",
+          "position": 77,
+          "name": "Fresh Lemon Juice (Shikanji)",
+          "url": "https://cook-with-prem.vercel.app/recipe/lemon-juice"
+        },
+        {
+          "@type": "ListItem",
+          "position": 78,
+          "name": "Fresh Watermelon Juice",
+          "url": "https://cook-with-prem.vercel.app/recipe/watermelon-juice"
+        },
+        {
+          "@type": "ListItem",
+          "position": 79,
+          "name": "Kesar Badam Milk",
+          "url": "https://cook-with-prem.vercel.app/recipe/badam-milk"
+        },
+        {
+          "@type": "ListItem",
+          "position": 80,
+          "name": "Rich Hot Chocolate",
+          "url": "https://cook-with-prem.vercel.app/recipe/hot-chocolate"
+        },
+        {
+          "@type": "ListItem",
+          "position": 81,
+          "name": "Masala Chai",
+          "url": "https://cook-with-prem.vercel.app/recipe/masala-chai"
+        },
+        {
+          "@type": "ListItem",
+          "position": 82,
+          "name": "South Indian Filter Coffee",
+          "url": "https://cook-with-prem.vercel.app/recipe/filter-coffee"
+        },
+        {
+          "@type": "ListItem",
+          "position": 83,
+          "name": "Amritsari Chole Bhature",
+          "url": "https://cook-with-prem.vercel.app/recipe/chole-bhature"
+        },
+        {
+          "@type": "ListItem",
+          "position": 84,
+          "name": "Royal Kashmiri Pulao",
+          "url": "https://cook-with-prem.vercel.app/recipe/kashmiri-pulao"
+        },
+        {
+          "@type": "ListItem",
+          "position": 85,
+          "name": "Khaman Dhokla",
+          "url": "https://cook-with-prem.vercel.app/recipe/khaman-dhokla"
+        },
+        {
+          "@type": "ListItem",
+          "position": 86,
+          "name": "Mumbai Sev Puri",
+          "url": "https://cook-with-prem.vercel.app/recipe/sev-puri"
+        },
+        {
+          "@type": "ListItem",
+          "position": 87,
+          "name": "Premium Kaju Katli",
+          "url": "https://cook-with-prem.vercel.app/recipe/kaju-katli"
+        },
+        {
+          "@type": "ListItem",
+          "position": 88,
+          "name": "Schezwan Fried Rice",
+          "url": "https://cook-with-prem.vercel.app/recipe/schezwan-fried-rice"
+        }
+      ]
     }
+  ]
+}
     </script>
+    <!-- RECIPE_ITEMLIST_JSONLD_END -->
 
     <script src="js/security.js"></script>
     <link rel="stylesheet" href="css/style.css">
@@ -110,7 +674,7 @@
                 <div class="book-spread" id="book-spread">
                     <!-- Left Page -->
                     <div class="book-page left-page" id="book-left">
-                        <div class="loading-state">Loading recipe...</div>
+                        <div class="loading-state">CookWithPrem Recipe Book — 88 Beginner-Friendly Recipes. Select a dish below or wait for the interactive book...</div>
                     </div>
                     
                     <!-- Book Spine (Binding) -->
@@ -118,7 +682,7 @@
                     
                     <!-- Right Page -->
                     <div class="book-page right-page" id="book-right">
-                        <div class="loading-state">Please wait...</div>
+                        <div class="loading-state">Step-by-step ingredients, prep times, and instructions by Prem Sagar Pandey.</div>
                     </div>
                 </div>
             </div>
@@ -129,6 +693,937 @@
                 <button id="next-page" class="book-nav-btn">Next &rarr;</button>
             </div>
         </div>
+
+        <!-- STATIC_RECIPE_DIRECTORY_START -->
+        <!-- Complete Crawlable Recipe Directory (All 88 Recipes) -->
+        <section class="recipe-directory-section" id="all-recipes-directory" aria-label="Complete Recipe Directory">
+            <div class="directory-header">
+                <h2>Complete CookWithPrem Recipe Index (88 Dishes)</h2>
+                <p>Explore every step-by-step recipe with complete ingredients, cooking times, nutrition facts, and printable guides.</p>
+            </div>
+            <div class="directory-category-block" id="dir-breakfast">
+                <h3 class="directory-category-title">Breakfast <span>11 Recipes</span></h3>
+                <div class="directory-grid">
+                    <a href="/recipe/poha" class="directory-card">
+                        <div>
+                            <h4>Indori Kanda Poha</h4>
+                            <p>Fluffy flattened rice roasted with mustard seeds, green chilies, onions, potatoes, and peanuts.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 20 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/upma" class="directory-card">
+                        <div>
+                            <h4>Suji Upma</h4>
+                            <p>Savory South Indian breakfast pudding made from roasted semolina cooked with vegetables and spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 20 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/aloo-paratha" class="directory-card">
+                        <div>
+                            <h4>Punjabi Aloo Paratha</h4>
+                            <p>Whole wheat flatbread stuffed with a spicy, delicious mashed potato filling.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/paneer-paratha" class="directory-card">
+                        <div>
+                            <h4>Paneer Paratha</h4>
+                            <p>Delectable whole wheat flatbread stuffed with spiced grated paneer and herbs.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/gobhi-paratha" class="directory-card">
+                        <div>
+                            <h4>Gobhi Paratha</h4>
+                            <p>Punjabi breakfast flatbread stuffed with finely grated spiced cauliflower.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/mooli-paratha" class="directory-card">
+                        <div>
+                            <h4>Mooli Paratha</h4>
+                            <p>Nutritious whole wheat paratha stuffed with grated spiced white radish.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/besan-chilla" class="directory-card">
+                        <div>
+                            <h4>Besan Chilla</h4>
+                            <p>Quick savory gram flour pancakes loaded with chopped onions, tomatoes, and spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 15 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/moong-dal-chilla" class="directory-card">
+                        <div>
+                            <h4>Moong Dal Chilla</h4>
+                            <p>Healthy and protein-rich breakfast pancakes made with soaked green or yellow moong dal.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 22 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/idli" class="directory-card">
+                        <div>
+                            <h4>Soft Steamed Idli</h4>
+                            <p>Fluffy and spongy South Indian steamed rice cakes made from fermented rice-lentil batter.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 17 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/dosa" class="directory-card">
+                        <div>
+                            <h4>Crispy Masala Dosa</h4>
+                            <p>Thin, crispy fermented rice and lentil crepe stuffed with a dry spiced potato bhaji.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 20 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/khaman-dhokla" class="directory-card">
+                        <div>
+                            <h4>Khaman Dhokla</h4>
+                            <p>Soft, spongy, and juicy steamed gram flour cakes topped with a sweet and tangy tempering of mustard seeds, green chilies, and curry leaves.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="directory-category-block" id="dir-lunch-mains">
+                <h3 class="directory-category-title">Lunch &amp; Mains <span>22 Recipes</span></h3>
+                <div class="directory-grid">
+                    <a href="/recipe/classic-truffle-pasta" class="directory-card">
+                        <div>
+                            <h4>Classic Truffle Pasta</h4>
+                            <p>A rich, creamy, and earthy delight that is surprisingly simple to make. Perfect for a cozy dinner.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 25 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/dal-makhani" class="directory-card">
+                        <div>
+                            <h4>Dal Makhani</h4>
+                            <p>A classic North Indian dish made with whole black lentils and red kidney beans, slow-cooked with butter and cream.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 55 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/paneer-butter-masala" class="directory-card">
+                        <div>
+                            <h4>Paneer Butter Masala</h4>
+                            <p>A rich, creamy, and mildly sweet restaurant-style North Indian paneer curry.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/shahi-paneer" class="directory-card">
+                        <div>
+                            <h4>Shahi Paneer</h4>
+                            <p>Royal North Indian curry prepared with paneer in a thick, fragrant gravy of almonds, cashews, and yogurt.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 40 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/kadai-paneer" class="directory-card">
+                        <div>
+                            <h4>Kadai Paneer</h4>
+                            <p>Spicy and vibrant paneer dish cooked with freshly ground kadai spices, onions, and bell peppers.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/palak-paneer" class="directory-card">
+                        <div>
+                            <h4>Palak Paneer</h4>
+                            <p>Classic healthy paneer dish simmered in a smooth, spiced spinach gravy.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/matar-paneer" class="directory-card">
+                        <div>
+                            <h4>Matar Paneer</h4>
+                            <p>Simple home-style Punjabi curry made with green peas and paneer cubes in a spiced tomato gravy.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/paneer-tikka" class="directory-card">
+                        <div>
+                            <h4>Paneer Tikka</h4>
+                            <p>Marinated paneer skewers baked or grilled with onions and bell peppers in a tandoori masala blend.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/chilli-paneer" class="directory-card">
+                        <div>
+                            <h4>Chilli Paneer</h4>
+                            <p>Popular Indo-Chinese appetizer made with crispy batter-coated paneer tossed in sweet, sour, and spicy chilli sauce.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/malai-kofta" class="directory-card">
+                        <div>
+                            <h4>Malai Kofta</h4>
+                            <p>Crispy paneer-potato dumplings (koftas) served in a rich, creamy onion-tomato cashew gravy.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 50 mins &bull; Hard</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/dal-tadka" class="directory-card">
+                        <div>
+                            <h4>Restaurant Style Dal Tadka</h4>
+                            <p>Yellow lentils cooked with turmeric and salt, then tempered with a spicy ghee-aromatic tadka.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/aloo-gobi" class="directory-card">
+                        <div>
+                            <h4>Aloo Gobi</h4>
+                            <p>Classic dry Indian curry made with potatoes and cauliflower florets sautéed with spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/jeera-aloo" class="directory-card">
+                        <div>
+                            <h4>Jeera Aloo</h4>
+                            <p>Super simple and quick dry potato recipe tossed with cumin seeds and mild spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 15 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/dum-aloo" class="directory-card">
+                        <div>
+                            <h4>Kashmiri Dum Aloo</h4>
+                            <p>Baby potatoes deep-fried and slow-cooked in a spicy curd-based gravy infused with fennel and ginger.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 45 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/bhindi-masala" class="directory-card">
+                        <div>
+                            <h4>Bhindi Masala</h4>
+                            <p>Okra (ladyfinger) stir-fried with onions, tomatoes, and everyday spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 25 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/baingan-bharta" class="directory-card">
+                        <div>
+                            <h4>Baingan Bharta</h4>
+                            <p>Smoky fire-roasted eggplant mashed and cooked with onions, tomatoes, ginger, and spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/mix-veg" class="directory-card">
+                        <div>
+                            <h4>Mix Veg Sabzi</h4>
+                            <p>Dry restaurant-style curry containing mixed vegetables like carrots, beans, peas, and cauliflower.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/veg-kolhapuri" class="directory-card">
+                        <div>
+                            <h4>Veg Kolhapuri</h4>
+                            <p>Vibrant and super spicy mixed vegetable curry hailing from Kolhapur, Maharashtra.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 40 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/veg-jalfrezi" class="directory-card">
+                        <div>
+                            <h4>Veg Jalfrezi</h4>
+                            <p>Semi-dry tangy curry containing stir-fried veggies cooked in tomato paste and vinegar.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 25 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/lauki-ki-sabzi" class="directory-card">
+                        <div>
+                            <h4>Lauki Ki Sabzi</h4>
+                            <p>Simple, light, and healthy everyday bottle gourd curry cooked with minimal spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 25 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/tinda-sabzi" class="directory-card">
+                        <div>
+                            <h4>Tinda Masala Sabzi</h4>
+                            <p>Apple gourd (tinda) cooked in a homestyle onion-tomato gravy with basic spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 28 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/chole-bhature" class="directory-card">
+                        <div>
+                            <h4>Amritsari Chole Bhature</h4>
+                            <p>Classic Punjabi style spicy chickpea curry (Chole) served with fluffy, deep-fried leavened bread (Bhature).</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 60 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="directory-category-block" id="dir-rice-dishes">
+                <h3 class="directory-category-title">Rice Dishes <span>11 Recipes</span></h3>
+                <div class="directory-grid">
+                    <a href="/recipe/veg-biryani" class="directory-card">
+                        <div>
+                            <h4>Hyderabadi Veg Biryani</h4>
+                            <p>Aromatic basmati rice cooked layered with spiced mixed vegetables, saffron, and fresh herbs in dum style.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 55 mins &bull; Hard</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/veg-pulao" class="directory-card">
+                        <div>
+                            <h4>Veg Pulao</h4>
+                            <p>One-pot spiced pilaf cooked with long grain rice, mixed vegetables, and simple spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/jeera-rice" class="directory-card">
+                        <div>
+                            <h4>Jeera Rice</h4>
+                            <p>Fluffy basmati rice tempered with cumin seeds and aromatic whole spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 25 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/fried-rice" class="directory-card">
+                        <div>
+                            <h4>Veg Fried Rice</h4>
+                            <p>Indo-Chinese recipe of stir-fried pre-cooked rice with chopped vegetables and soy sauce.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 25 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/lemon-rice" class="directory-card">
+                        <div>
+                            <h4>South Indian Lemon Rice</h4>
+                            <p>Tangy and nutty rice tempered with mustard seeds, curry leaves, peanuts, and fresh lemon juice.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 15 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/curd-rice" class="directory-card">
+                        <div>
+                            <h4>Curd Rice</h4>
+                            <p>Classic soothing South Indian recipe of soft cooked rice mashed with yogurt and seasoned with spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 10 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/coconut-rice" class="directory-card">
+                        <div>
+                            <h4>Coconut Rice</h4>
+                            <p>South Indian style rice dish prepared by cooking basmati rice with freshly grated coconut and tempered spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 17 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/tomato-rice" class="directory-card">
+                        <div>
+                            <h4>Tomato Rice (Thakkali Sadam)</h4>
+                            <p>Spicy and tangy South Indian style tomato pilaf seasoned with garlic and whole spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/khichdi" class="directory-card">
+                        <div>
+                            <h4>Moong Dal Khichdi</h4>
+                            <p>Comforting, wholesome one-pot meal prepared with rice, split green gram (moong dal), and mild spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 20 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/masala-rice" class="directory-card">
+                        <div>
+                            <h4>Masala Rice</h4>
+                            <p>A spicy, delicious way to use leftover rice by stir-frying it with onions, tomatoes, and garam masala.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 15 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/kashmiri-pulao" class="directory-card">
+                        <div>
+                            <h4>Royal Kashmiri Pulao</h4>
+                            <p>A premium, mild, sweet, and aromatic Kashmiri rice dish loaded with dried fruits, nuts, fresh fruits like pomegranate, and saffron-infused milk.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="directory-category-block" id="dir-snacks">
+                <h3 class="directory-category-title">Snacks <span>11 Recipes</span></h3>
+                <div class="directory-grid">
+                    <a href="/recipe/samosa" class="directory-card">
+                        <div>
+                            <h4>Punjabi Samosa</h4>
+                            <p>Crispy fried pastry triangles filled with dry spiced potatoes and green peas.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 40 mins &bull; Hard</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/kachori" class="directory-card">
+                        <div>
+                            <h4>Khasta Kachori</h4>
+                            <p>Crispy, flaky fried pastry stuffed with a spiced lentil or moong dal filling.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 45 mins &bull; Hard</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/bread-pakora" class="directory-card">
+                        <div>
+                            <h4>Bread Pakora</h4>
+                            <p>Popular street food made with bread slices stuffed with potato filling, dipped in chickpea batter, and deep fried.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 22 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/onion-pakoda" class="directory-card">
+                        <div>
+                            <h4>Crispy Onion Pakoda</h4>
+                            <p>Classic Indian tea-time fritters made with sliced onions, gram flour, and green herbs.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 15 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/aloo-tikki" class="directory-card">
+                        <div>
+                            <h4>Aloo Tikki</h4>
+                            <p>Crispy spiced potato patties served with curd, sweet tamarind chutney, and green herb chutney.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 25 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/veg-cutlet" class="directory-card">
+                        <div>
+                            <h4>Crispy Veg Cutlet</h4>
+                            <p>Deep-fried or pan-fried crispy patties containing mashed mixed vegetables coated in breadcrumbs.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/spring-roll" class="directory-card">
+                        <div>
+                            <h4>Veg Spring Roll</h4>
+                            <p>Crispy fried wrappers stuffed with seasoned stir-fried vegetables and noodles.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/veg-momos" class="directory-card">
+                        <div>
+                            <h4>Veg Steamed Momos</h4>
+                            <p>Popular Tibetan dumplings stuffed with sautéed finely chopped cabbage and onions, steamed to perfection.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 37 mins &bull; Hard</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/dahi-vada" class="directory-card">
+                        <div>
+                            <h4>Dahi Vada</h4>
+                            <p>Soft lentil fritters soaked in sweet creamy yogurt and drizzled with dry roasted cumin, red chili, and sweet chutneys.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Hard</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/pav-bhaji" class="directory-card">
+                        <div>
+                            <h4>Mumbai Pav Bhaji</h4>
+                            <p>Thick vegetable curry (bhaji) cooked with a special spice blend and served with soft butter-toasted buns (pav).</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 40 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/sev-puri" class="directory-card">
+                        <div>
+                            <h4>Mumbai Sev Puri</h4>
+                            <p>Popular Mumbai street food made of flat-toasted puris loaded with potatoes, onions, three signature chutneys (sweet, spicy, garlic), and topped with fine sev.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 25 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="directory-category-block" id="dir-indo-chinese">
+                <h3 class="directory-category-title">Indo-Chinese <span>11 Recipes</span></h3>
+                <div class="directory-grid">
+                    <a href="/recipe/veg-noodles" class="directory-card">
+                        <div>
+                            <h4>Street Style Veg Noodles</h4>
+                            <p>Stir-fried noodles tossed with cabbage, carrots, bell peppers, soy sauce, and white pepper.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 20 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/hakka-noodles" class="directory-card">
+                        <div>
+                            <h4>Veg Hakka Noodles</h4>
+                            <p>Chinese-style thin noodles tossed with crunchy sliced vegetables and mild seasoning.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 20 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/schezwan-noodles" class="directory-card">
+                        <div>
+                            <h4>Schezwan Noodles</h4>
+                            <p>Fiery, spicy stir-fried noodles tossed with red Schezwan sauce, garlic, and crisp veggies.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 22 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/veg-manchurian" class="directory-card">
+                        <div>
+                            <h4>Veg Manchurian Gravy</h4>
+                            <p>Fried vegetable balls tossed in a tangy, sweet, and savory Manchurian sauce made with soy sauce and garlic.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/chilli-potato" class="directory-card">
+                        <div>
+                            <h4>Chilli Potato</h4>
+                            <p>Crispy fried potato fingers tossed in a spicy, sweet, and sour chili sauce.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/honey-chilli-potato" class="directory-card">
+                        <div>
+                            <h4>Honey Chilli Potato</h4>
+                            <p>Sweet and spicy appetizer made with crispy fried potato fingers glazed with honey and sesame seeds.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/veg-fried-rice-chinese" class="directory-card">
+                        <div>
+                            <h4>Classic Veg Fried Rice</h4>
+                            <p>A simple Indo-Chinese fried rice stir-fried with vegetables, soy sauce, and white pepper powder.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 20 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/gobi-manchurian" class="directory-card">
+                        <div>
+                            <h4>Gobi Manchurian</h4>
+                            <p>Crispy cauliflower florets fried and tossed in a tangy, spicy Manchurian sauce.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 33 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/crispy-corn" class="directory-card">
+                        <div>
+                            <h4>Crispy Corn</h4>
+                            <p>Fried sweet corn kernels tossed with onions, green chilies, and tangy chaat spices.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 20 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/veg-spring-rolls-chinese" class="directory-card">
+                        <div>
+                            <h4>Indo-Chinese Spring Rolls</h4>
+                            <p>Crispy golden spring rolls stuffed with sautéed cabbage, spring onions, and bean sprouts.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/schezwan-fried-rice" class="directory-card">
+                        <div>
+                            <h4>Schezwan Fried Rice</h4>
+                            <p>Fiery and flavor-packed Indo-Chinese fried rice stir-fried with colorful vegetables, garlic, and bold Schezwan sauce.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 20 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="directory-category-block" id="dir-desserts">
+                <h3 class="directory-category-title">Desserts <span>11 Recipes</span></h3>
+                <div class="directory-grid">
+                    <a href="/recipe/gulab-jamun" class="directory-card">
+                        <div>
+                            <h4>Gulab Jamun</h4>
+                            <p>Classic Indian sweet dumpling made from milk solids (khoya) fried and soaked in cardamom sugar syrup.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Hard</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/rasmalai" class="directory-card">
+                        <div>
+                            <h4>Rasmalai</h4>
+                            <p>Soft paneer discs (chenna) soaked in sweet thickened milk flavored with cardamom, saffron, and pistachios.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 60 mins &bull; Hard</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/rasgulla" class="directory-card">
+                        <div>
+                            <h4>Bengali Rasgulla</h4>
+                            <p>Spongy and soft cottage cheese balls boiled in a light sugar syrup.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 40 mins &bull; Hard</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/gajar-ka-halwa" class="directory-card">
+                        <div>
+                            <h4>Gajar Ka Halwa</h4>
+                            <p>Traditional Punjabi dessert made with red carrots cooked in milk, sugar, ghee, and khoya.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 50 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/suji-halwa" class="directory-card">
+                        <div>
+                            <h4>Suji Ka Halwa</h4>
+                            <p>Quick semolina sweet pudding prepared with roasted suji, ghee, sugar, and nuts.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 20 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/kheer" class="directory-card">
+                        <div>
+                            <h4>Traditional Rice Kheer</h4>
+                            <p>Creamy cardamom-spiced Indian rice pudding made by slow-cooking basmati rice with full cream milk.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/rice-kheer" class="directory-card">
+                        <div>
+                            <h4>Chawal Ki Kheer</h4>
+                            <p>Rich, delicious, slow-cooked rice pudding served cold and garnished with almonds and pistachios.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 35 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/jalebi" class="directory-card">
+                        <div>
+                            <h4>Instant Jalebi</h4>
+                            <p>Crispy, juicy sweet spirals made of fermented flour batter deep-fried and dipped in sugar syrup.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 25 mins &bull; Hard</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/rabri" class="directory-card">
+                        <div>
+                            <h4>Lachha Rabri</h4>
+                            <p>Sweet condensed-milk dish made by boiling milk on low heat until it becomes rich and cream-layered.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 50 mins &bull; Hard</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/moong-dal-halwa" class="directory-card">
+                        <div>
+                            <h4>Moong Dal Halwa</h4>
+                            <p>Rich traditional Rajasthani sweet made of split yellow lentils, ghee, sugar, and cardamoms.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 55 mins &bull; Hard</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/kaju-katli" class="directory-card">
+                        <div>
+                            <h4>Premium Kaju Katli</h4>
+                            <p>Classic royal Indian sweet made of premium cashew powder and sugar syrup, rolled into smooth thin fudge, and sliced into diamond shapes.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 25 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="directory-category-block" id="dir-beverages">
+                <h3 class="directory-category-title">Beverages <span>11 Recipes</span></h3>
+                <div class="directory-grid">
+                    <a href="/recipe/mango-shake" class="directory-card">
+                        <div>
+                            <h4>Mango Shake</h4>
+                            <p>Thick, creamy, and sweet mango milkshake blended with ripe mango pulp and chilled milk.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 10 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/banana-shake" class="directory-card">
+                        <div>
+                            <h4>Banana Milkshake</h4>
+                            <p>Creamy and energizing milkshake blended with ripe bananas, chilled milk, and honey.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 10 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/cold-coffee" class="directory-card">
+                        <div>
+                            <h4>Cafe Style Cold Coffee</h4>
+                            <p>Rich, creamy, and chocolaty cold coffee blended to frothy perfection.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 10 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/lassi" class="directory-card">
+                        <div>
+                            <h4>Sweet Punjabi Lassi</h4>
+                            <p>Thick and creamy traditional Punjabi yogurt-based cold beverage flavored with cardamom and saffron.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 10 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/green-tea" class="directory-card">
+                        <div>
+                            <h4>Honey Lemon Green Tea</h4>
+                            <p>Healthy and relaxing hot drink made with green tea leaves, lemon juice, and honey.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 5 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/lemon-juice" class="directory-card">
+                        <div>
+                            <h4>Fresh Lemon Juice (Shikanji)</h4>
+                            <p>Cooling summer lemonade seasoned with black salt, sugar, and roasted cumin powder.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 10 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/watermelon-juice" class="directory-card">
+                        <div>
+                            <h4>Fresh Watermelon Juice</h4>
+                            <p>100% natural, refreshing cold watermelon juice blended with a touch of mint.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 10 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/badam-milk" class="directory-card">
+                        <div>
+                            <h4>Kesar Badam Milk</h4>
+                            <p>Chilled sweet milk drink enriched with almond paste, cardamoms, and saffron threads.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 30 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/hot-chocolate" class="directory-card">
+                        <div>
+                            <h4>Rich Hot Chocolate</h4>
+                            <p>Thick, decadent, and creamy hot chocolate made with pure cocoa and chopped dark chocolate.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 12 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/masala-chai" class="directory-card">
+                        <div>
+                            <h4>Masala Chai</h4>
+                            <p>A classic Indian spiced tea brewed with fresh ginger, cardamom, and strong tea leaves for a comforting warm hug.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 15 mins &bull; Easy</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                    <a href="/recipe/filter-coffee" class="directory-card">
+                        <div>
+                            <h4>South Indian Filter Coffee</h4>
+                            <p>Authentic rich and frothy South Indian coffee made using a traditional metal filter and strong coffee decoction.</p>
+                        </div>
+                        <div class="directory-card-meta">
+                            <span>⏱️ 20 mins &bull; Medium</span>
+                            <span>Veg 🌱 &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- STATIC_RECIPE_DIRECTORY_END -->
     </main>
 
     <!-- Footer -->

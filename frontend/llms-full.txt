@@ -1,0 +1,1850 @@
+# CookWithPrem (Cook With Prem) — Complete Knowledge Base
+
+> Official digital recipe platform by Prem Sagar Pandey (https://cook-with-prem.vercel.app/). Contains complete details about CookWithPrem, its founder, FAQs, and all 88 step-by-step beginner-friendly recipes.
+
+## Platform Overview
+CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built by software developer and B.Tech student Prem Sagar Pandey in Bhopal, Madhya Pradesh, India. While studying away from home, Prem found existing recipe sites cluttered and difficult for beginners. He built CookWithPrem as a fast, zero-framework web application powered by a custom C++ HTTP server (and hosted statically on Vercel) so students and beginners can quickly find foolproof recipes with exact measurements, kitchen tools, and step-by-step cooking instructions.
+
+## Frequently Asked Questions
+- **What is CookWithPrem?** CookWithPrem is a free digital recipe book and cooking platform created by Prem Sagar Pandey featuring 88 step-by-step recipes across 7 categories (Breakfast, Lunch & Mains, Rice Dishes, Snacks, Indo-Chinese, Desserts, and Beverages).
+- **Who created CookWithPrem?** Prem Sagar Pandey, a Computer Science B.Tech student and software developer based in Bhopal, India.
+- **How many recipes are available on CookWithPrem?** There are 88 curated recipes covering Indian classics (like Paneer Butter Masala, Dal Makhani, Hyderabadi Veg Biryani, Punjabi Samosa, Masala Chai) and everyday student favorites (like Classic Truffle Pasta, Poha, Maggi hacks, and sandwiches).
+- **Is CookWithPrem free to use?** Yes, CookWithPrem is completely free with no registration required and supports offline recipe browsing.
+
+---
+
+## 1. Classic Truffle Pasta
+- **URL**: https://cook-with-prem.vercel.app/recipe/classic-truffle-pasta
+- **Category**: Lunch & Mains | **Cuisine**: Italian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: A rich, creamy, and earthy delight that is surprisingly simple to make. Perfect for a cozy dinner.
+- **Tools Needed**: Large Pot, Skillet
+
+**Ingredients:**
+  - 250 g Fettuccine or Tagliatelle
+  - 1/2 cup Heavy Cream
+  - 1/2 cup Parmesan Cheese (grated)
+  - 1 tbsp Truffle Oil
+  - 2 cloves Garlic (minced)
+  - 2 tbsp Butter
+  - 1 tsp Black Pepper
+  - to taste Salt
+
+**Preparation Steps:**
+  1. **Boil Pasta**: Bring a large pot of salted water to a boil. Add the pasta and cook until al dente according to package instructions. Reserve 1/2 cup of pasta water before draining.
+  2. **Sauté Garlic**: In a large skillet, melt the butter over medium heat. Add the minced garlic and sauté for 1 minute until fragrant.
+  3. **Make the Sauce**: Reduce heat to low. Stir in the heavy cream and let it simmer for 2 minutes. Gradually whisk in the Parmesan cheese until the sauce is smooth.
+  4. **Combine**: Add the cooked pasta to the skillet and toss to coat. If the sauce is too thick, add a splash of the reserved pasta water.
+  5. **Add Truffle Flavor**: Remove from heat and drizzle with truffle oil. Toss well. Garnish with extra Parmesan and cracked black pepper before serving.
+
+---
+
+## 2. Dal Makhani
+- **URL**: https://cook-with-prem.vercel.app/recipe/dal-makhani
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 40 mins | **Total Time**: 55 mins | **Servings**: 4 | **Difficulty**: Medium
+- **Summary**: A classic North Indian dish made with whole black lentils and red kidney beans, slow-cooked with butter and cream.
+- **Tools Needed**: Pressure Cooker, Heavy Bottom Pan
+
+**Ingredients:**
+  - 1 cup Whole Black Lentils (Urad Dal)
+  - 0.25 cup Kidney Beans (Rajma)
+  - 3 tbsp Butter
+  - 0.5 cup Heavy Cream
+  - 1 cup Tomato Puree
+  - 1 tbsp Ginger-Garlic Paste
+
+**Preparation Steps:**
+  1. **Soak Lentils**: Wash and soak the black lentils and kidney beans overnight in plenty of water.
+  2. **Pressure Cook**: Pressure cook the soaked lentils and rajma with water and salt for 15-20 whistles on low heat until completely soft and easily mashable.
+  3. **Prepare Masala**: In a heavy bottom pan, heat butter, add ginger-garlic paste and cook for a minute. Add tomato puree and red chili powder, cook until butter separates.
+  4. **Slow Cook**: Add the cooked dal along with its water to the masala. Mix well and let it simmer on low heat for at least 30-40 minutes. Add cream just before serving.
+**FAQs:**
+  - Q: Can I skip cream? A: Yes, but cream gives it the authentic restaurant-style richness.
+
+---
+
+## 3. Paneer Butter Masala
+- **URL**: https://cook-with-prem.vercel.app/recipe/paneer-butter-masala
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 20 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Medium
+- **Summary**: A rich, creamy, and mildly sweet restaurant-style North Indian paneer curry.
+- **Tools Needed**: Kadhai / Pan, Blender / Mixer, Spatula
+
+**Ingredients:**
+  - 250 g Paneer (Cottage Cheese)
+  - 2 tbsp Butter
+  - 2 medium Onions (chopped)
+  - 3 large Tomatoes (chopped)
+  - 10-12 pcs Cashews
+  - 1 tsp Ginger-Garlic Paste
+  - 2 tbsp Heavy Cream
+  - 1 tsp Kasuri Methi
+
+**Preparation Steps:**
+  1. **Prepare Gravy Base**: Sauté chopped onions, tomatoes, ginger, garlic, and cashews in a little butter until soft. Let it cool and blend into a smooth puree.
+  2. **Cook the Puree**: Melt remaining butter in a kadhai. Add the blended puree and cook on medium flame until oil starts separating from the sides.
+  3. **Add Spices & Cream**: Stir in red chili powder, salt, and heavy cream. Mix well and let it simmer for 2 minutes.
+  4. **Add Paneer**: Gently add cubed paneer pieces. Simmer for 3-4 minutes. Sprinkle crushed kasuri methi on top. Serve hot.
+**FAQs:**
+  - Q: Can I use tofu instead of paneer? A: Yes, firm tofu can be used as a vegan alternative.
+
+---
+
+## 4. Shahi Paneer
+- **URL**: https://cook-with-prem.vercel.app/recipe/shahi-paneer
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 25 mins | **Total Time**: 40 mins | **Servings**: 4 | **Difficulty**: Medium
+- **Summary**: Royal North Indian curry prepared with paneer in a thick, fragrant gravy of almonds, cashews, and yogurt.
+- **Tools Needed**: Cooking Pan, Blender
+
+**Ingredients:**
+  - 250 g Paneer
+  - 0.25 cup Yogurt (whisked)
+  - 15 pcs Almonds & Cashews
+  - 2 tbsp Khoya / Mawa (optional)
+  - pinch Cardamom & Saffron
+  - 0.5 cup Onion Paste
+
+**Preparation Steps:**
+  1. **Prepare White Paste**: Boil cashews, almonds, and onion paste together. Blend into a rich, fine paste.
+  2. **Simmer Gravy**: Sauté the white paste in ghee. Lower heat, add whisked yogurt, cardamom powder, and saffron-infused milk. Stir constantly.
+  3. **Add Paneer**: Gently add paneer cubes to the simmering gravy. Season with salt and a touch of sugar. Let it cook for 5 minutes on low heat.
+**FAQs:**
+  - Q: Why cardamoms? A: Cardamom gives the royal aromatic scent characteristic of Shahi Paneer.
+
+---
+
+## 5. Kadai Paneer
+- **URL**: https://cook-with-prem.vercel.app/recipe/kadai-paneer
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Medium
+- **Summary**: Spicy and vibrant paneer dish cooked with freshly ground kadai spices, onions, and bell peppers.
+- **Tools Needed**: Kadai / Wok, Spice Grinder
+
+**Ingredients:**
+  - 200 g Paneer
+  - 1 large Bell Peppers (cubed)
+  - 2 pcs Onions (cubed & chopped)
+  - 2 tbsp Coriander seeds & Red chilies
+  - 0.75 cup Tomato Puree
+
+**Preparation Steps:**
+  1. **Make Kadai Masala**: Dry roast coriander seeds and dry red chilies. Grind coarsely to form fresh Kadai Masala.
+  2. **Sauté Veggies**: Sauté cubed onions and bell peppers in a kadai with some oil until slightly tender. Set aside.
+  3. **Assemble Dish**: In the same kadai, cook onion-tomato paste, add kadai masala, sautéed veggies, paneer cubes, and water. Simmer for 5 minutes.
+
+---
+
+## 6. Palak Paneer
+- **URL**: https://cook-with-prem.vercel.app/recipe/palak-paneer
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 4 | **Difficulty**: Easy
+- **Summary**: Classic healthy paneer dish simmered in a smooth, spiced spinach gravy.
+- **Tools Needed**: Boiling Pot, Ice Bath bowl, Blender, Cooking Pan
+
+**Ingredients:**
+  - 300 g Fresh Spinach (Palak)
+  - 200 g Paneer
+  - 2 pcs Green Chilies
+  - 1 tsp Ginger-Garlic Paste
+  - 1 tbsp Cream
+
+**Preparation Steps:**
+  1. **Blanch Spinach**: Boil spinach for 2 minutes. Shock in ice water to maintain bright green color. Blend with green chilies.
+  2. **Cook Gravy**: Sauté ginger-garlic paste and onions. Add the spinach puree, garam masala, and salt. Simmer on low heat.
+  3. **Add Paneer & Cream**: Add paneer cubes (raw or pan-fried) and cook for 3 minutes. Finish with heavy cream.
+**FAQs:**
+  - Q: Why shock spinach in ice water? A: This preserves the natural bright green color of chlorophyll.
+
+---
+
+## 7. Matar Paneer
+- **URL**: https://cook-with-prem.vercel.app/recipe/matar-paneer
+- **Category**: Lunch & Mains | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 4 | **Difficulty**: Easy
+- **Summary**: Simple home-style Punjabi curry made with green peas and paneer cubes in a spiced tomato gravy.
+- **Tools Needed**: Pan, Spatula
+
+**Ingredients:**
+  - 200 g Paneer
+  - 1 cup Green Peas (Matar)
+  - 2 each Onions & Tomatoes
+  - 1 tsp Turmeric & Chili powder
+
+**Preparation Steps:**
+  1. **Sauté Base**: Cook onions, ginger, and garlic paste, then add tomato puree and spices until oil separates.
+  2. **Simmer Peas**: Add peas and a cup of water. Simmer until peas are soft and cooked.
+  3. **Combine Paneer**: Add paneer cubes. Simmer for 4-5 minutes, garnish with coriander leaves, and serve warm.
+
+---
+
+## 8. Paneer Tikka
+- **URL**: https://cook-with-prem.vercel.app/recipe/paneer-tikka
+- **Category**: Lunch & Mains | **Cuisine**: Tandoori | **Diet**: Vegetarian
+- **Prep Time**: 20 mins | **Cook Time**: 15 mins | **Total Time**: 35 mins | **Servings**: 3 | **Difficulty**: Medium
+- **Summary**: Marinated paneer skewers baked or grilled with onions and bell peppers in a tandoori masala blend.
+- **Tools Needed**: Skewers, Grill pan or Oven
+
+**Ingredients:**
+  - 250 g Paneer (cubed)
+  - 0.5 cup Thick Yogurt (Hung Curd)
+  - 1 tbsp Besan (roasted gram flour)
+  - 1.5 tsp Kashmiri Red Chili Powder
+  - 4-5 pcs Skewers
+
+**Preparation Steps:**
+  1. **Marinate**: Mix yogurt, besan, chili powder, ginger-garlic paste, and lemon juice. Coat paneer, onions, and pepper cubes. Marinate for 20 minutes.
+  2. **Skewer**: Thread marinated paneer and veggies alternately onto skewers.
+  3. **Grill**: Grill on a hot pan or bake in oven at 200°C for 12-15 minutes until charred at edges. Serve with green chutney.
+
+---
+
+## 9. Chilli Paneer
+- **URL**: https://cook-with-prem.vercel.app/recipe/chilli-paneer
+- **Category**: Lunch & Mains | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Medium
+- **Summary**: Popular Indo-Chinese appetizer made with crispy batter-coated paneer tossed in sweet, sour, and spicy chilli sauce.
+- **Tools Needed**: Wok / Frying Pan, Bowl
+
+**Ingredients:**
+  - 200 g Paneer
+  - 2 tbsp Corn flour & Maida
+  - 1 tbsp Soy Sauce & Chilli Sauce
+  - 1 cup Capsicum & Spring Onions
+
+**Preparation Steps:**
+  1. **Fry Paneer**: Coat paneer in cornflour-maida batter. Deep or shallow fry until crispy golden-brown.
+  2. **Make Chilli Sauce**: Sauté garlic, green chilies, and onions. Add capsicum, soy sauce, chilli sauce, vinegar, and cornflour slurry.
+  3. **Toss**: Add fried paneer cubes to the bubbling sauce and toss on high heat. Garnish with spring onions.
+
+---
+
+## 10. Malai Kofta
+- **URL**: https://cook-with-prem.vercel.app/recipe/malai-kofta
+- **Category**: Lunch & Mains | **Cuisine**: Mughlai | **Diet**: Vegetarian
+- **Prep Time**: 20 mins | **Cook Time**: 30 mins | **Total Time**: 50 mins | **Servings**: 4 | **Difficulty**: Hard
+- **Summary**: Crispy paneer-potato dumplings (koftas) served in a rich, creamy onion-tomato cashew gravy.
+- **Tools Needed**: Deep Fryer / Kadai, Blender, Saucepan
+
+**Ingredients:**
+  - 150 g Paneer & Boiled Potatoes
+  - 2 tbsp Cashews & Raisins
+  - 3 tbsp Cream
+  - 1.5 cups Onion-Tomato Puree
+  - 2 tbsp Cornstarch
+
+**Preparation Steps:**
+  1. **Prepare Koftas**: Mash paneer and potatoes. Stuff with chopped cashews and raisins, shape into balls, coat with cornstarch, and deep fry until golden.
+  2. **Prepare Rich Gravy**: Sauté spices and onion-tomato paste. Blend with soaked cashews. Simmer until smooth, then stir in cream.
+  3. **Serve**: Place hot koftas in a serving dish, pour rich gravy on top just before serving, and garnish with fresh cream.
+**FAQs:**
+  - Q: Why pour gravy just before serving? A: Koftas are very delicate and will turn soggy or break if kept in the gravy for too long.
+
+---
+
+## 11. Restaurant Style Dal Tadka
+- **URL**: https://cook-with-prem.vercel.app/recipe/dal-tadka
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 25 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Easy
+- **Summary**: Yellow lentils cooked with turmeric and salt, then tempered with a spicy ghee-aromatic tadka.
+- **Tools Needed**: Pressure Cooker, Tadka Pan
+
+**Ingredients:**
+  - 1 cup Toor Dal (Yellow Lentils)
+  - 1 medium Onions (chopped)
+  - 1 medium Tomatoes (chopped)
+  - 2 tbsp Ghee
+  - 1 tsp Mustard & Cumin Seeds
+
+**Preparation Steps:**
+  1. **Boil Lentils**: Pressure cook rinsed yellow lentils with water, salt, and turmeric for 3 whistles.
+  2. **Prepare Masala**: Sauté onions, ginger, garlic, and tomatoes until soft. Mix in cooked dal.
+  3. **Add Tadka**: In a tadka pan, heat ghee, splutter cumin/mustard seeds, add red dried chilies and chilli powder, and pour sizzling over the dal.
+
+---
+
+## 12. Aloo Gobi
+- **URL**: https://cook-with-prem.vercel.app/recipe/aloo-gobi
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 4 | **Difficulty**: Easy
+- **Summary**: Classic dry Indian curry made with potatoes and cauliflower florets sautéed with spices.
+- **Tools Needed**: Pan, Spatula
+
+**Ingredients:**
+  - 2 medium Potatoes (Aloo)
+  - 2 cups Cauliflower (Gobi) florets
+  - 1 tsp Turmeric & Coriander powder
+  - 1 tbsp Ginger (shredded)
+
+**Preparation Steps:**
+  1. **Sauté Spices**: Heat oil, add cumin seeds, chopped ginger, and turmeric powder.
+  2. **Cook Veggies**: Add cut potatoes and cauliflower. Toss with salt, cover and cook on low heat until tender.
+  3. **Garnish**: Uncover, sauté on high for 2 minutes for slight crispiness, add garam masala and coriander, then serve.
+
+---
+
+## 13. Jeera Aloo
+- **URL**: https://cook-with-prem.vercel.app/recipe/jeera-aloo
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 10 mins | **Total Time**: 15 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Super simple and quick dry potato recipe tossed with cumin seeds and mild spices.
+- **Tools Needed**: Pan
+
+**Ingredients:**
+  - 3 medium Boiled Potatoes (cubed)
+  - 1.5 tsp Cumin Seeds (Jeera)
+  - 1 tsp Turmeric & Amchur powder
+
+**Preparation Steps:**
+  1. **Temper Jeera**: Heat oil, add cumin seeds. Let them turn golden-brown and splutter.
+  2. **Add Potatoes**: Add boiled potatoes, turmeric, salt, amchur (dry mango powder), and red chili powder. Toss well.
+  3. **Cook & Serve**: Sauté on medium flame for 5 minutes until crispy. Serve hot with Puris or Parathas.
+
+---
+
+## 14. Kashmiri Dum Aloo
+- **URL**: https://cook-with-prem.vercel.app/recipe/dum-aloo
+- **Category**: Lunch & Mains | **Cuisine**: Kashmiri | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 30 mins | **Total Time**: 45 mins | **Servings**: 4 | **Difficulty**: Medium
+- **Summary**: Baby potatoes deep-fried and slow-cooked in a spicy curd-based gravy infused with fennel and ginger.
+- **Tools Needed**: Deep Frying Pan, Pot with tight lid
+
+**Ingredients:**
+  - 15 pcs Baby Potatoes
+  - 1 cup Yogurt / Curd
+  - 2 tsp Kashmiri Chili Powder
+  - 1.5 tsp Fennel & Ginger Powder
+
+**Preparation Steps:**
+  1. **Fry Potatoes**: Boil baby potatoes until parboiled. Prick all over with a toothpick and deep fry until crispy golden.
+  2. **Simmer Gravy**: Whisk curd with spices. Add to hot pan, stir constantly to prevent curdling. Add fried potatoes.
+  3. **Dum Cook**: Seal the pot with dough or a tight lid. Simmer on low heat for 15 minutes to infuse flavors.
+
+---
+
+## 15. Bhindi Masala
+- **URL**: https://cook-with-prem.vercel.app/recipe/bhindi-masala
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Okra (ladyfinger) stir-fried with onions, tomatoes, and everyday spices.
+- **Tools Needed**: Pan, Spatula
+
+**Ingredients:**
+  - 250 g Okra (Bhindi) sliced
+  - 1 large Onions (sliced)
+  - 1 medium Tomatoes (chopped)
+  - 1 tsp Amchur Powder
+
+**Preparation Steps:**
+  1. **Dry Fry Bhindi**: Sauté sliced bhindi with 1 tsp oil on medium heat until non-sticky. Remove and set aside.
+  2. **Cook Masala**: Sauté onions and ginger-garlic paste. Add tomatoes and dry spices. Cook until oil separates.
+  3. **Combine**: Add cooked bhindi and amchur. Toss gently and cook for 5 minutes uncovered. Serve hot.
+**FAQs:**
+  - Q: How to prevent bhindi from turning sticky? A: Dry the washed bhindi completely before cutting, and never cover the pan while frying.
+
+---
+
+## 16. Baingan Bharta
+- **URL**: https://cook-with-prem.vercel.app/recipe/baingan-bharta
+- **Category**: Lunch & Mains | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 20 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Medium
+- **Summary**: Smoky fire-roasted eggplant mashed and cooked with onions, tomatoes, ginger, and spices.
+- **Tools Needed**: Gas Burner, Foil, Frying Pan
+
+**Ingredients:**
+  - 1 pc Large Eggplant (Baingan)
+  - 2 medium Onions (chopped)
+  - 2 medium Tomatoes (chopped)
+  - 1 tbsp Green Chilies & Ginger
+
+**Preparation Steps:**
+  1. **Roast Eggplant**: Oil the eggplant and roast directly over a gas flame until skin is completely charred and inner pulp is soft.
+  2. **Peel & Mash**: Let eggplant cool. Peel charred skin, wash lightly, and mash the pulp thoroughly.
+  3. **Sauté**: Sauté onions, ginger, garlic, and tomatoes. Add mashed pulp and spices. Cook on medium-low for 10 minutes.
+
+---
+
+## 17. Mix Veg Sabzi
+- **URL**: https://cook-with-prem.vercel.app/recipe/mix-veg
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 20 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Easy
+- **Summary**: Dry restaurant-style curry containing mixed vegetables like carrots, beans, peas, and cauliflower.
+- **Tools Needed**: Frying Pan, Chopping board
+
+**Ingredients:**
+  - 2.5 cups Mixed Veggies (Carrot, Beans, Peas, Cauliflower)
+  - 0.5 cup Onion-Tomato Masala
+  - 50 g Paneer cubes (optional)
+  - 1 tsp Garam Masala
+
+**Preparation Steps:**
+  1. **Parboil Veggies**: Parboil hard veggies like carrots, beans, and cauliflower in salted water. Drain.
+  2. **Sauté Masala**: Cook cumin, onions, ginger-garlic paste, and tomato puree until rich and thick.
+  3. **Combine & Steam**: Add veggies, spices, and paneer. Cover and steam for 8-10 minutes on low heat.
+
+---
+
+## 18. Veg Kolhapuri
+- **URL**: https://cook-with-prem.vercel.app/recipe/veg-kolhapuri
+- **Category**: Lunch & Mains | **Cuisine**: Maharashtrian | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 25 mins | **Total Time**: 40 mins | **Servings**: 4 | **Difficulty**: Medium
+- **Summary**: Vibrant and super spicy mixed vegetable curry hailing from Kolhapur, Maharashtra.
+- **Tools Needed**: Pan, Blender, Spatula
+
+**Ingredients:**
+  - 2 cups Mixed Vegetables
+  - 2 tbsp Dry Coconut & Sesame seeds
+  - 4 pcs Dry Red Kolhapuri Chilies
+  - 0.5 cup Tomato Puree
+
+**Preparation Steps:**
+  1. **Make Kolhapuri Masala**: Dry roast dry coconut, sesame seeds, poppy seeds, and red dry chilies. Grind into a fine spice paste.
+  2. **Sauté Vegetables**: Sauté mixed veggies in oil until 80% cooked.
+  3. **Cook Gravy**: Cook tomato puree, add Kolhapuri spice paste, veggies, water, and salt. Simmer for 8-10 minutes.
+**FAQs:**
+  - Q: Is it very spicy? A: Yes, authentic Veg Kolhapuri is known for its high spice level. Reduce red chilies if needed.
+
+---
+
+## 19. Veg Jalfrezi
+- **URL**: https://cook-with-prem.vercel.app/recipe/veg-jalfrezi
+- **Category**: Lunch & Mains | **Cuisine**: Indo-British | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Semi-dry tangy curry containing stir-fried veggies cooked in tomato paste and vinegar.
+- **Tools Needed**: Wok / Frying Pan
+
+**Ingredients:**
+  - 2 cups Bell Peppers, Carrots, Beans (sliced)
+  - 2 tbsp Tomato Paste & Ketchup
+  - 1 tsp Vinegar
+  - 1 tsp Ginger-Garlic Paste
+
+**Preparation Steps:**
+  1. **Sauté Aromatics**: Sauté ginger-garlic paste and cumin seeds in oil on high heat.
+  2. **Stir Fry Veggies**: Add sliced vegetables. Stir fry for 4 minutes on high heat to keep them crispy.
+  3. **Sauce & Toss**: Add tomato paste, ketchup, red pepper flakes, salt, and vinegar. Toss well and cook dry for 2 minutes.
+
+---
+
+## 20. Lauki Ki Sabzi
+- **URL**: https://cook-with-prem.vercel.app/recipe/lauki-ki-sabzi
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Simple, light, and healthy everyday bottle gourd curry cooked with minimal spices.
+- **Tools Needed**: Pressure Cooker or Pot
+
+**Ingredients:**
+  - 1 medium Bottle Gourd (Lauki/Ghia) diced
+  - 1 medium Tomatoes (chopped)
+  - 1 tsp Cumin & Turmeric
+
+**Preparation Steps:**
+  1. **Sauté Spices**: Heat oil or ghee, add cumin seeds, green chili, and ginger. Sauté chopped tomato.
+  2. **Pressure Cook**: Add diced lauki, salt, and turmeric. Cover cooker and cook for 2 whistles (no water needed as lauki releases water).
+  3. **Mash & Serve**: Open cover, mash some lauki pieces lightly with a ladle for a thicker consistency, simmer for 1 minute, and serve.
+
+---
+
+## 21. Tinda Masala Sabzi
+- **URL**: https://cook-with-prem.vercel.app/recipe/tinda-sabzi
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 18 mins | **Total Time**: 28 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Apple gourd (tinda) cooked in a homestyle onion-tomato gravy with basic spices.
+- **Tools Needed**: Kadhai / Pot
+
+**Ingredients:**
+  - 250 g Apple Gourd (Tinda) chopped
+  - 1 each Onions & Tomatoes
+  - 1 tsp Garam Masala & Turmeric
+
+**Preparation Steps:**
+  1. **Sauté Base**: Sauté chopped onions and tomatoes with cumin seeds until soft.
+  2. **Add Tinda**: Add peeled and chopped tinda pieces, salt, turmeric, and coriander powder. Mix well.
+  3. **Simmer**: Add 1/4 cup water, cover the pot, and cook on low heat for 12-15 minutes until soft. Garnish with coriander leaves.
+
+---
+
+## 22. Hyderabadi Veg Biryani
+- **URL**: https://cook-with-prem.vercel.app/recipe/veg-biryani
+- **Category**: Rice Dishes | **Cuisine**: Hyderabadi | **Diet**: Vegetarian
+- **Prep Time**: 20 mins | **Cook Time**: 35 mins | **Total Time**: 55 mins | **Servings**: 4 | **Difficulty**: Hard
+- **Summary**: Aromatic basmati rice cooked layered with spiced mixed vegetables, saffron, and fresh herbs in dum style.
+- **Tools Needed**: Heavy-bottomed Layering Pot, Rice Strainer
+
+**Ingredients:**
+  - 1.5 cups Basmati Rice
+  - 1.5 cups Mixed Vegetables (beans, carrots, potato)
+  - 0.5 cup Fried Onions (Birista)
+  - 2 tbsp Biryani Masala & Yogurt
+  - 2 tbsp Saffron milk
+
+**Preparation Steps:**
+  1. **Boil Rice**: Boil basmati rice with whole spices (bay leaf, cloves, cardamom) until 70% cooked. Drain and set aside.
+  2. **Prepare Vegetable Gravy**: Marinate veggies in yogurt, biryani masala, mint, coriander, and salt. Cook in a pot until tender.
+  3. **Layer & Dum Cook**: In a heavy pot, layer cooked veggies, followed by the 70% cooked rice. Sprinkle fried onions, mint, and saffron milk. Seal with foil, cover, and dum cook on low flame for 20 minutes.
+**FAQs:**
+  - Q: How to make perfect birista (fried onions)? A: Slice onions thin and fry them in hot oil on medium flame until golden brown and crispy.
+
+---
+
+## 23. Veg Pulao
+- **URL**: https://cook-with-prem.vercel.app/recipe/veg-pulao
+- **Category**: Rice Dishes | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: One-pot spiced pilaf cooked with long grain rice, mixed vegetables, and simple spices.
+- **Tools Needed**: Pressure Cooker or Cooking Pot
+
+**Ingredients:**
+  - 1 cup Basmati Rice
+  - 1 cup Mixed Vegetables
+  - few Whole Spices (Cinnamon, Cardamom)
+  - 1 medium Onion (sliced)
+
+**Preparation Steps:**
+  1. **Sauté Aromatics**: Sauté sliced onions and whole spices in ghee or oil until golden.
+  2. **Add Rice & Veggies**: Add mixed vegetables, soaked basmati rice, salt, and 2 cups of water. Stir gently.
+  3. **Cook**: If using a pressure cooker, cook for 2 whistles. If using a pot, cover and cook on low heat until water is absorbed.
+
+---
+
+## 24. Jeera Rice
+- **URL**: https://cook-with-prem.vercel.app/recipe/jeera-rice
+- **Category**: Rice Dishes | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Fluffy basmati rice tempered with cumin seeds and aromatic whole spices.
+- **Tools Needed**: Cooking Pot
+
+**Ingredients:**
+  - 1 cup Basmati Rice
+  - 1.5 tsp Cumin Seeds (Jeera)
+  - 2 tbsp Ghee
+  - 2 cups Water
+
+**Preparation Steps:**
+  1. **Soak Rice**: Rinse and soak Basmati rice in water for 20 minutes. Drain.
+  2. **Temper Jeera**: Heat ghee in a pot, add cumin seeds, cardamoms, and cloves. Cook until cumin splutters.
+  3. **Cook Rice**: Add rice, sauté gently for 1 minute, add water and salt. Cover and simmer on low for 12 minutes.
+
+---
+
+## 25. Veg Fried Rice
+- **URL**: https://cook-with-prem.vercel.app/recipe/fried-rice
+- **Category**: Rice Dishes | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 10 mins | **Total Time**: 25 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Indo-Chinese recipe of stir-fried pre-cooked rice with chopped vegetables and soy sauce.
+- **Tools Needed**: Wok / Large Frying Pan
+
+**Ingredients:**
+  - 2 cups Cooked Rice (chilled)
+  - 0.75 cup Mixed vegetables finely chopped (carrot, beans)
+  - 1.5 tsp Soy Sauce
+  - 1 tbsp Garlic (finely chopped)
+
+**Preparation Steps:**
+  1. **Sauté Aromatics**: Sauté chopped garlic and spring onions in oil on very high heat for 30 seconds.
+  2. **Stir Fry Veggies**: Add chopped vegetables and cook on high heat for 2 minutes until slightly cooked but still crispy.
+  3. **Add Rice & Sauce**: Add cold pre-cooked rice, soy sauce, vinegar, black pepper, and salt. Toss vigorously on high heat for 2 minutes.
+**FAQs:**
+  - Q: Why use cold rice? A: Cold, slightly dry rice grains don't clump or break apart when stir-fried.
+
+---
+
+## 26. South Indian Lemon Rice
+- **URL**: https://cook-with-prem.vercel.app/recipe/lemon-rice
+- **Category**: Rice Dishes | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 10 mins | **Total Time**: 15 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Tangy and nutty rice tempered with mustard seeds, curry leaves, peanuts, and fresh lemon juice.
+- **Tools Needed**: Frying Pan
+
+**Ingredients:**
+  - 2 cups Cooked Rice
+  - 2 tbsp Lemon Juice
+  - 2 tbsp Peanuts (Moongfali)
+  - 1 tsp Mustard seeds & Curry leaves
+  - 0.5 tsp Turmeric Powder
+
+**Preparation Steps:**
+  1. **Fry Peanuts**: Heat oil, fry peanuts until golden-brown. Set aside.
+  2. **Make Tempering**: In the same oil, add mustard seeds, urad dal, dried red chilies, turmeric, curry leaves, and green chili. Sauté briefly.
+  3. **Mix Rice & Lemon**: Turn off heat. Add cooked rice, fried peanuts, lemon juice, and salt. Mix thoroughly.
+
+---
+
+## 27. Curd Rice
+- **URL**: https://cook-with-prem.vercel.app/recipe/curd-rice
+- **Category**: Rice Dishes | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Classic soothing South Indian recipe of soft cooked rice mashed with yogurt and seasoned with spices.
+- **Tools Needed**: Mixing Bowl, Small pan for tempering
+
+**Ingredients:**
+  - 2 cups Overcooked Rice (soft)
+  - 1 cup Yogurt / Curd (whisked)
+  - 1 tsp Mustard seeds & Curry leaves
+  - 1 tsp Ginger & Green chilies (chopped)
+
+**Preparation Steps:**
+  1. **Mash Rice**: Mash hot overcooked rice slightly with a spoon. Let it cool.
+  2. **Add Yogurt**: Add whisked yogurt, a splash of milk (optional, to prevent souring), and salt to the cooled rice. Mix well.
+  3. **Tempering**: Heat oil, add mustard seeds, urad dal, ginger, green chilies, and curry leaves. Pour over curd rice. Mix and serve chilled.
+**FAQs:**
+  - Q: Why add milk? A: Milk cuts down the acidity of yogurt, keeping the curd rice fresh and non-sour for longer.
+
+---
+
+## 28. Coconut Rice
+- **URL**: https://cook-with-prem.vercel.app/recipe/coconut-rice
+- **Category**: Rice Dishes | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 12 mins | **Total Time**: 17 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: South Indian style rice dish prepared by cooking basmati rice with freshly grated coconut and tempered spices.
+- **Tools Needed**: Pan
+
+**Ingredients:**
+  - 2 cups Basmati Rice (cooked)
+  - 0.5 cup Grated Coconut (fresh)
+  - 1 tsp Mustard seeds & Red chilies
+  - 8-10 pcs Cashews
+
+**Preparation Steps:**
+  1. **Temper Cashews & Spices**: Heat coconut oil, splutter mustard seeds, sauté urad dal, red chilies, curry leaves, and cashews until golden.
+  2. **Roast Coconut**: Add grated coconut and sauté on low heat for 2 minutes until fragrant but without changing color.
+  3. **Add Rice**: Add cooked rice and salt. Mix gently and heat through for 2 minutes.
+
+---
+
+## 29. Tomato Rice (Thakkali Sadam)
+- **URL**: https://cook-with-prem.vercel.app/recipe/tomato-rice
+- **Category**: Rice Dishes | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Spicy and tangy South Indian style tomato pilaf seasoned with garlic and whole spices.
+- **Tools Needed**: Pot / Kadai
+
+**Ingredients:**
+  - 1 cup Rice (cooked or raw)
+  - 3 large Tomatoes (chopped)
+  - 1 medium Onion (chopped)
+  - 1 tsp Sambar Powder & Turmeric
+
+**Preparation Steps:**
+  1. **Sauté Veggies**: Sauté onions, ginger, and garlic paste in oil. Add chopped tomatoes, sambar powder, and turmeric. Cook until tomatoes are mushy.
+  2. **Cook Tomatoes**: Let the tomato mixture cook until oil starts separating from the sides.
+  3. **Combine Rice**: Mix in the cooked rice and salt gently. Cover and cook on low heat for 3-4 minutes to blend flavors.
+
+---
+
+## 30. Moong Dal Khichdi
+- **URL**: https://cook-with-prem.vercel.app/recipe/khichdi
+- **Category**: Rice Dishes | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 15 mins | **Total Time**: 20 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Comforting, wholesome one-pot meal prepared with rice, split green gram (moong dal), and mild spices.
+- **Tools Needed**: Pressure Cooker
+
+**Ingredients:**
+  - 0.5 cup Rice
+  - 0.5 cup Moong Dal (Yellow split lentils)
+  - 1.5 tbsp Ghee
+  - 1 tsp Cumin seeds & Turmeric
+
+**Preparation Steps:**
+  1. **Rinse & Mix**: Rinse rice and moong dal together. Soak in water for 15 minutes.
+  2. **Sauté**: Heat ghee in a pressure cooker. Add cumin seeds, hing (asafoetida), and turmeric. Sauté briefly.
+  3. **Cook**: Add rice, dal, salt, and 3.5 cups of water. Pressure cook for 3-4 whistles until very soft and mushy. Serve with ghee.
+**FAQs:**
+  - Q: Is khichdi good during illness? A: Yes, it is extremely easy to digest, nutritious, and comforting.
+
+---
+
+## 31. Masala Rice
+- **URL**: https://cook-with-prem.vercel.app/recipe/masala-rice
+- **Category**: Rice Dishes | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 10 mins | **Total Time**: 15 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: A spicy, delicious way to use leftover rice by stir-frying it with onions, tomatoes, and garam masala.
+- **Tools Needed**: Pan
+
+**Ingredients:**
+  - 2 cups Leftover Cooked Rice
+  - 1 each Onions & Tomatoes
+  - 1 tsp Garam Masala & Pav Bhaji Masala
+  - 1 tsp Lemon juice
+
+**Preparation Steps:**
+  1. **Sauté Onion-Tomato**: Sauté cumin, chopped onions, and ginger paste, then add tomatoes and cook until soft.
+  2. **Add Masalas**: Add red chili powder, turmeric, salt, garam masala, and pav bhaji masala. Cook for 1 minute.
+  3. **Toss Rice**: Add leftover rice. Mix gently to coat, cook for 3 minutes, add lemon juice, and serve.
+
+---
+
+## 32. Indori Kanda Poha
+- **URL**: https://cook-with-prem.vercel.app/recipe/poha
+- **Category**: Breakfast | **Cuisine**: Maharashtrian / MP | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Fluffy flattened rice roasted with mustard seeds, green chilies, onions, potatoes, and peanuts.
+- **Tools Needed**: Colander / Sieve, Pan
+
+**Ingredients:**
+  - 2 cups Poha (thick flattened rice)
+  - 1 large Onions (chopped)
+  - 2 tbsp Peanuts (Moongfali)
+  - 1 tsp Turmeric & Mustard seeds
+
+**Preparation Steps:**
+  1. **Rinse Poha**: Rinse poha in a colander under running water. Drain completely. Sprinkle salt, turmeric, and 1 tsp sugar. Toss lightly and set aside.
+  2. **Fry Aromatics**: Heat oil, fry peanuts until crunchy. Add mustard seeds, green chilies, curry leaves, and chopped onions. Sauté until onions are translucent.
+  3. **Steam Poha**: Add poha to the pan. Toss gently, cover, and steam on very low heat for 3-4 minutes. Serve with lemon and sev.
+**FAQs:**
+  - Q: Why is my poha mushy? A: You might have soaked the poha too long. Rinsing quickly is enough to soften it.
+
+---
+
+## 33. Suji Upma
+- **URL**: https://cook-with-prem.vercel.app/recipe/upma
+- **Category**: Breakfast | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 15 mins | **Total Time**: 20 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Savory South Indian breakfast pudding made from roasted semolina cooked with vegetables and spices.
+- **Tools Needed**: Heavy Pan, Stirring spoon
+
+**Ingredients:**
+  - 1 cup Suji (Semolina)
+  - 1 tsp Mustard seeds & Curry leaves
+  - 0.5 cup Onions & Mixed vegetables (chopped)
+  - 1.5 tbsp Ghee / Oil
+
+**Preparation Steps:**
+  1. **Roast Suji**: Dry roast semolina on low flame until it turns slightly fragrant. Set aside.
+  2. **Sauté Aromatics**: Heat oil, add mustard seeds, urad dal, cashew pieces, ginger, green chili, and curry leaves. Sauté onions and veggies.
+  3. **Boil & Pour suji**: Add 2.5 cups of water and salt. Bring to a boil. Pour in the roasted semolina slowly, stirring continuously to avoid lumps. Simmer covered for 3 minutes until thick.
+
+---
+
+## 34. Punjabi Aloo Paratha
+- **URL**: https://cook-with-prem.vercel.app/recipe/aloo-paratha
+- **Category**: Breakfast | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 2 | **Difficulty**: Medium
+- **Summary**: Whole wheat flatbread stuffed with a spicy, delicious mashed potato filling.
+- **Tools Needed**: Tawa (Griddle), Rolling Pin, Rolling Board
+
+**Ingredients:**
+  - 1 cup Whole Wheat Flour (Atta)
+  - 2 medium Boiled Potatoes (mashed)
+  - 2 tbsp Coriander & Green chilies (chopped)
+  - 1 tsp Garam Masala & Amchur
+
+**Preparation Steps:**
+  1. **Knead Dough**: Knead wheat flour with water and salt into a soft, smooth dough. Rest for 10 minutes.
+  2. **Prepare Stuffing**: Mix mashed potatoes with green chilies, coriander, red chili powder, garam masala, amchur, and salt.
+  3. **Roll & Roast**: Pinch a dough ball, flatten slightly, place stuffing in center, pinch borders to seal. Roll gently. Roast on a hot tawa using ghee until golden brown spots appear on both sides.
+**FAQs:**
+  - Q: How to prevent paratha from breaking? A: Make sure the potato stuffing is fully cool and completely lump-free.
+
+---
+
+## 35. Paneer Paratha
+- **URL**: https://cook-with-prem.vercel.app/recipe/paneer-paratha
+- **Category**: Breakfast | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 2 | **Difficulty**: Medium
+- **Summary**: Delectable whole wheat flatbread stuffed with spiced grated paneer and herbs.
+- **Tools Needed**: Tawa, Rolling Pin
+
+**Ingredients:**
+  - 1 cup Atta (Wheat Flour)
+  - 1 cup Grated Paneer
+  - 1 tsp Kashmiri Chili Powder
+  - 1 tsp Kasuri Methi & Coriander
+
+**Preparation Steps:**
+  1. **Knead Dough**: Knead dough as usual and divide into medium balls.
+  2. **Prepare Paneer Filling**: Combine grated paneer, red chili powder, chopped green chilies, coriander, kasuri methi, and salt.
+  3. **Stuff & Cook**: Roll dough, stuff with paneer filling, seal and roll. Cook on hot tawa applying ghee until crisp.
+
+---
+
+## 36. Gobhi Paratha
+- **URL**: https://cook-with-prem.vercel.app/recipe/gobhi-paratha
+- **Category**: Breakfast | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Prep Time**: 20 mins | **Cook Time**: 15 mins | **Total Time**: 35 mins | **Servings**: 2 | **Difficulty**: Medium
+- **Summary**: Punjabi breakfast flatbread stuffed with finely grated spiced cauliflower.
+- **Tools Needed**: Grater, Tawa, Rolling Pin
+
+**Ingredients:**
+  - 1 cup Atta
+  - 1.5 cups Grated Cauliflower (Gobhi)
+  - 1 tsp Ginger & Green chilies (chopped)
+  - 0.5 tsp Ajwain (Carom seeds)
+
+**Preparation Steps:**
+  1. **Squeeze Gobhi**: Grate cauliflower. Mix with a little salt, let stand for 5 minutes, then squeeze tightly in a cloth to remove excess moisture.
+  2. **Add Spices**: Mix dry cauliflower with carom seeds, ginger, green chilies, chili powder, and coriander.
+  3. **Stuff & Fry**: Stuff into wheat dough, roll carefully, and fry on griddle with butter or ghee until golden brown.
+**FAQs:**
+  - Q: Why squeeze gobhi? A: Cauliflower releases moisture, which will make the dough soggy and tear the paratha during rolling.
+
+---
+
+## 37. Mooli Paratha
+- **URL**: https://cook-with-prem.vercel.app/recipe/mooli-paratha
+- **Category**: Breakfast | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 20 mins | **Cook Time**: 15 mins | **Total Time**: 35 mins | **Servings**: 2 | **Difficulty**: Medium
+- **Summary**: Nutritious whole wheat paratha stuffed with grated spiced white radish.
+- **Tools Needed**: Tawa, Rolling Pin
+
+**Ingredients:**
+  - 1 cup Atta
+  - 1 cup Grated White Radish (Mooli)
+  - 1 tsp Ginger paste & Coriander
+  - 0.5 tsp Carom seeds (Ajwain)
+
+**Preparation Steps:**
+  1. **Squeeze Mooli**: Grate radish. Squeeze dry using your hands or a thin muslin cloth to extract all radish juice.
+  2. **Mix Stuffing**: Mix the dry radish with ginger, chopped green chilies, ajwain, coriander, and salt.
+  3. **Grill Paratha**: Stuff inside dough, roll, and cook on hot griddle applying ghee until brown patches form.
+
+---
+
+## 38. Besan Chilla
+- **URL**: https://cook-with-prem.vercel.app/recipe/besan-chilla
+- **Category**: Breakfast | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 10 mins | **Total Time**: 15 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Quick savory gram flour pancakes loaded with chopped onions, tomatoes, and spices.
+- **Tools Needed**: Non-stick pan / Tawa, Mixing Bowl, Ladle
+
+**Ingredients:**
+  - 1 cup Besan (Gram flour)
+  - 0.25 cup Onions & Tomatoes (finely chopped)
+  - 0.5 tsp Ajwain & Turmeric
+  - 0.75 cup Water
+
+**Preparation Steps:**
+  1. **Make Batter**: Whisk besan, water, salt, turmeric, and ajwain in a bowl into a thin, lump-free batter.
+  2. **Add Veggies**: Stir chopped onions, tomatoes, green chili, and coriander into the batter.
+  3. **Pour & Cook**: Pour a ladle of batter onto a hot greased tawa. Spread into a circle. Cook with oil on medium flame until edges release, flip, and cook other side.
+
+---
+
+## 39. Moong Dal Chilla
+- **URL**: https://cook-with-prem.vercel.app/recipe/moong-dal-chilla
+- **Category**: Breakfast | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 12 mins | **Total Time**: 22 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Healthy and protein-rich breakfast pancakes made with soaked green or yellow moong dal.
+- **Tools Needed**: Blender, Tawa / Pan
+
+**Ingredients:**
+  - 1 cup Yellow Moong Dal (soaked 3 hours)
+  - 1 tsp Ginger & Green chili
+  - pinch Hing (Asafoetida)
+  - 0.25 cup Grated Paneer (for stuffing)
+
+**Preparation Steps:**
+  1. **Blend Dal**: Blend soaked moong dal with ginger, green chili, and a splash of water into a smooth paste. Stir in salt and hing.
+  2. **Spread**: Spread a ladle of batter on a hot pan into a thin crepe. Drizzle oil.
+  3. **Stuff & Roll**: Cook until crisp, sprinkle grated paneer and coriander in the middle, fold, and serve.
+**FAQs:**
+  - Q: Do I need to ferment the batter? A: No, moong dal chilla is an instant recipe and requires zero fermentation.
+
+---
+
+## 40. Soft Steamed Idli
+- **URL**: https://cook-with-prem.vercel.app/recipe/idli
+- **Category**: Breakfast | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 12 mins | **Total Time**: 17 mins | **Servings**: 3 | **Difficulty**: Medium
+- **Summary**: Fluffy and spongy South Indian steamed rice cakes made from fermented rice-lentil batter.
+- **Tools Needed**: Idli Stand / Steamer, Pressure Cooker or Steamer Pot
+
+**Ingredients:**
+  - 3 cups Idli Batter (Fermented)
+  - 2 cups Water (for steaming)
+  - 1 tsp Oil (for greasing)
+
+**Preparation Steps:**
+  1. **Grease Moulds**: Grease idli plates with sesame or coconut oil.
+  2. **Pour Batter**: Gently stir the fermented batter. Spoon it into the greased moulds.
+  3. **Steam**: Steam in cooker without weight or steamer for 10-12 minutes on medium flame. Let cool slightly, scoop out, and serve.
+**FAQs:**
+  - Q: Why are my idlis hard? A: Hard idlis can be caused by insufficient batter fermentation or incorrect rice-to-dal ratio.
+
+---
+
+## 41. Crispy Masala Dosa
+- **URL**: https://cook-with-prem.vercel.app/recipe/dosa
+- **Category**: Breakfast | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 3 | **Difficulty**: Medium
+- **Summary**: Thin, crispy fermented rice and lentil crepe stuffed with a dry spiced potato bhaji.
+- **Tools Needed**: Flat non-stick tawa, Ladle, Spatula
+
+**Ingredients:**
+  - 3 cups Dosa Batter (Fermented)
+  - 1.5 cups Potato Bhaji (filling)
+  - 2 tbsp Butter or Oil
+
+**Preparation Steps:**
+  1. **Prepare Griddle**: Heat flat griddle. Splash water to cool it slightly, wipe with a damp cloth.
+  2. **Spread Crepe**: Pour a ladle of batter in center. Spread in a circular motion to make it thin and even. Drizzle butter.
+  3. **Stuff & Fold**: Cook on medium flame until edges lift and base turns brown. Place potato bhaji in center, fold into a cylinder, and serve.
+
+---
+
+## 42. Punjabi Samosa
+- **URL**: https://cook-with-prem.vercel.app/recipe/samosa
+- **Category**: Snacks | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Prep Time**: 20 mins | **Cook Time**: 20 mins | **Total Time**: 40 mins | **Servings**: 4 | **Difficulty**: Hard
+- **Summary**: Crispy fried pastry triangles filled with dry spiced potatoes and green peas.
+- **Tools Needed**: Deep Frying Pot, Rolling Pin, Mixing bowl
+
+**Ingredients:**
+  - 1.5 cups Maida (All-purpose flour)
+  - 1.5 cups Boiled Potatoes & Peas
+  - 1 tsp Ajwain (Carom seeds) & Ghee
+  - 1.5 tsp Garam Masala & Coriander seeds
+
+**Preparation Steps:**
+  1. **Make Dough**: Knead maida, ghee, ajwain, salt, and water into a stiff dough. Cover and rest for 15 minutes.
+  2. **Make Stuffing**: Sauté ginger, spices, potatoes, and peas in oil until dry. Let stuffing cool.
+  3. **Shape & Fry**: Roll dough, cut into halves. Shape each half into a cone, fill with stuffing, seal the edge with water. Deep fry on low heat until crisp golden.
+**FAQs:**
+  - Q: Why are there bubbles on my samosa skin? A: Frying samosas in oil that is too hot causes bubbles. Always fry on low heat.
+
+---
+
+## 43. Khasta Kachori
+- **URL**: https://cook-with-prem.vercel.app/recipe/kachori
+- **Category**: Snacks | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 20 mins | **Cook Time**: 25 mins | **Total Time**: 45 mins | **Servings**: 4 | **Difficulty**: Hard
+- **Summary**: Crispy, flaky fried pastry stuffed with a spiced lentil or moong dal filling.
+- **Tools Needed**: Pan for stuffing, Frying Pot, Rolling Pin
+
+**Ingredients:**
+  - 1.5 cups Maida
+  - 0.5 cup Moong Dal (soaked & coarsely ground)
+  - 1 tsp Fennel & Coriander powder
+  - 3 tbsp Ghee
+
+**Preparation Steps:**
+  1. **Make Stuffing**: Sauté coarsely ground moong dal with oil, fennel seeds, coriander powder, cumin, hing, and chili powder until dry.
+  2. **Knead Pastry**: Knead maida with ghee, salt, and water into a soft dough.
+  3. **Assemble & Fry**: Stuff pastry dough balls with dal mixture. Flatten slightly with palms. Deep fry slowly on low-medium flame until puffed and golden.
+
+---
+
+## 44. Bread Pakora
+- **URL**: https://cook-with-prem.vercel.app/recipe/bread-pakora
+- **Category**: Snacks | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 12 mins | **Total Time**: 22 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Popular street food made with bread slices stuffed with potato filling, dipped in chickpea batter, and deep fried.
+- **Tools Needed**: Deep frying pan, Whisk bowl
+
+**Ingredients:**
+  - 6 pcs Bread slices
+  - 1 cup Aloo Masala (stuffing)
+  - 1 cup Besan (Gram flour)
+  - 0.5 tsp Ajwain & Turmeric
+
+**Preparation Steps:**
+  1. **Prepare Sandwiches**: Spread potato masala on a bread slice, cover with another, cut diagonally into two triangles.
+  2. **Make Batter**: Whisk besan, water, salt, ajwain, and turmeric into a medium-thick batter.
+  3. **Dip & Fry**: Dip bread triangle in besan batter, coating all sides. Slide into hot oil, deep fry until golden-crisp.
+
+---
+
+## 45. Crispy Onion Pakoda
+- **URL**: https://cook-with-prem.vercel.app/recipe/onion-pakoda
+- **Category**: Snacks | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 10 mins | **Total Time**: 15 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Classic Indian tea-time fritters made with sliced onions, gram flour, and green herbs.
+- **Tools Needed**: Mixing Bowl, Frying Pot
+
+**Ingredients:**
+  - 3 medium Onions (sliced thin)
+  - 0.75 cup Besan
+  - 2 tbsp Rice Flour (for crunch)
+  - 2 tbsp Green chilies & Coriander
+
+**Preparation Steps:**
+  1. **Macerate Onions**: Mix sliced onions with salt, let rest for 5 minutes. Onions will release moisture.
+  2. **Add Flours**: Add besan, rice flour, green chilies, coriander, ginger, and chili powder. Mix with hands without adding water.
+  3. **Fry Fritters**: Drop small portions of the sticky onion mixture into hot oil. Fry until crispy golden brown.
+**FAQs:**
+  - Q: Do I need water? A: No, onion juice is usually enough to bind the flour, rendering pakodas extra crispy.
+
+---
+
+## 46. Aloo Tikki
+- **URL**: https://cook-with-prem.vercel.app/recipe/aloo-tikki
+- **Category**: Snacks | **Cuisine**: North Indian Street Food | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Crispy spiced potato patties served with curd, sweet tamarind chutney, and green herb chutney.
+- **Tools Needed**: Shallow Fry Pan, Bowl
+
+**Ingredients:**
+  - 3 large Boiled Potatoes (mashed)
+  - 3 tbsp Breadcrumbs or Cornflour
+  - 1 tsp Chaat Masala & Chilli flakes
+  - 3 tbsp Oil (for shallow frying)
+
+**Preparation Steps:**
+  1. **Form Patties**: Mix mashed potatoes, cornflour, salt, green chili, and chaat masala. Shape into round flat discs.
+  2. **Shallow Fry**: Shallow fry patties on a griddle with oil on medium flame until outer crust is crispy golden.
+  3. **Garnish**: Serve hot, topped with sweet yogurt, tamarind chutney, mint chutney, and sev.
+
+---
+
+## 47. Crispy Veg Cutlet
+- **URL**: https://cook-with-prem.vercel.app/recipe/veg-cutlet
+- **Category**: Snacks | **Cuisine**: Indian Starter | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Deep-fried or pan-fried crispy patties containing mashed mixed vegetables coated in breadcrumbs.
+- **Tools Needed**: Frying Pan, Plate
+
+**Ingredients:**
+  - 1.5 cups Mixed boiled vegetables (carrot, peas, potato)
+  - 0.5 cup Breadcrumbs
+  - 2 tbsp Maida (for slurry)
+
+**Preparation Steps:**
+  1. **Form Cutlets**: Mash veggies with ginger, chilies, spice powder, and 2 tbsp breadcrumbs. Shape into ovals.
+  2. **Coat**: Dip each patty in thin maida-water slurry, then roll in breadcrumbs to coat completely.
+  3. **Fry**: Shallow or deep fry in hot oil until outer shell is completely golden and crispy.
+
+---
+
+## 48. Veg Spring Roll
+- **URL**: https://cook-with-prem.vercel.app/recipe/spring-roll
+- **Category**: Snacks | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 20 mins | **Cook Time**: 15 mins | **Total Time**: 35 mins | **Servings**: 3 | **Difficulty**: Medium
+- **Summary**: Crispy fried wrappers stuffed with seasoned stir-fried vegetables and noodles.
+- **Tools Needed**: Deep Fry Pan, Frying Tongs
+
+**Ingredients:**
+  - 6 sheets Spring Roll Wrappers
+  - 1 cup Stir-fried vegetables (shredded cabbage, carrots)
+  - 1 tsp Soy sauce & Vinegar
+
+**Preparation Steps:**
+  1. **Stir Fry Stuffing**: Stir fry cabbage, carrots, bell peppers, soy sauce, and black pepper on high heat for 2 minutes. Let cool.
+  2. **Roll Wrappers**: Place stuffing on wrapper. Fold sides and roll tightly. Seal the end with a maida-water paste.
+  3. **Deep Fry**: Deep fry in hot oil until crispy and golden-yellow. Slice diagonally and serve with sweet chili sauce.
+
+---
+
+## 49. Veg Steamed Momos
+- **URL**: https://cook-with-prem.vercel.app/recipe/veg-momos
+- **Category**: Snacks | **Cuisine**: Tibetan / Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 25 mins | **Cook Time**: 12 mins | **Total Time**: 37 mins | **Servings**: 3 | **Difficulty**: Hard
+- **Summary**: Popular Tibetan dumplings stuffed with sautéed finely chopped cabbage and onions, steamed to perfection.
+- **Tools Needed**: Momo Steamer / Pot, Rolling Pin
+
+**Ingredients:**
+  - 1 cup Maida (for wrapper)
+  - 1.5 cups Cabbage & Carrot (finely grated)
+  - 1 tbsp Garlic (finely chopped)
+
+**Preparation Steps:**
+  1. **Sauté Stuffing**: Sauté garlic, grated cabbage, carrots, and onions in oil with soy sauce and black pepper. Dry fully.
+  2. **Shape Dumplings**: Roll small dough circles, thin at edges. Place stuffing in middle, pleat, and seal to form momos.
+  3. **Steam**: Steam momos in a preheated steamer for 10-12 minutes until dough turns translucent. Serve with red spicy momo chutney.
+**FAQs:**
+  - Q: How do I know momos are cooked? A: The outer dough will become non-sticky and slightly translucent when cooked.
+
+---
+
+## 50. Dahi Vada
+- **URL**: https://cook-with-prem.vercel.app/recipe/dahi-vada
+- **Category**: Snacks | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Prep Time**: 20 mins | **Cook Time**: 15 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Hard
+- **Summary**: Soft lentil fritters soaked in sweet creamy yogurt and drizzled with dry roasted cumin, red chili, and sweet chutneys.
+- **Tools Needed**: Blender, Frying Pan, Warm water bowl
+
+**Ingredients:**
+  - 1 cup Urad Dal (soaked 4 hours)
+  - 2 cups Yogurt (sweetened)
+  - 3 tbsp Tamarind & Mint Chutneys
+  - 1 tsp Roasted Cumin Powder & Black Salt
+
+**Preparation Steps:**
+  1. **Grind & Fry Vadas**: Grind urad dal into a thick batter. Whisk vigorously to trap air. Deep fry scoops of batter into round vadas.
+  2. **Soak in Water**: Drop fried vadas into warm water, let soak for 15 minutes. Squeeze gently between palms to remove water.
+  3. **Serve with Dahi**: Place vadas in a dish, cover with chilled sweet yogurt, drizzle chutneys, sprinkle cumin powder, black salt, and red chili powder.
+
+---
+
+## 51. Mumbai Pav Bhaji
+- **URL**: https://cook-with-prem.vercel.app/recipe/pav-bhaji
+- **Category**: Snacks | **Cuisine**: Mumbai Street Food | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 25 mins | **Total Time**: 40 mins | **Servings**: 3 | **Difficulty**: Medium
+- **Summary**: Thick vegetable curry (bhaji) cooked with a special spice blend and served with soft butter-toasted buns (pav).
+- **Tools Needed**: Flat Tawa / Large Pan, Potato Masher
+
+**Ingredients:**
+  - 2 cups Potatoes, Cauliflower, Peas (boiled & mashed)
+  - 1 cup Onions & Tomatoes (chopped)
+  - 3 tbsp Pav Bhaji Masala & Butter
+  - 6 pcs Pav (buns)
+
+**Preparation Steps:**
+  1. **Boil & Mash Veggies**: Pressure cook potatoes, peas, and cauliflower. Mash completely.
+  2. **Prepare Bhaji**: Sauté onions, capsicum, and tomato. Add Pav Bhaji Masala, mashed veggies, butter, red color (optional), and water. Simmer and mash on a flat tawa for 10 minutes.
+  3. **Toast Pav**: Slice pav. Toast on griddle with lots of butter, coriander, and a pinch of pav bhaji masala. Serve hot with bhaji, lemon, and onions.
+
+---
+
+## 52. Street Style Veg Noodles
+- **URL**: https://cook-with-prem.vercel.app/recipe/veg-noodles
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Stir-fried noodles tossed with cabbage, carrots, bell peppers, soy sauce, and white pepper.
+- **Tools Needed**: Wok, Colander
+
+**Ingredients:**
+  - 150 g Noodles
+  - 1 tbsp Soy Sauce & Vinegar
+  - 1 cup Sliced Cabbage & Carrots
+
+**Preparation Steps:**
+  1. **Boil Noodles**: Boil noodles in salted water until al dente. Drain and toss with 1 tsp oil.
+  2. **Stir Fry**: Stir fry chopped garlic, sliced onions, cabbage, bell peppers on high heat for 2 minutes.
+  3. **Combine**: Add noodles, soy sauce, green chili sauce, vinegar, black pepper, and salt. Toss on high heat for 2 minutes.
+
+---
+
+## 53. Veg Hakka Noodles
+- **URL**: https://cook-with-prem.vercel.app/recipe/hakka-noodles
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Chinese-style thin noodles tossed with crunchy sliced vegetables and mild seasoning.
+- **Tools Needed**: Wok, Tongs
+
+**Ingredients:**
+  - 150 g Hakka Noodles
+  - 1.5 cups Cabbage, Bell Pepper, Carrot
+  - 1 tbsp Soy Sauce
+
+**Preparation Steps:**
+  1. **Boil Noodles**: Cook Hakka noodles, drain and cool.
+  2. **Stir Fry**: Stir fry julienned vegetables in a smoking hot wok with garlic and oil for 2 minutes.
+  3. **Sauce & Toss**: Add noodles, soy sauce, vinegar, and white pepper. Toss quickly and serve hot.
+
+---
+
+## 54. Schezwan Noodles
+- **URL**: https://cook-with-prem.vercel.app/recipe/schezwan-noodles
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 12 mins | **Total Time**: 22 mins | **Servings**: 2 | **Difficulty**: Medium
+- **Summary**: Fiery, spicy stir-fried noodles tossed with red Schezwan sauce, garlic, and crisp veggies.
+- **Tools Needed**: Wok
+
+**Ingredients:**
+  - 150 g Noodles (boiled)
+  - 2 tbsp Schezwan Sauce (spicy)
+  - 1 tbsp Garlic (chopped)
+  - 1 cup Sliced Bell Peppers & Spring Onions
+
+**Preparation Steps:**
+  1. **Sauté Aromatics**: Sauté chopped garlic and spring onion whites in oil on high heat.
+  2. **Add Schezwan Sauce**: Stir in Schezwan sauce, then toss in bell peppers and cook for 1 minute.
+  3. **Mix Noodles**: Add boiled noodles, toss vigorously to combine, and top with spring onion greens.
+
+---
+
+## 55. Veg Manchurian Gravy
+- **URL**: https://cook-with-prem.vercel.app/recipe/veg-manchurian
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 20 mins | **Total Time**: 35 mins | **Servings**: 3 | **Difficulty**: Medium
+- **Summary**: Fried vegetable balls tossed in a tangy, sweet, and savory Manchurian sauce made with soy sauce and garlic.
+- **Tools Needed**: Deep Fry Pot, Wok, Bowl
+
+**Ingredients:**
+  - 1.5 cups Grated Cabbage & Carrot
+  - 3 tbsp Corn flour & Maida
+  - 1.5 tbsp Soy Sauce, Chili Sauce, Ketchup
+  - 1 tbsp Garlic & Ginger (chopped)
+
+**Preparation Steps:**
+  1. **Form Manchurian Balls**: Mix grated vegetables, flour, cornstarch, salt, and pepper. Shape into small balls and deep fry until crispy brown.
+  2. **Make Manchurian Sauce**: Sauté garlic, ginger, and green chilies. Add onions, soy sauce, chili sauce, ketchup, vinegar, and cornflour-water slurry to thicken.
+  3. **Assemble**: Add fried veggie balls to the bubbling gravy. Cook for 2 minutes and serve hot with fried rice.
+
+---
+
+## 56. Chilli Potato
+- **URL**: https://cook-with-prem.vercel.app/recipe/chilli-potato
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: Crispy fried potato fingers tossed in a spicy, sweet, and sour chili sauce.
+- **Tools Needed**: Frying Pan, Wok
+
+**Ingredients:**
+  - 3 medium Potatoes (cut into fingers)
+  - 2 tbsp Cornstarch
+  - 1 tbsp Soy Sauce & Red Chilli Sauce
+  - 1.5 cups Capsicum & Onion (sliced)
+
+**Preparation Steps:**
+  1. **Fry Potatoes**: Coat potato fingers with dry cornstarch. Deep fry in hot oil until very crispy.
+  2. **Prepare Spicy Base**: Sauté garlic, ginger, sliced onions, and capsicum. Pour soy sauce, chili sauce, and salt.
+  3. **Toss**: Toss fried crispy potatoes in the prepared sauce on high heat. Serve immediately.
+
+---
+
+## 57. Honey Chilli Potato
+- **URL**: https://cook-with-prem.vercel.app/recipe/honey-chilli-potato
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Medium
+- **Summary**: Sweet and spicy appetizer made with crispy fried potato fingers glazed with honey and sesame seeds.
+- **Tools Needed**: Wok, Fryer
+
+**Ingredients:**
+  - 3 medium Potatoes (cut into fingers)
+  - 2 tbsp Honey
+  - 1 tbsp Red Chili Sauce
+  - 1 tsp Toasted Sesame Seeds
+
+**Preparation Steps:**
+  1. **Fry Potatoes**: Coat potato fingers in cornstarch batter and deep fry until crunchy.
+  2. **Make Honey Sauce**: Sauté garlic, add chili sauce, soy sauce, and a little water. Turn off heat, then stir in honey.
+  3. **Glaze**: Toss fried potatoes in the sweet sauce, sprinkle toasted sesame seeds, and serve hot.
+**FAQs:**
+  - Q: Why turn off heat before adding honey? A: Heating honey at high temperatures can degrade its flavor and quality.
+
+---
+
+## 58. Classic Veg Fried Rice
+- **URL**: https://cook-with-prem.vercel.app/recipe/veg-fried-rice-chinese
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: A simple Indo-Chinese fried rice stir-fried with vegetables, soy sauce, and white pepper powder.
+- **Tools Needed**: Wok, Spatula
+
+**Ingredients:**
+  - 2 cups Pre-cooked Basmati Rice (chilled)
+  - 0.5 cup Finely chopped carrots & beans
+  - 1 tsp Soy Sauce & White Pepper
+
+**Preparation Steps:**
+  1. **Stir Fry Veggies**: Sauté garlic and spring onions in sesame oil on high heat. Add carrots and beans. Stir fry for 2 minutes.
+  2. **Add Rice**: Add chilled cooked rice, salt, soy sauce, and white pepper.
+  3. **Toss**: Toss on high heat for 1 minute until fragrant. Garnish with spring onions.
+
+---
+
+## 59. Gobi Manchurian
+- **URL**: https://cook-with-prem.vercel.app/recipe/gobi-manchurian
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 18 mins | **Total Time**: 33 mins | **Servings**: 3 | **Difficulty**: Medium
+- **Summary**: Crispy cauliflower florets fried and tossed in a tangy, spicy Manchurian sauce.
+- **Tools Needed**: Deep Fry Pot, Wok
+
+**Ingredients:**
+  - 2 cups Cauliflower (Gobi) florets
+  - 2 tbsp Corn flour & Maida
+  - 1 tbsp Garlic, Ginger & Green chilies
+  - 1 tbsp Soy sauce & Chilli sauce
+
+**Preparation Steps:**
+  1. **Fry Gobi**: Coat gobi florets in cornflour-maida batter. Deep fry until crispy golden.
+  2. **Make Sauce**: Sauté garlic, ginger, and onions. Add soy sauce, chili sauce, ketchup, vinegar, and a small cornflour slurry to make a glaze.
+  3. **Toss**: Add fried gobi and toss quickly on high heat so the florets stay crunchy.
+
+---
+
+## 60. Crispy Corn
+- **URL**: https://cook-with-prem.vercel.app/recipe/crispy-corn
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese / Barbeque | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Fried sweet corn kernels tossed with onions, green chilies, and tangy chaat spices.
+- **Tools Needed**: Frying Pot, Mixing Bowl
+
+**Ingredients:**
+  - 1.5 cups Sweet Corn (boiled)
+  - 2 tbsp Cornstarch & Rice flour
+  - 1 tsp Chaat Masala & Lime juice
+  - 0.25 cup Onions & Coriander (chopped)
+
+**Preparation Steps:**
+  1. **Coat Corn**: Dry boiled sweet corn completely. Coat with cornstarch, rice flour, salt, and pepper.
+  2. **Deep Fry**: Deep fry corn in hot oil until they turn crispy golden and float. Drain.
+  3. **Season**: Toss fried corn with chopped onions, green chilies, chaat masala, and fresh lemon juice. Serve hot.
+**FAQs:**
+  - Q: Why do corn kernels pop during frying? A: Moisture inside kernels causes them to pop. Ensure corn is well dried and coated.
+
+---
+
+## 61. Indo-Chinese Spring Rolls
+- **URL**: https://cook-with-prem.vercel.app/recipe/veg-spring-rolls-chinese
+- **Category**: Indo-Chinese | **Cuisine**: Chinese | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Medium
+- **Summary**: Crispy golden spring rolls stuffed with sautéed cabbage, spring onions, and bean sprouts.
+- **Tools Needed**: Wok, Fryer
+
+**Ingredients:**
+  - 6 sheets Spring Roll Wrappers
+  - 1.5 cups Shredded Cabbage, Carrots & Capsicum
+  - 1 tsp Garlic, Soy Sauce, Vinegar
+
+**Preparation Steps:**
+  1. **Cook Stuffing**: Sauté garlic and julienned veggies in oil, add soy sauce, vinegar, and pepper. Do not overcook.
+  2. **Fill & Seal**: Place stuffing in wrappers, roll tight, seal with cornflour paste.
+  3. **Fry Crisp**: Deep fry until golden brown and super crispy. Serve with chili sauce.
+
+---
+
+## 62. Gulab Jamun
+- **URL**: https://cook-with-prem.vercel.app/recipe/gulab-jamun
+- **Category**: Desserts | **Cuisine**: Indian Sweets | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 20 mins | **Total Time**: 35 mins | **Servings**: 6 | **Difficulty**: Hard
+- **Summary**: Classic Indian sweet dumpling made from milk solids (khoya) fried and soaked in cardamom sugar syrup.
+- **Tools Needed**: Deep frying pan, Saucepan for syrup
+
+**Ingredients:**
+  - 1 cup Khoya / Mawa (soft)
+  - 2 tbsp Maida (all-purpose flour)
+  - pinch Baking Powder
+  - 1.5 cups Sugar
+  - 1 cup Water & Cardamom
+
+**Preparation Steps:**
+  1. **Make Sugar Syrup**: Boil sugar, water, and cardamoms together for 5 minutes until sticky but not forming threads. Keep warm.
+  2. **Form Dough Balls**: Mash khoya and maida into a soft dough without cracks. Shape into smooth small round balls.
+  3. **Fry & Soak**: Deep fry balls in ghee or oil on very low flame until deep golden-brown. Drain and soak in warm syrup for 2 hours.
+**FAQs:**
+  - Q: Why did my gulab jamuns break during frying? A: If the dough is too dry or has cracks, they will disintegrate. Add a few drops of milk to smooth the dough.
+
+---
+
+## 63. Rasmalai
+- **URL**: https://cook-with-prem.vercel.app/recipe/rasmalai
+- **Category**: Desserts | **Cuisine**: Bengali | **Diet**: Vegetarian
+- **Prep Time**: 20 mins | **Cook Time**: 40 mins | **Total Time**: 60 mins | **Servings**: 5 | **Difficulty**: Hard
+- **Summary**: Soft paneer discs (chenna) soaked in sweet thickened milk flavored with cardamom, saffron, and pistachios.
+- **Tools Needed**: Boiling Pot, Cheesecloth, Whisk
+
+**Ingredients:**
+  - 1.5 liters Milk (for chenna & rabri)
+  - 2 tbsp Lemon Juice (to curdle milk)
+  - 1 cup Sugar
+  - pinch Saffron & Cardamom
+
+**Preparation Steps:**
+  1. **Make Chenna**: Curdle boiling milk with lemon juice. Strain in cheesecloth, wash, and squeeze water. Knead chenna until smooth, shape into small flat discs.
+  2. **Boil in Syrup**: Cook chenna discs in boiling light sugar syrup for 15 minutes. They will double in size.
+  3. **Soak in Rabri**: Prepare rabri by reducing milk to half with saffron and sugar. Squeeze syrup from chenna discs and transfer into warm rabri. Chill and serve.
+
+---
+
+## 64. Bengali Rasgulla
+- **URL**: https://cook-with-prem.vercel.app/recipe/rasgulla
+- **Category**: Desserts | **Cuisine**: Bengali | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 25 mins | **Total Time**: 40 mins | **Servings**: 4 | **Difficulty**: Hard
+- **Summary**: Spongy and soft cottage cheese balls boiled in a light sugar syrup.
+- **Tools Needed**: Cooking Pot, Muslin cloth
+
+**Ingredients:**
+  - 1 liter Cow Milk
+  - 2 tbsp Lemon Juice
+  - 1 cup Sugar
+  - 4 cups Water
+
+**Preparation Steps:**
+  1. **Extract Chenna**: Curdle boiling milk with lemon juice. Strain and hang chenna in cloth for 45 minutes to drain water.
+  2. **Knead Chenna**: Knead chenna for 10 minutes until it releases grease. Roll into smooth small balls.
+  3. **Boil in Syrup**: Boil sugar and water. Add chenna balls, cover tightly, and boil on high flame for 15 minutes. Let cool.
+
+---
+
+## 65. Gajar Ka Halwa
+- **URL**: https://cook-with-prem.vercel.app/recipe/gajar-ka-halwa
+- **Category**: Desserts | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 35 mins | **Total Time**: 50 mins | **Servings**: 4 | **Difficulty**: Medium
+- **Summary**: Traditional Punjabi dessert made with red carrots cooked in milk, sugar, ghee, and khoya.
+- **Tools Needed**: Heavy-bottomed Kadai, Grater
+
+**Ingredients:**
+  - 500 g Red Carrots (grated)
+  - 2 cups Milk
+  - 0.5 cup Sugar
+  - 2 tbsp Ghee & Cardamom
+
+**Preparation Steps:**
+  1. **Simmer Carrots**: Cook grated carrots and milk in a heavy kadhai until all the milk evaporates.
+  2. **Add Sugar & Ghee**: Add sugar and ghee. Stir constantly and cook for 10 minutes until mixture shines.
+  3. **Garnish**: Mix in cardamom powder, chopped almonds, and cashews. Serve hot.
+**FAQs:**
+  - Q: Can I use condensed milk? A: Yes, you can substitute milk and sugar with condensed milk for a quicker halwa.
+
+---
+
+## 66. Suji Ka Halwa
+- **URL**: https://cook-with-prem.vercel.app/recipe/suji-halwa
+- **Category**: Desserts | **Cuisine**: Indian Sweets | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 15 mins | **Total Time**: 20 mins | **Servings**: 4 | **Difficulty**: Easy
+- **Summary**: Quick semolina sweet pudding prepared with roasted suji, ghee, sugar, and nuts.
+- **Tools Needed**: Saucepan, Pan
+
+**Ingredients:**
+  - 1 cup Suji (Semolina)
+  - 0.5 cup Ghee
+  - 1 cup Sugar & Water
+  - 2 tbsp Almonds & Cashews (sliced)
+
+**Preparation Steps:**
+  1. **Boil Sugar Water**: Boil water and sugar in a pot until sugar dissolves. Keep hot.
+  2. **Roast Suji**: Melt ghee in a pan, roast suji on low heat until golden brown and fragrant.
+  3. **Combine**: Pour sugar water into roasted suji slowly, stirring continuously to prevent lumps. Cook until thick.
+
+---
+
+## 67. Traditional Rice Kheer
+- **URL**: https://cook-with-prem.vercel.app/recipe/kheer
+- **Category**: Desserts | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 30 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Easy
+- **Summary**: Creamy cardamom-spiced Indian rice pudding made by slow-cooking basmati rice with full cream milk.
+- **Tools Needed**: Heavy Pot, Spatula
+
+**Ingredients:**
+  - 1 liter Full Cream Milk
+  - 0.25 cup Basmati Rice (soaked)
+  - 0.5 cup Sugar
+  - pinch Cardamom & Saffron
+
+**Preparation Steps:**
+  1. **Boil Milk & Rice**: Bring milk to a boil. Add soaked rice, simmer on low heat.
+  2. **Slow Cook**: Cook for 25 minutes, stirring frequently, until rice is soft and milk becomes creamy.
+  3. **Sweeten & Spice**: Add sugar, cardamom powder, and saffron. Cook for 5 minutes. Serve warm or cold.
+
+---
+
+## 68. Chawal Ki Kheer
+- **URL**: https://cook-with-prem.vercel.app/recipe/rice-kheer
+- **Category**: Desserts | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 30 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Easy
+- **Summary**: Rich, delicious, slow-cooked rice pudding served cold and garnished with almonds and pistachios.
+- **Tools Needed**: Pot
+
+**Ingredients:**
+  - 1 liter Milk
+  - 0.25 cup Basmati Rice
+  - 0.5 cup Sugar
+
+**Preparation Steps:**
+  1. **Boil**: Boil rice and milk together on low flame.
+  2. **Thicken**: Stir constantly until rice grains mash easily and milk thickens.
+  3. **Sweeten**: Add sugar and dry nuts. Mix well and chill before serving.
+
+---
+
+## 69. Instant Jalebi
+- **URL**: https://cook-with-prem.vercel.app/recipe/jalebi
+- **Category**: Desserts | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 4 | **Difficulty**: Hard
+- **Summary**: Crispy, juicy sweet spirals made of fermented flour batter deep-fried and dipped in sugar syrup.
+- **Tools Needed**: Squeeze bottle or Piping bag, Flat Frying Pan, Tongs
+
+**Ingredients:**
+  - 1 cup Maida
+  - 2 tbsp Yogurt
+  - 0.5 tsp Baking Soda
+  - 1 cup Sugar Syrup
+
+**Preparation Steps:**
+  1. **Make Batter**: Mix maida, yogurt, baking soda, and water into a smooth batter. It should be thick but pourable.
+  2. **Pipe spirals**: Pour batter in squeeze bottle. Squeeze spirals into flat hot oil/ghee.
+  3. **Soak**: Fry until crisp on both sides, then slide immediately into warm sugar syrup. Soak for 2 minutes.
+
+---
+
+## 70. Lachha Rabri
+- **URL**: https://cook-with-prem.vercel.app/recipe/rabri
+- **Category**: Desserts | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 45 mins | **Total Time**: 50 mins | **Servings**: 3 | **Difficulty**: Hard
+- **Summary**: Sweet condensed-milk dish made by boiling milk on low heat until it becomes rich and cream-layered.
+- **Tools Needed**: Broad Kadai, Spatula
+
+**Ingredients:**
+  - 1.5 liters Full-cream Milk
+  - 3 tbsp Sugar
+  - 1 tsp Kevra Water & Cardamom
+
+**Preparation Steps:**
+  1. **Gather Malai**: Bring milk to a boil in a broad pan. Keep collecting the cream (malai) layers to the sides of the pan.
+  2. **Reduce Milk**: Continue reducing milk on low heat until it reaches 1/3 of its volume.
+  3. **Combine & Sweeten**: Scrape all cream layers from the sides back into the milk, add sugar and cardamom. Cool and serve.
+
+---
+
+## 71. Moong Dal Halwa
+- **URL**: https://cook-with-prem.vercel.app/recipe/moong-dal-halwa
+- **Category**: Desserts | **Cuisine**: Rajasthani | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 40 mins | **Total Time**: 55 mins | **Servings**: 4 | **Difficulty**: Hard
+- **Summary**: Rich traditional Rajasthani sweet made of split yellow lentils, ghee, sugar, and cardamoms.
+- **Tools Needed**: Heavy-bottomed Pan, Stirring spoon
+
+**Ingredients:**
+  - 1 cup Moong Dal (soaked & ground)
+  - 1 cup Ghee
+  - 1 cup Sugar & Milk
+
+**Preparation Steps:**
+  1. **Roast ground dal**: Melt ghee, add coarsely ground moong dal. Sauté on low flame, stirring constantly, until it turns golden-brown.
+  2. **Add Milk & Sugar**: Pour in hot milk and sugar syrup. Stir constantly to avoid lumps.
+  3. **Simmer**: Simmer until the ghee separates from the sides of the halwa. Garnish with dry nuts.
+**FAQs:**
+  - Q: Why does it require so much stirring? A: Moong dal tends to stick to the pan easily, so continuous stirring on low heat is essential.
+
+---
+
+## 72. Mango Shake
+- **URL**: https://cook-with-prem.vercel.app/recipe/mango-shake
+- **Category**: Beverages | **Cuisine**: Indian Beverages | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Thick, creamy, and sweet mango milkshake blended with ripe mango pulp and chilled milk.
+- **Tools Needed**: Blender, Serving Glasses
+
+**Ingredients:**
+  - 2 large Ripe Mangoes (chopped)
+  - 2 cups Chilled Milk
+  - 2 tbsp Sugar / Honey
+
+**Preparation Steps:**
+  1. **Blend Mango**: Blend mango pulp and sugar into a smooth paste.
+  2. **Add Milk**: Add chilled milk and ice cubes, blend again for 1 minute until smooth.
+  3. **Serve**: Pour into glasses, garnish with chopped nuts and mango chunks.
+
+---
+
+## 73. Banana Milkshake
+- **URL**: https://cook-with-prem.vercel.app/recipe/banana-shake
+- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Creamy and energizing milkshake blended with ripe bananas, chilled milk, and honey.
+- **Tools Needed**: Blender
+
+**Ingredients:**
+  - 2 pcs Ripe Bananas
+  - 2 cups Milk (chilled)
+  - 1.5 tbsp Honey
+
+**Preparation Steps:**
+  1. **Blend Bananas**: Slice bananas and blend with honey and half cup of milk until smooth.
+  2. **Blend Shake**: Add remaining milk and blend for 30 seconds.
+  3. **Pour**: Pour into glasses, top with a pinch of cardamom powder or cinnamon.
+
+---
+
+## 74. Cafe Style Cold Coffee
+- **URL**: https://cook-with-prem.vercel.app/recipe/cold-coffee
+- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Rich, creamy, and chocolaty cold coffee blended to frothy perfection.
+- **Tools Needed**: Blender
+
+**Ingredients:**
+  - 2 cups Chilled Milk
+  - 1.5 tbsp Instant Coffee Powder
+  - 3 tbsp Sugar
+
+**Preparation Steps:**
+  1. **Dissolve Coffee**: Dissolve coffee and sugar in 2 tbsp warm water.
+  2. **Blend**: Add coffee mixture, chilled milk, and ice cubes to a blender. Blend on high speed for 1 minute until frothy.
+  3. **Serve**: Pour into chocolate-drizzled glasses, spoon foam on top.
+
+---
+
+## 75. Sweet Punjabi Lassi
+- **URL**: https://cook-with-prem.vercel.app/recipe/lassi
+- **Category**: Beverages | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Thick and creamy traditional Punjabi yogurt-based cold beverage flavored with cardamom and saffron.
+- **Tools Needed**: Blender or Hand Churner (Madani)
+
+**Ingredients:**
+  - 2 cups Fresh Thick Curd (Yogurt)
+  - 4 tbsp Sugar
+  - 0.5 tsp Cardamom Powder
+  - 1 tbsp Malai / Cream (for topping)
+
+**Preparation Steps:**
+  1. **Churn Curd**: In a pitcher, whisk or churn curd, sugar, and cardamoms with ice cubes until thick and frothy.
+  2. **Serve**: Pour into clay glasses, top with a spoonful of thick malai and chopped pistachios.
+
+---
+
+## 76. Honey Lemon Green Tea
+- **URL**: https://cook-with-prem.vercel.app/recipe/green-tea
+- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian
+- **Prep Time**: 2 mins | **Cook Time**: 3 mins | **Total Time**: 5 mins | **Servings**: 1 | **Difficulty**: Easy
+- **Summary**: Healthy and relaxing hot drink made with green tea leaves, lemon juice, and honey.
+- **Tools Needed**: Cup, Kettle
+
+**Ingredients:**
+  - 1 bag Green Tea Bag or leaves
+  - 1 cup Water
+  - 1 tsp Honey
+  - 1 pc Lemon slice
+
+**Preparation Steps:**
+  1. **Boil Water**: Heat water until hot but not boiling (around 80°C).
+  2. **Steep Tea**: Pour water over green tea bag/leaves. Steep for 2-3 minutes. Remove bag.
+  3. **Season**: Stir in honey and a squeeze of fresh lemon juice.
+**FAQs:**
+  - Q: Why not use boiling water? A: Boiling water makes green tea leaves taste bitter.
+
+---
+
+## 77. Fresh Lemon Juice (Shikanji)
+- **URL**: https://cook-with-prem.vercel.app/recipe/lemon-juice
+- **Category**: Beverages | **Cuisine**: Indian Beverages | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Cooling summer lemonade seasoned with black salt, sugar, and roasted cumin powder.
+- **Tools Needed**: Pitcher, Squeezer
+
+**Ingredients:**
+  - 2 large Lemon (juiced)
+  - 2 cups Chilled Water
+  - 3 tbsp Sugar
+  - 0.5 tsp Black Salt & Roasted Cumin
+
+**Preparation Steps:**
+  1. **Mix Sweetener**: Dissolve sugar in lemon juice and water.
+  2. **Add Spices**: Stir in black salt, roasted cumin powder, and torn mint leaves.
+  3. **Chill**: Add ice cubes and serve chilled.
+
+---
+
+## 78. Fresh Watermelon Juice
+- **URL**: https://cook-with-prem.vercel.app/recipe/watermelon-juice
+- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: 100% natural, refreshing cold watermelon juice blended with a touch of mint.
+- **Tools Needed**: Blender, Sieve
+
+**Ingredients:**
+  - 3 cups Watermelon chunks (seeded)
+  - 1 tsp Lime juice
+  - few Mint leaves
+
+**Preparation Steps:**
+  1. **Blend Fruit**: Blend watermelon chunks and mint leaves until liquefied.
+  2. **Strain**: Strain through a sieve to remove pulp if desired.
+  3. **Serve Chilled**: Pour into glasses over ice, squeeze in a little lime juice.
+
+---
+
+## 79. Kesar Badam Milk
+- **URL**: https://cook-with-prem.vercel.app/recipe/badam-milk
+- **Category**: Beverages | **Cuisine**: Indian Beverages | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 2 | **Difficulty**: Medium
+- **Summary**: Chilled sweet milk drink enriched with almond paste, cardamoms, and saffron threads.
+- **Tools Needed**: Blender, Cooking Pot
+
+**Ingredients:**
+  - 2 cups Milk
+  - 15 pcs Almonds (soaked & peeled)
+  - pinch Saffron threads
+  - 2 tbsp Sugar
+
+**Preparation Steps:**
+  1. **Almond Paste**: Grind soaked almonds with a splash of milk into a smooth paste.
+  2. **Boil Milk**: Boil milk with sugar, saffron, and cardamoms. Add almond paste.
+  3. **Simmer & Cool**: Simmer on low heat for 10 minutes until slightly thickened. Cool and chill before serving.
+
+---
+
+## 80. Rich Hot Chocolate
+- **URL**: https://cook-with-prem.vercel.app/recipe/hot-chocolate
+- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian
+- **Prep Time**: 2 mins | **Cook Time**: 10 mins | **Total Time**: 12 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Thick, decadent, and creamy hot chocolate made with pure cocoa and chopped dark chocolate.
+- **Tools Needed**: Saucepan, Whisk
+
+**Ingredients:**
+  - 2 cups Whole Milk
+  - 2 tbsp Cocoa Powder
+  - 50 g Dark Chocolate (chopped)
+  - 1.5 tbsp Sugar
+
+**Preparation Steps:**
+  1. **Whisk Cocoa**: In a saucepan, whisk milk, cocoa powder, and sugar together until no lumps remain.
+  2. **Melt Chocolate**: Heat on medium flame until hot but not boiling. Add chopped dark chocolate, stirring constantly until melted.
+  3. **Thicken**: Simmer gently for 2 minutes until rich and thick. Serve hot topped with marshmallows or whipped cream.
+
+---
+
+## 81. Masala Chai
+- **URL**: https://cook-with-prem.vercel.app/recipe/masala-chai
+- **Category**: Beverages | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Prep Time**: 5 mins | **Cook Time**: 10 mins | **Total Time**: 15 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: A classic Indian spiced tea brewed with fresh ginger, cardamom, and strong tea leaves for a comforting warm hug.
+- **Tools Needed**: Saucepan, Tea Strainer
+
+**Ingredients:**
+  - 1 cup Water
+  - 1 cup Milk
+  - 2 tsp Black Tea Leaves
+  - 2 tsp Sugar
+  - 1 inch Fresh Ginger (crushed)
+  - 2-3 pods Green Cardamom
+
+**Preparation Steps:**
+  1. **Boil Water with Spices**: Crush ginger and cardamom. Add them to a saucepan with water and bring to a boil. Let it simmer for 2 minutes to extract flavors.
+  2. **Brew Tea**: Add black tea leaves to the boiling spiced water and simmer for 1-2 minutes until the color is dark.
+  3. **Add Milk**: Pour in the milk and add sugar. Bring to a boil again, lower the heat, and simmer for another 2-3 minutes.
+  4. **Serve**: Strain the hot tea into cups and enjoy.
+
+---
+
+## 82. South Indian Filter Coffee
+- **URL**: https://cook-with-prem.vercel.app/recipe/filter-coffee
+- **Category**: Beverages | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 5 mins | **Total Time**: 20 mins | **Servings**: 2 | **Difficulty**: Medium
+- **Summary**: Authentic rich and frothy South Indian coffee made using a traditional metal filter and strong coffee decoction.
+- **Tools Needed**: Traditional Coffee Filter, Saucepan
+
+**Ingredients:**
+  - 3 tbsp Filter Coffee Powder
+  - 0.5 cup Boiling Water
+  - 1 cup Full-fat Milk
+  - 2 tsp Sugar
+
+**Preparation Steps:**
+  1. **Prepare Decoction**: Add the coffee powder to the upper compartment of the filter and press lightly. Pour boiling water over it and cover. Let it drip into the lower compartment for 10-15 minutes.
+  2. **Boil Milk**: In a saucepan, bring the full-fat milk to a boil.
+  3. **Mix**: Add sugar to your serving cup (dabarah and tumbler). Pour 2-3 tablespoons of the strong coffee decoction, then fill with the boiling hot milk.
+  4. **Froth**: Pour the coffee back and forth between the dabarah and tumbler a few times to dissolve the sugar and create a thick frothy layer on top. Serve hot.
+
+---
+
+## 83. Amritsari Chole Bhature
+- **URL**: https://cook-with-prem.vercel.app/recipe/chole-bhature
+- **Category**: Lunch & Mains | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 45 mins | **Total Time**: 60 mins | **Servings**: 3 | **Difficulty**: Medium
+- **Summary**: Classic Punjabi style spicy chickpea curry (Chole) served with fluffy, deep-fried leavened bread (Bhature).
+- **Tools Needed**: Pressure Cooker, Deep Frying Pan (Kadai), Rolling Pin
+
+**Ingredients:**
+  - 1 cup Kabuli Chana (Chickpeas)
+  - 2 cups All-Purpose Flour (Maida)
+  - 0.25 cup Yogurt (Dahi)
+  - 2 medium Onions (finely chopped)
+  - 1 cup Tomato Puree
+  - 2 tbsp Chole Masala
+  - 2 cups Oil (for deep frying)
+
+**Preparation Steps:**
+  1. **Soak & Boil Chana**: Soak chickpeas overnight. Pressure cook with tea bags, salt, and water for 5-6 whistles until soft.
+  2. **Make Bhature Dough**: Mix maida, yogurt, a pinch of baking soda, salt, and water. Knead into a smooth dough, cover with a damp cloth, and rest for 2 hours.
+  3. **Cook Chole Gravy**: Sauté chopped onions, ginger-garlic paste, and tomato puree. Add Chole Masala, red chili powder, and cook until oil separates. Stir in the boiled chickpeas with their water and simmer for 20 minutes.
+  4. **Fry Bhature**: Divide bhature dough into balls, roll into ovals. Deep fry in smoking hot oil until puffed and golden brown on both sides. Serve hot with spicy chole, pickles, and onions.
+
+---
+
+## 84. Royal Kashmiri Pulao
+- **URL**: https://cook-with-prem.vercel.app/recipe/kashmiri-pulao
+- **Category**: Rice Dishes | **Cuisine**: Kashmiri | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 20 mins | **Total Time**: 35 mins | **Servings**: 3 | **Difficulty**: Easy
+- **Summary**: A premium, mild, sweet, and aromatic Kashmiri rice dish loaded with dried fruits, nuts, fresh fruits like pomegranate, and saffron-infused milk.
+- **Tools Needed**: Deep Cooking Pot, Small Frying Pan
+
+**Ingredients:**
+  - 1 cup Basmati Rice
+  - 15-20 threads Saffron (Kesar)
+  - 2 tbsp Warm Milk
+  - 2 tbsp Ghee
+  - 0.25 cup Mixed Nuts (Almonds, Cashews, Pistachios)
+  - 2 tbsp Raisins
+  - 0.5 cup Fresh Fruits (Apple chunks, Pomegranate seeds)
+  - few Whole Spices (Cardamom, Cinnamon, Cloves)
+
+**Preparation Steps:**
+  1. **Prepare Saffron Milk & Toast Nuts**: Soak saffron in warm milk. Fry the mixed nuts and raisins in ghee until golden-brown and set aside.
+  2. **Sauté Rice**: In a pot, heat ghee and add cardamom, cinnamon, and cloves. Add soaked Basmati rice and sauté gently for 1 minute.
+  3. **Cook Rice**: Add 2 cups of water, saffron milk, and salt. Bring to a boil, cover, and cook on low heat for 12 minutes until fluffy.
+  4. **Garnish & Serve**: Gently fold in the fried nuts, raisins, fresh apple chunks, and pomegranate seeds before serving warm.
+
+---
+
+## 85. Khaman Dhokla
+- **URL**: https://cook-with-prem.vercel.app/recipe/khaman-dhokla
+- **Category**: Breakfast | **Cuisine**: Gujarati | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 4 | **Difficulty**: Medium
+- **Summary**: Soft, spongy, and juicy steamed gram flour cakes topped with a sweet and tangy tempering of mustard seeds, green chilies, and curry leaves.
+- **Tools Needed**: Dhokla Steamer / Pot, Mixing Bowl, Small tempering pan
+
+**Ingredients:**
+  - 1.5 cups Besan (Gram Flour)
+  - 1 tbsp Lemon Juice
+  - 1 tsp Eno (Fruit Salt)
+  - 1 tsp Mustard Seeds
+  - 10-12 pcs Curry Leaves
+  - 3 pcs Green Chilies (slit)
+  - 2 tbsp Sugar
+
+**Preparation Steps:**
+  1. **Prepare Batter**: Whisk besan, water, lemon juice, turmeric, salt, and 1 tbsp sugar into a smooth batter.
+  2. **Steam**: Grease dhokla plate. Stir Eno fruit salt into the batter until frothy. Pour into plate and steam immediately on high heat for 15 minutes.
+  3. **Make Tempering**: Heat 1 tbsp oil, splutter mustard seeds, green chilies, and curry leaves. Add 1/2 cup of water and 1 tbsp sugar, bring to a boil.
+  4. **Assemble**: Cut cooled dhokla into squares. Pour the hot tempering liquid evenly over them. Garnish with chopped coriander and grated coconut.
+
+---
+
+## 86. Mumbai Sev Puri
+- **URL**: https://cook-with-prem.vercel.app/recipe/sev-puri
+- **Category**: Snacks | **Cuisine**: Mumbai Street Food | **Diet**: Vegetarian
+- **Prep Time**: 15 mins | **Cook Time**: 10 mins | **Total Time**: 25 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Popular Mumbai street food made of flat-toasted puris loaded with potatoes, onions, three signature chutneys (sweet, spicy, garlic), and topped with fine sev.
+- **Tools Needed**: Serving Plate
+
+**Ingredients:**
+  - 12 pcs Flat Puris (papdi)
+  - 2 medium Boiled Potatoes (mashed)
+  - 1 small Onion (finely chopped)
+  - 3 tbsp Sweet Tamarind Chutney
+  - 2 tbsp Spicy Mint-Coriander Chutney
+  - 0.5 cup Fine Sev (Gram flour noodles)
+  - 1 tsp Chaat Masala
+
+**Preparation Steps:**
+  1. **Arrange Puris**: Arrange 12 flat papdi/puris in a single layer on a serving plate.
+  2. **Layer Potatoes & Onions**: Place a spoonful of mashed potatoes on each puri, then sprinkle chopped onions over them.
+  3. **Add Chutneys**: Drizzle tamarind chutney, spicy green chutney, and garlic chutney over each puri.
+  4. **Top with Sev**: Generously cover the puris with fine sev. Sprinkle chaat masala, red chili powder, lime juice, and chopped coriander. Serve immediately.
+
+---
+
+## 87. Premium Kaju Katli
+- **URL**: https://cook-with-prem.vercel.app/recipe/kaju-katli
+- **Category**: Desserts | **Cuisine**: Indian Sweets | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 6 | **Difficulty**: Medium
+- **Summary**: Classic royal Indian sweet made of premium cashew powder and sugar syrup, rolled into smooth thin fudge, and sliced into diamond shapes.
+- **Tools Needed**: Mixer Grinder, Non-stick pan, Butter Paper, Rolling Pin
+
+**Ingredients:**
+  - 1 cup Cashews (Kaju)
+  - 0.5 cup Sugar
+  - 0.25 cup Water
+  - 1 tsp Ghee
+  - 0.25 tsp Cardamom Powder
+
+**Preparation Steps:**
+  1. **Grind Cashews**: Grind cashews to a fine powder in a mixer. Pulse to avoid oil release, then sieve to remove chunks.
+  2. **Boil Syrup**: In a non-stick pan, boil sugar and water until sugar is completely dissolved.
+  3. **Cook Cashew Paste**: Add cashew powder and cook on low heat, stirring continuously, for 8-10 minutes until it forms a smooth non-sticky dough.
+  4. **Roll & Cut**: Transfer dough onto greased butter paper. Knead slightly while warm, place another sheet on top, and roll thin. Cut into diamond shapes and cool.
+
+---
+
+## 88. Schezwan Fried Rice
+- **URL**: https://cook-with-prem.vercel.app/recipe/schezwan-fried-rice
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 2 | **Difficulty**: Easy
+- **Summary**: Fiery and flavor-packed Indo-Chinese fried rice stir-fried with colorful vegetables, garlic, and bold Schezwan sauce.
+- **Tools Needed**: Wok or Large Pan
+
+**Ingredients:**
+  - 2 cups Cooked Basmati Rice (chilled)
+  - 2 tbsp Schezwan Sauce
+  - 0.75 cup Finely chopped vegetables (carrot, beans, cabbage)
+  - 1 tsp Soy Sauce
+  - 2 tbsp Spring Onion greens (chopped)
+
+**Preparation Steps:**
+  1. **Sauté Aromatics**: Sauté chopped garlic, ginger, and spring onion whites in oil on high heat.
+  2. **Stir Fry Veggies**: Add chopped vegetables and stir fry on high flame for 2 minutes to keep them crunchy.
+  3. **Season & Mix**: Stir in Schezwan sauce, soy sauce, vinegar, and salt. Add chilled rice, toss vigorously for 2 minutes, garnish with spring onion greens, and serve hot.

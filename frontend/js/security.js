@@ -7,6 +7,14 @@
 (function () {
     'use strict';
 
+    // Allow search engine, AI search, and accessibility/audit bots to inspect and index freely
+    var ua = (typeof navigator !== 'undefined' && navigator.userAgent) ? navigator.userAgent : '';
+    var isBotOrAudit = (typeof navigator !== 'undefined' && navigator.webdriver) ||
+        /googlebot|google-inspectiontool|bingbot|slurp|duckduckbot|baiduspider|yandexbot|oai-searchbot|gptbot|chatgpt-user|perplexitybot|claudebot|anthropic-ai|applebot|lighthouse|chrome-lighthouse|pagespeed|headlesschrome/i.test(ua);
+    if (isBotOrAudit) {
+        return;
+    }
+
     // 1. Disable Right-Click Context Menu
     document.addEventListener('contextmenu', function (e) {
         e.preventDefault();

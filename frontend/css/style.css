@@ -66,9 +66,10 @@ h1, h2, h3, .logo, .serif {
 }
 
 /* ==========================================================================
-   Animations
+   Animations (Progressive enhancement: visible by default for bots & fast LCP)
    ========================================================================== */
-.reveal, .reveal-up {
+html.reveal-ready .reveal,
+html.reveal-ready .reveal-up {
     opacity: 0;
     transform: translateY(35px) scale(0.98);
     filter: blur(4px);
@@ -79,7 +80,7 @@ h1, h2, h3, .logo, .serif {
 }
 
 /* Directional Reveal Variations */
-.reveal-left {
+html.reveal-ready .reveal-left {
     opacity: 0;
     transform: translateX(-45px) rotate(-1deg);
     filter: blur(4px);
@@ -89,7 +90,7 @@ h1, h2, h3, .logo, .serif {
     will-change: opacity, transform, filter;
 }
 
-.reveal-right {
+html.reveal-ready .reveal-right {
     opacity: 0;
     transform: translateX(45px) rotate(1deg);
     filter: blur(4px);
@@ -99,7 +100,7 @@ h1, h2, h3, .logo, .serif {
     will-change: opacity, transform, filter;
 }
 
-.reveal-zoom {
+html.reveal-ready .reveal-zoom {
     opacity: 0;
     transform: scale(0.88);
     filter: blur(6px);
@@ -109,20 +110,30 @@ h1, h2, h3, .logo, .serif {
     will-change: opacity, transform, filter;
 }
 
-.reveal-blur {
+html.reveal-ready .reveal-blur {
     opacity: 0;
     filter: blur(10px);
     transform: translateY(15px);
     transition: opacity 0.8s ease-out, filter 0.8s ease-out, transform 0.8s ease-out;
 }
 
+/* Always keep above-the-fold hero immediately visible for LCP & crawlers */
+html.reveal-ready .homepage-hero .reveal,
+html.reveal-ready .homepage-hero .reveal-up,
+html.reveal-ready .homepage-hero .reveal-left,
+html.reveal-ready .homepage-hero .reveal-right {
+    opacity: 1;
+    transform: none;
+    filter: none;
+}
+
 /* Active State for all Reveal classes */
-.reveal.active, 
-.reveal-up.active, 
-.reveal-left.active, 
-.reveal-right.active, 
-.reveal-zoom.active, 
-.reveal-blur.active {
+html.reveal-ready .reveal.active, 
+html.reveal-ready .reveal-up.active, 
+html.reveal-ready .reveal-left.active, 
+html.reveal-ready .reveal-right.active, 
+html.reveal-ready .reveal-zoom.active, 
+html.reveal-ready .reveal-blur.active {
     opacity: 1;
     transform: translate(0, 0) scale(1) rotate(0deg);
     filter: blur(0px);
@@ -2880,6 +2891,580 @@ body.nav-open {
     /* Reduce floating item density on small mobile devices */
     .float-4, .float-5, .float-7, .float-9, .float-11 {
         display: none !important;
+    }
+}
+
+/* ==========================================================================
+   SEO / GEO Sections: All Categories Pills, Entity Overview, FAQ, Directory & Recipe Pages
+   ========================================================================== */
+.book-full-link-wrap {
+    margin-top: 22px;
+    padding-top: 14px;
+    border-top: 1px dashed rgba(139, 69, 19, 0.25);
+    text-align: right;
+}
+
+.book-full-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--primary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.book-full-link:hover {
+    color: var(--text-dark);
+    text-decoration: underline;
+}
+
+.all-categories-pills {
+    margin-top: 38px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.cat-pill-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background: var(--bg-cream);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-full);
+    color: var(--text-dark);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.cat-pill-link:hover {
+    transform: translateY(-2px);
+    border-color: var(--primary);
+    background: var(--white);
+}
+
+.cat-pill-count {
+    font-size: 12px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.entity-overview-section {
+    background: linear-gradient(180deg, rgba(255, 248, 240, 0.75) 0%, rgba(239, 233, 217, 0.4) 100%);
+    border-top: 1px solid rgba(139, 69, 19, 0.12);
+    border-bottom: 1px solid rgba(139, 69, 19, 0.12);
+    padding: 70px 0;
+}
+
+.entity-overview-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 36px;
+    align-items: start;
+}
+
+.entity-card {
+    background: var(--bg-cream);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 32px;
+    box-shadow: var(--shadow-sm);
+}
+
+.entity-card h2,
+.entity-card h3 {
+    margin-bottom: 14px;
+    color: var(--text-dark);
+}
+
+.entity-card p {
+    color: var(--text-muted);
+    margin-bottom: 14px;
+    font-size: 15.5px;
+}
+
+.entity-facts-list {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.entity-facts-list li {
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.75);
+    border-left: 3px solid var(--primary);
+    border-radius: 6px;
+    font-size: 14px;
+    color: var(--text-dark);
+}
+
+.popular-links-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.popular-chip {
+    display: inline-block;
+    padding: 6px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--primary);
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-full);
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.popular-chip:hover {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+.faq-section {
+    padding: 70px 0;
+}
+
+.faq-list {
+    max-width: 860px;
+    margin: 30px auto 0;
+    display: grid;
+    gap: 14px;
+}
+
+.faq-item {
+    background: var(--bg-cream);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    padding: 18px 22px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text-dark);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: '+';
+    font-size: 20px;
+    color: var(--primary);
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+    content: '−';
+}
+
+.faq-item p {
+    margin-top: 12px;
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* Complete Crawlable Recipe Directory (/recipes) */
+.recipe-directory-section {
+    margin-top: 70px;
+    padding-top: 48px;
+    border-top: 1px solid rgba(139, 69, 19, 0.2);
+}
+
+.directory-header {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 38px;
+}
+
+.directory-header h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.directory-header p {
+    color: var(--text-muted);
+    font-size: 15px;
+}
+
+.directory-category-block {
+    margin-bottom: 42px;
+}
+
+.directory-category-title {
+    font-size: 24px;
+    color: var(--brown-accent-dark);
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid rgba(139, 69, 19, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.directory-category-title span {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.directory-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+}
+
+.directory-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: var(--bg-cream);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    padding: 18px;
+    text-decoration: none;
+    color: var(--text-dark);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.directory-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-sm);
+    border-color: var(--primary);
+}
+
+.directory-card h4 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: var(--text-dark);
+}
+
+.directory-card p {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin-bottom: 12px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.directory-card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+/* Standalone Recipe Article Page (/recipe/<slug>) */
+.recipe-article {
+    padding: 40px 0 80px;
+}
+
+.breadcrumb-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    font-size: 13.5px;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+}
+
+.breadcrumb-nav a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.breadcrumb-nav a:hover {
+    text-decoration: underline;
+}
+
+.recipe-hero-card {
+    background: var(--bg-cream);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    margin-bottom: 32px;
+}
+
+.recipe-hero-media {
+    min-height: 320px;
+    background: #e9dfd0;
+}
+
+.recipe-hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.recipe-hero-body {
+    padding: 34px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.recipe-hero-body h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    margin: 10px 0 14px;
+}
+
+.recipe-lead {
+    font-size: 16px;
+    color: var(--text-muted);
+    margin-bottom: 20px;
+}
+
+.recipe-stats-bar {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+    padding: 14px 0;
+    border-top: 1px solid var(--border-color);
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 20px;
+}
+
+.recipe-stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.recipe-stat-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.recipe-stat-value {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text-dark);
+}
+
+.recipe-actions-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.cta-btn-secondary {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--primary);
+    color: var(--primary);
+    background: transparent;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.cta-btn-secondary:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.recipe-summary-box {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-left: 4px solid var(--primary);
+    border-radius: var(--radius-sm);
+    padding: 20px 24px;
+    margin-bottom: 32px;
+}
+
+.recipe-summary-box h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.recipe-summary-box p {
+    font-size: 15px;
+    color: var(--text-muted);
+}
+
+.recipe-two-col {
+    display: grid;
+    grid-template-columns: 0.9fr 1.3fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.recipe-panel {
+    background: var(--bg-cream);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    padding: 28px;
+    box-shadow: var(--shadow-sm);
+}
+
+.recipe-panel h2 {
+    font-size: 24px;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.recipe-ingredients-list {
+    list-style: none;
+    display: grid;
+    gap: 10px;
+}
+
+.recipe-ingredients-list li {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed rgba(139, 69, 19, 0.2);
+    font-size: 15px;
+}
+
+.recipe-ingredients-list .qty {
+    font-weight: 600;
+    color: var(--primary);
+    white-space: nowrap;
+}
+
+.recipe-tools-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.recipe-steps-list {
+    list-style: none;
+    display: grid;
+    gap: 18px;
+}
+
+.recipe-step-item {
+    display: grid;
+    grid-template-columns: 36px 1fr;
+    gap: 14px;
+    align-items: start;
+}
+
+.recipe-step-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.recipe-step-item h3 {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.recipe-step-item p {
+    font-size: 15px;
+    color: var(--text-muted);
+}
+
+.recipe-extra-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+    margin-top: 28px;
+}
+
+.recipe-nutrition-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.nutrition-cell {
+    background: var(--white);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    padding: 10px;
+    text-align: center;
+}
+
+.nutrition-cell span {
+    display: block;
+    font-size: 11px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.nutrition-cell strong {
+    font-size: 15px;
+    color: var(--text-dark);
+}
+
+.related-recipes-section {
+    margin-top: 44px;
+}
+
+.related-recipes-section h2 {
+    font-size: 26px;
+    margin-bottom: 18px;
+}
+
+@media (max-width: 900px) {
+    .entity-overview-grid,
+    .recipe-hero-card,
+    .recipe-two-col {
+        grid-template-columns: 1fr;
+    }
+
+    .recipe-stats-bar {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .recipe-hero-body {
+        padding: 24px 20px;
+    }
+
+    .recipe-hero-body h1 {
+        font-size: 28px;
     }
 }
 

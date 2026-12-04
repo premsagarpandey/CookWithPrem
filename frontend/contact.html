@@ -8,12 +8,13 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <link rel="manifest" href="manifest.json">
-    <title>Contact CookWithPrem — Prem Sagar Pandey</title>
-    <meta name="description" content="Get in touch with Prem Sagar Pandey, founder of CookWithPrem (Cook With Prem / coock with prem). Send feedback, recipe requests, or inquiries.">
-    <meta name="keywords" content="Contact CookWithPrem, Cook With Prem, coock with prem, coockwithprem, Prem Sagar Pandey Contact, Recipe Request, Cook With Prem Feedback">
+    <title>Contact CookWithPrem (Cook With Prem) — Prem Sagar Pandey</title>
+    <meta name="description" content="Get in touch with Prem Sagar Pandey, founder of CookWithPrem (Cook With Prem). Send feedback, recipe requests, or culinary inquiries.">
+    <meta name="keywords" content="Contact CookWithPrem, Cook With Prem, Prem Sagar Pandey Contact, Recipe Request, CookWithPrem Feedback">
     <meta name="author" content="Prem Sagar Pandey">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://cook-with-prem.vercel.app/contact">
+    <link rel="alternate" type="text/plain" title="CookWithPrem LLMs Context" href="https://cook-with-prem.vercel.app/llms.txt">
     <meta name="google-site-verification" content="google34f11aa0dbe2f8c0" />
     <!-- Favicon / Browser Tab Logo Icon -->
     <link rel="icon" type="image/svg+xml" href="images/logo.svg">
@@ -21,6 +22,7 @@
     <link rel="apple-touch-icon" href="images/logo.svg">
 
     <!-- Open Graph / Social Media Sharing -->
+    <meta property="og:site_name" content="CookWithPrem">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Contact CookWithPrem — Prem Sagar Pandey">
     <meta property="og:description" content="Get in touch with Prem Sagar Pandey, founder of CookWithPrem. Send recipe suggestions, feedback, or culinary inquiries.">
@@ -37,10 +39,21 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ContactPage",
-      "name": "Contact CookWithPrem",
-      "url": "https://cook-with-prem.vercel.app/contact",
-      "description": "Contact Prem Sagar Pandey at CookWithPrem for feedback and recipe inquiries."
+      "@graph": [
+        {
+          "@type": "ContactPage",
+          "name": "Contact CookWithPrem",
+          "url": "https://cook-with-prem.vercel.app/contact",
+          "description": "Contact Prem Sagar Pandey at CookWithPrem for feedback and recipe inquiries."
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://cook-with-prem.vercel.app/" },
+            { "@type": "ListItem", "position": 2, "name": "Contact Us", "item": "https://cook-with-prem.vercel.app/contact" }
+          ]
+        }
+      ]
     }
     </script>
 

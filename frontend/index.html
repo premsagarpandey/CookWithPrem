@@ -8,12 +8,13 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <link rel="manifest" href="manifest.json">
-    <title>CookWithPrem — Digital Recipe Book | Khana Kaise Banaye, Easy Indian Recipes</title>
-    <meta name="description" content="Official CookWithPrem site by Prem Sagar Pandey. Learn Khana kaise banaye, Chai kaise banaye, Paneer, Biryani, Samosa and student recipes on Cook With Prem (coock with prem).">
-    <meta name="keywords" content="CookWithPrem, Cook With Prem, coock with prem, coockwithprem, cookwithprem, Recipe Book, Digital Recipe Book, Khana kaise banaye, Chai kaise banaye, Paneer kaise banaye, Samosa kaise banaye, Biryani kaise banaye, Khana banana sikhe, Prem Sagar Pandey, Indian Recipes, Cooking for Beginners, Student Recipes">
+    <title>CookWithPrem (Cook With Prem) — Digital Recipe Book | Easy Indian &amp; Student Recipes</title>
+    <meta name="description" content="Official CookWithPrem (Cook With Prem) website by Prem Sagar Pandey. Explore 88 step-by-step Indian &amp; beginner recipes: Paneer Butter Masala, Biryani, Masala Chai, Samosa, Breakfast, Snacks, and student meals.">
+    <meta name="keywords" content="CookWithPrem, Cook With Prem, CookWithPrem official, Digital Recipe Book, Khana kaise banaye, Chai kaise banaye, Paneer kaise banaye, Samosa kaise banaye, Biryani kaise banaye, Prem Sagar Pandey, Indian Recipes, Cooking for Beginners, Student Recipes">
     <meta name="author" content="Prem Sagar Pandey">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://cook-with-prem.vercel.app/">
+    <link rel="alternate" type="text/plain" title="CookWithPrem LLMs Context" href="https://cook-with-prem.vercel.app/llms.txt">
     <meta name="google-site-verification" content="google34f11aa0dbe2f8c0" />
     <!-- Favicon / Browser Tab Logo Icon -->
     <link rel="icon" type="image/svg+xml" href="images/logo.svg">
@@ -21,66 +22,138 @@
     <link rel="apple-touch-icon" href="images/logo.svg">
 
     <!-- Open Graph / Social Media Sharing -->
+    <meta property="og:site_name" content="CookWithPrem">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="CookWithPrem (Cook With Prem) — Digital Recipe Book & Easy Indian Recipes">
-    <meta property="og:description" content="Khana kaise banaye, chai kaise banaye, paneer kaise banaye — Easy recipes for beginners & students by Prem Sagar Pandey at CookWithPrem.">
+    <meta property="og:title" content="CookWithPrem (Cook With Prem) — Official Digital Recipe Book">
+    <meta property="og:description" content="88 beginner-friendly Indian and everyday recipes by Prem Sagar Pandey. Step-by-step Paneer, Biryani, Chai, Samosa, Breakfast &amp; student cooking guides.">
     <meta property="og:url" content="https://cook-with-prem.vercel.app/">
     <meta property="og:image" content="https://cook-with-prem.vercel.app/images/samosa.png">
 
     <!-- Twitter Card Meta -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="CookWithPrem — Digital Recipe Book">
-    <meta name="twitter:description" content="Learn khana kaise banaye with easy recipes by Prem Sagar Pandey on CookWithPrem (Cook With Prem).">
+    <meta name="twitter:title" content="CookWithPrem (Cook With Prem) — Digital Recipe Book">
+    <meta name="twitter:description" content="88 easy step-by-step Indian and everyday recipes for beginners &amp; students by Prem Sagar Pandey.">
     <meta name="twitter:image" content="https://cook-with-prem.vercel.app/images/samosa.png">
 
-    <!-- Schema.org Structured Data for Google Search -->
+    <!-- Schema.org Structured Data for Google Search & AI Mode -->
     <script type="application/ld+json">
-    [
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "CookWithPrem",
-        "alternateName": ["Cook With Prem", "coock with prem", "cookwithprem", "coockwithprem", "Prem Sagar Pandey Recipes"],
-        "url": "https://cook-with-prem.vercel.app/",
-        "description": "Digital Recipe Book for beginners and students. Learn khana kaise banaye, chai kaise banaye, paneer kaise banaye with easy recipes by Prem Sagar Pandey."
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "CookWithPrem",
-        "url": "https://cook-with-prem.vercel.app/",
-        "logo": "https://cook-with-prem.vercel.app/images/logo.svg",
-        "founder": {
-          "@type": "Person",
-          "name": "Prem Sagar Pandey"
-        },
-        "sameAs": [
-          "https://cook-with-prem.vercel.app/"
-        ]
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is CookWithPrem?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "CookWithPrem (Cook With Prem) is an official digital recipe platform created by Prem Sagar Pandey offering step-by-step easy Indian recipes for beginners and students."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Who created CookWithPrem?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "CookWithPrem was created by Prem Sagar Pandey, a developer and home cook dedicated to simplifying cooking for beginners."
-            }
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://cook-with-prem.vercel.app/#website",
+          "name": "CookWithPrem",
+          "alternateName": ["Cook With Prem", "CookWithPrem Digital Recipe Book", "Prem Sagar Pandey Recipes"],
+          "url": "https://cook-with-prem.vercel.app/",
+          "description": "Official Digital Recipe Book by Prem Sagar Pandey featuring 88 step-by-step Indian and everyday recipes across 7 categories for beginners and students.",
+          "publisher": { "@id": "https://cook-with-prem.vercel.app/#organization" },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://cook-with-prem.vercel.app/recipes?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
           }
-        ]
-      }
-    ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://cook-with-prem.vercel.app/#organization",
+          "name": "CookWithPrem",
+          "alternateName": "Cook With Prem",
+          "url": "https://cook-with-prem.vercel.app/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://cook-with-prem.vercel.app/images/logo.svg"
+          },
+          "description": "A beginner-friendly digital recipe platform founded by Prem Sagar Pandey offering 88 curated Indian and global recipes in an interactive flip-book and printable recipe guide format.",
+          "founder": { "@id": "https://cook-with-prem.vercel.app/#person" },
+          "knowsAbout": ["Indian Cooking", "Vegetarian Recipes", "Student Cooking", "Beginner Culinary Guides", "North Indian Cuisine", "Indo-Chinese Dishes"],
+          "sameAs": [
+            "https://cook-with-prem.vercel.app/",
+            "https://github.com/premsagarpandey/CookWithPrem",
+            "https://www.instagram.com/premsagar__1/",
+            "https://www.linkedin.com/in/prem-sagar-pandey-2b0022382/"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://cook-with-prem.vercel.app/#person",
+          "name": "Prem Sagar Pandey",
+          "jobTitle": "Software Developer & Culinary Creator",
+          "email": "premsagarpandeycse@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Bhopal",
+            "addressRegion": "Madhya Pradesh",
+            "addressCountry": "IN"
+          },
+          "url": "https://cook-with-prem.vercel.app/about",
+          "sameAs": [
+            "https://github.com/premsagarpandey",
+            "https://www.linkedin.com/in/prem-sagar-pandey-2b0022382/",
+            "https://www.instagram.com/premsagar__1/"
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "name": "Chef's Special Recipes on CookWithPrem",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Classic Truffle Pasta", "url": "https://cook-with-prem.vercel.app/recipe/classic-truffle-pasta" },
+            { "@type": "ListItem", "position": 2, "name": "Paneer Butter Masala", "url": "https://cook-with-prem.vercel.app/recipe/paneer-butter-masala" },
+            { "@type": "ListItem", "position": 3, "name": "Hyderabadi Veg Biryani", "url": "https://cook-with-prem.vercel.app/recipe/veg-biryani" },
+            { "@type": "ListItem", "position": 4, "name": "Dal Makhani", "url": "https://cook-with-prem.vercel.app/recipe/dal-makhani" },
+            { "@type": "ListItem", "position": 5, "name": "Punjabi Samosa", "url": "https://cook-with-prem.vercel.app/recipe/samosa" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is CookWithPrem (Cook With Prem)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "CookWithPrem (also known as Cook With Prem) is an official free digital recipe book created by Prem Sagar Pandey. It offers 88 step-by-step Indian and everyday recipes across 7 categories specifically designed for students living away from home and cooking beginners."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who created CookWithPrem?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "CookWithPrem was created by Prem Sagar Pandey, a Computer Science B.Tech student and software developer from Bhopal, Madhya Pradesh, India, after he struggled to find simple, well-organized beginner recipes while living in a hostel."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How many recipes and categories are on CookWithPrem?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "CookWithPrem features 88 curated recipes divided into 7 categories: Breakfast (11), Lunch & Mains (22), Rice Dishes (11), Snacks (11), Indo-Chinese (11), Desserts (11), and Beverages (11)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What popular Indian dishes can I learn on CookWithPrem?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Popular step-by-step recipes include Paneer Butter Masala, Dal Makhani, Hyderabadi Veg Biryani, Punjabi Samosa, Masala Chai, Indori Kanda Poha, Crispy Masala Dosa, Chilli Paneer, and Classic Truffle Pasta."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is CookWithPrem free and does it work offline?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. CookWithPrem is 100% free with no login required, includes a built-in offline recipe dataset, and runs on both the Vercel web platform and a lightweight custom C++ HTTP server."
+              }
+            }
+          ]
+        }
+      ]
+    }
     </script>
 
     <script src="js/security.js"></script>
@@ -463,6 +536,84 @@
                     </div>
                 </a>
 
+            </div>
+
+            <!-- All 7 Official Categories Quick Links -->
+            <div class="all-categories-pills" aria-label="All 7 Recipe Categories">
+                <a href="/recipes?cat=breakfast" class="cat-pill-link">🍳 Breakfast <span class="cat-pill-count">(11)</span></a>
+                <a href="/recipes?cat=lunch-mains" class="cat-pill-link">🍲 Lunch &amp; Mains <span class="cat-pill-count">(22)</span></a>
+                <a href="/recipes?cat=rice-dishes" class="cat-pill-link">🍚 Rice Dishes <span class="cat-pill-count">(11)</span></a>
+                <a href="/recipes?cat=snacks" class="cat-pill-link">🥟 Snacks <span class="cat-pill-count">(11)</span></a>
+                <a href="/recipes?cat=indo-chinese" class="cat-pill-link">🍜 Indo-Chinese <span class="cat-pill-count">(11)</span></a>
+                <a href="/recipes?cat=desserts" class="cat-pill-link">🍰 Desserts <span class="cat-pill-count">(11)</span></a>
+                <a href="/recipes?cat=beverages" class="cat-pill-link">☕ Beverages <span class="cat-pill-count">(11)</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About CookWithPrem Platform Overview (Answer-Ready Summary) -->
+    <section class="entity-overview-section" aria-label="About CookWithPrem Platform">
+        <div class="container entity-overview-grid">
+            <div class="entity-card">
+                <span class="sub-heading">Digital Recipe Book</span>
+                <h2>What is CookWithPrem (Cook With Prem)?</h2>
+                <p><strong>CookWithPrem</strong> (also searched as <strong>Cook With Prem</strong>) is a free, beginner-friendly digital recipe platform created by <strong>Prem Sagar Pandey</strong> in Bhopal, India. Built specifically for college students, hostelers, and first-time home cooks, it brings <strong>88 tested recipes</strong> together in one distraction-free interactive flip-book and printable guide format.</p>
+                <p>Whether you want to learn <em>khana kaise banaye</em> from scratch or cook comforting North Indian classics without complex jargon, every recipe lists exact measurements, prep &amp; cook times, kitchen tools, and numbered steps.</p>
+                <div class="popular-links-strip" aria-label="Most Popular Recipe Guides">
+                    <a href="/recipe/paneer-butter-masala" class="popular-chip">Paneer Butter Masala</a>
+                    <a href="/recipe/dal-makhani" class="popular-chip">Dal Makhani</a>
+                    <a href="/recipe/veg-biryani" class="popular-chip">Hyderabadi Veg Biryani</a>
+                    <a href="/recipe/samosa" class="popular-chip">Punjabi Samosa</a>
+                    <a href="/recipe/masala-chai" class="popular-chip">Masala Chai</a>
+                    <a href="/recipe/classic-truffle-pasta" class="popular-chip">Classic Truffle Pasta</a>
+                    <a href="/recipe/poha" class="popular-chip">Indori Kanda Poha</a>
+                    <a href="/recipe/dosa" class="popular-chip">Crispy Masala Dosa</a>
+                </div>
+            </div>
+
+            <div class="entity-card">
+                <span class="sub-heading">Key Highlights</span>
+                <h3>CookWithPrem at a Glance</h3>
+                <ul class="entity-facts-list">
+                    <li><strong>Creator:</strong> Prem Sagar Pandey (B.Tech CSE Developer &amp; Home Cook, Bhopal)</li>
+                    <li><strong>Recipe Library:</strong> 88 step-by-step dishes across 7 categories</li>
+                    <li><strong>Format:</strong> Interactive 3D Digital Recipe Book + Individual Printable Guides</li>
+                    <li><strong>Technology:</strong> Zero-framework HTML5/CSS3/Vanilla JS + Custom C++ HTTP Server</li>
+                    <li><strong>Access:</strong> 100% Free, No Ads, No Login, Offline-Ready</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="faq-section" id="faq" aria-label="Frequently Asked Questions">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="sub-heading">Questions &amp; Answers</span>
+                <h2>Frequently Asked Questions about CookWithPrem</h2>
+            </div>
+
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary>What is CookWithPrem (Cook With Prem)?</summary>
+                    <p>CookWithPrem (also known as Cook With Prem) is an official free digital recipe book created by Prem Sagar Pandey. It offers 88 step-by-step Indian and everyday recipes across 7 categories specifically designed for students living away from home and cooking beginners.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Who created CookWithPrem?</summary>
+                    <p>CookWithPrem was created by Prem Sagar Pandey, a Computer Science B.Tech student and software developer from Bhopal, Madhya Pradesh, India, after he struggled to find simple, well-organized beginner recipes while living in a hostel.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>How many recipes and categories are on CookWithPrem?</summary>
+                    <p>CookWithPrem features 88 curated recipes divided into 7 categories: Breakfast (11), Lunch &amp; Mains (22), Rice Dishes (11), Snacks (11), Indo-Chinese (11), Desserts (11), and Beverages (11).</p>
+                </details>
+                <details class="faq-item">
+                    <summary>What popular Indian dishes can I learn on CookWithPrem?</summary>
+                    <p>Popular step-by-step recipes include <a href="/recipe/paneer-butter-masala">Paneer Butter Masala</a>, <a href="/recipe/dal-makhani">Dal Makhani</a>, <a href="/recipe/veg-biryani">Hyderabadi Veg Biryani</a>, <a href="/recipe/samosa">Punjabi Samosa</a>, <a href="/recipe/masala-chai">Masala Chai</a>, <a href="/recipe/poha">Indori Kanda Poha</a>, <a href="/recipe/dosa">Crispy Masala Dosa</a>, <a href="/recipe/chilli-paneer">Chilli Paneer</a>, and <a href="/recipe/classic-truffle-pasta">Classic Truffle Pasta</a>.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Is CookWithPrem free and does it work offline?</summary>
+                    <p>Yes. CookWithPrem is 100% free with no login required, includes a built-in offline recipe dataset, and runs on both the Vercel web platform and a lightweight custom C++ HTTP server.</p>
+                </details>
             </div>
         </div>
     </section>

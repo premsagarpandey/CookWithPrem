@@ -14,13 +14,19 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 async function init() {
-    // Parse URL parameter to check for categories passed from Home Page
+    // Parse URL parameter to check for categories, search queries, or specific recipes
     const urlParams = new URLSearchParams(window.location.search);
     const catParam = urlParams.get('cat');
     const recipeParam = urlParams.get('recipe');
+    const queryParam = urlParams.get('q');
     
     if (catParam) {
         currentCategory = catParam.toLowerCase();
+    }
+    if (queryParam) {
+        searchQuery = queryParam.toLowerCase().trim();
+        const searchInput = document.getElementById("search-input");
+        if (searchInput) searchInput.value = queryParam.trim();
     }
 
     setupEventListeners();
@@ -39,31 +45,50 @@ function initScrollReveal() {
 
     if (!revealElements.length) return;
 
+    const ua = (typeof navigator !== 'undefined' && navigator.userAgent) ? navigator.userAgent : '';
+    const isCrawler = (typeof navigator !== 'undefined' && navigator.webdriver) ||
+        /googlebot|google-inspectiontool|bingbot|oai-searchbot|gptbot|perplexitybot|claudebot|applebot|lighthouse|headlesschrome/i.test(ua);
+
+    if (isCrawler || typeof IntersectionObserver === 'undefined') {
+        revealElements.forEach(el => el.classList.add('active'));
+        return;
+    }
+
+    document.documentElement.classList.add('reveal-ready');
+
+    const activateElement = (target) => {
+        target.classList.add('active');
+        const childReveals = target.querySelectorAll('.reveal, .reveal-up, .reveal-left, .reveal-right, .reveal-zoom, .reveal-blur');
+        childReveals.forEach((child, index) => {
+            if (!child.style.transitionDelay && !child.classList.contains('delay-100') && !child.classList.contains('delay-200') && !child.classList.contains('delay-300')) {
+                child.style.transitionDelay = `${(index % 6) * 0.12}s`;
+            }
+            child.classList.add('active');
+        });
+    };
+
     const observerOptions = {
-        threshold: 0.12,
-        rootMargin: '0px 0px -40px 0px'
+        threshold: 0.08,
+        rootMargin: '0px 0px -20px 0px'
     };
 
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                entry.target.classList.add('active');
-                
-                // Stagger child reveal elements if container is observed
-                const childReveals = entry.target.querySelectorAll('.reveal, .reveal-up, .reveal-left, .reveal-right, .reveal-zoom, .reveal-blur');
-                childReveals.forEach((child, index) => {
-                    if (!child.style.transitionDelay && !child.classList.contains('delay-100') && !child.classList.contains('delay-200') && !child.classList.contains('delay-300')) {
-                        child.style.transitionDelay = `${(index % 6) * 0.12}s`;
-                    }
-                    child.classList.add('active');
-                });
-
+                activateElement(entry.target);
                 observer.unobserve(entry.target);
             }
         });
     }, observerOptions);
 
-    revealElements.forEach(el => observer.observe(el));
+    revealElements.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 1.05) {
+            activateElement(el);
+        } else {
+            observer.observe(el);
+        }
+    });
 }
 
 // Parallax scroll & mouse 3D tilt effect for hero section
@@ -859,11 +884,16 @@ function generateRightPageHtml(recipe) {
         `;
     }).join('');
 
+    const fullPageLink = recipe.slug
+        ? `<div class="book-full-link-wrap"><a href="/recipe/${encodeURIComponent(recipe.slug)}" class="book-full-link">Open Full Printable Recipe &amp; Nutrition &rarr;</a></div>`
+        : '';
+
     return `
         <h3 class="book-section-title">Preparation Method</h3>
         <div class="book-steps">
             ${stepsHtml || '<p style="color: var(--text-muted); font-style: italic;">No steps specified.</p>'}
         </div>
+        ${fullPageLink}
     `;
 }
 

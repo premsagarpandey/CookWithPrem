@@ -71,18 +71,19 @@ std::string readFile(const std::string& filepath) {
 
 
 std::string getMimeType(const std::string& path) {
-    if (path.find(".html") != std::string::npos) return "text/html";
-    if (path.find(".css") != std::string::npos) return "text/css";
-    if (path.find(".js") != std::string::npos) return "application/javascript";
-    if (path.find(".json") != std::string::npos) return "application/json";
-    if (path.find(".xml") != std::string::npos) return "application/xml";
+    if (path.find(".html") != std::string::npos) return "text/html; charset=utf-8";
+    if (path.find(".css") != std::string::npos) return "text/css; charset=utf-8";
+    if (path.find(".js") != std::string::npos) return "application/javascript; charset=utf-8";
+    if (path.find(".json") != std::string::npos) return "application/json; charset=utf-8";
+    if (path.find(".xml") != std::string::npos) return "application/xml; charset=utf-8";
+    if (path.find(".txt") != std::string::npos) return "text/plain; charset=utf-8";
     if (path.find(".png") != std::string::npos) return "image/png";
     if (path.find(".jpg") != std::string::npos || path.find(".jpeg") != std::string::npos) return "image/jpeg";
     if (path.find(".webp") != std::string::npos) return "image/webp";
     if (path.find(".svg") != std::string::npos) return "image/svg+xml";
     if (path.find(".gif") != std::string::npos) return "image/gif";
     if (path.find(".ico") != std::string::npos) return "image/x-icon";
-    return "text/plain";
+    return "text/plain; charset=utf-8";
 }
 
 // URL Decoder
@@ -178,10 +179,12 @@ void handleClient(SOCKET clientSocket, const std::string& clientIP) {
         contentType = "text/plain";
         responseBody = "Bad Request: Path traversal or invalid characters detected.";
     } 
-    // Handle GET Requests
-    else if (method == "GET") {
+    // Handle GET and HEAD Requests
+    else if (method == "GET" || method == "HEAD") {
         if (cleanPath == "/") {
             cleanPath = "/index.html";
+        } else if (cleanPath.length() > 1 && cleanPath.back() == '/') {
+            cleanPath.pop_back();
         }
 
         if (cleanPath.find("/api/") == 0) {
@@ -192,7 +195,7 @@ void handleClient(SOCKET clientSocket, const std::string& clientIP) {
                 filename = filename.substr(0, filename.length() - 5);
             }
             responseBody = readFile(filename + ".json");
-            contentType = "application/json";
+            contentType = "application/json; charset=utf-8";
             if (responseBody.empty()) {
                 responseBody = "[]";
             }
@@ -200,7 +203,9 @@ void handleClient(SOCKET clientSocket, const std::string& clientIP) {
             std::string filepath = "../frontend" + cleanPath;
             responseBody = readFile(filepath);
 
-            if (responseBody.empty() && filepath.find('.') == std::string::npos) {
+            size_t lastSlash = cleanPath.find_last_of('/');
+            std::string lastSegment = (lastSlash == std::string::npos) ? cleanPath : cleanPath.substr(lastSlash);
+            if (responseBody.empty() && lastSegment.find('.') == std::string::npos) {
                 filepath += ".html";
                 responseBody = readFile(filepath);
                 if (!responseBody.empty()) {
@@ -210,7 +215,7 @@ void handleClient(SOCKET clientSocket, const std::string& clientIP) {
 
             if (responseBody.empty()) {
                 status = "404 Not Found";
-                contentType = "text/html";
+                contentType = "text/html; charset=utf-8";
                 responseBody = "<h1>404 Not Found</h1><p>File could not be found or opened.</p>";
             } else {
                 contentType = getMimeType(cleanPath);
@@ -222,8 +227,13 @@ void handleClient(SOCKET clientSocket, const std::string& clientIP) {
     } 
     else {
         status = "405 Method Not Allowed";
-        contentType = "text/html";
+        contentType = "text/html; charset=utf-8";
         responseBody = "<h1>405 Method Not Allowed</h1>";
+    }
+
+    size_t contentLength = responseBody.length();
+    if (method == "HEAD") {
+        responseBody.clear();
     }
 
     // Build Full Response with Mandatory Security Headers & Server Signature Obfuscation
@@ -231,9 +241,9 @@ void handleClient(SOCKET clientSocket, const std::string& clientIP) {
     response << "HTTP/1.1 " << status << "\r\n"
              << "Server: CookEngine/1.0 (Production Security Hardened)\r\n"
              << "Content-Type: " << contentType << "\r\n"
-             << "Content-Length: " << responseBody.length() << "\r\n"
+             << "Content-Length: " << contentLength << "\r\n"
              << "Access-Control-Allow-Origin: *\r\n"
-             << "Access-Control-Allow-Methods: GET, OPTIONS\r\n"
+             << "Access-Control-Allow-Methods: GET, HEAD, OPTIONS\r\n"
              << "Access-Control-Allow-Headers: Content-Type\r\n"
              // Security & Anti-Inspection Headers
              << "X-Content-Type-Options: nosniff\r\n"

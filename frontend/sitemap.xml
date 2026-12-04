@@ -1,27 +1,908 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://cook-with-prem.vercel.app/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://cook-with-prem.vercel.app/recipes</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://cook-with-prem.vercel.app/about</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/contact</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://cook-with-prem.vercel.app/contact</loc>
-    <lastmod>2026-11-04</lastmod>
+    <loc>https://cook-with-prem.vercel.app/recipe/classic-truffle-pasta</loc>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Classic Truffle Pasta — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/dal-makhani</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Dal Makhani — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/paneer-butter-masala</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Paneer Butter Masala — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/shahi-paneer</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Shahi Paneer — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/kadai-paneer</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1625241007625-f0589be7e575?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Kadai Paneer — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/palak-paneer</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1540420773420-3366772f4999?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Palak Paneer — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/matar-paneer</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Matar Paneer — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/paneer-tikka</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Paneer Tikka — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/chilli-paneer</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1628294895550-c8005b65b161?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Chilli Paneer — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/malai-kofta</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1596797038530-2c107229654b?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Malai Kofta — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/dal-tadka</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Restaurant Style Dal Tadka — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/aloo-gobi</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1628294896516-344152572ee8?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Aloo Gobi — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/jeera-aloo</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1619535860434-ba1d8fa12536?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Jeera Aloo — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/dum-aloo</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Kashmiri Dum Aloo — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/bhindi-masala</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1605660090571-0824b2eedc5d?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Bhindi Masala — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/baingan-bharta</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Baingan Bharta — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/mix-veg</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1533622597524-a1215e26c0a2?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Mix Veg Sabzi — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/veg-kolhapuri</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1562059390-a761a0847685?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Veg Kolhapuri — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/veg-jalfrezi</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Veg Jalfrezi — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/lauki-ki-sabzi</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1498837167922-ddd27525d352?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Lauki Ki Sabzi — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/tinda-sabzi</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1543353071-10c8ba85a904?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Tinda Masala Sabzi — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/veg-biryani</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Hyderabadi Veg Biryani — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/veg-pulao</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1536304997881-a372c179924b?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Veg Pulao — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/jeera-rice</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Jeera Rice — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/fried-rice</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1596560548464-f040c5f87484?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Veg Fried Rice — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/lemon-rice</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1582515073490-39981397c445?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>South Indian Lemon Rice — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/curd-rice</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1505253758473-96b7015fcd40?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Curd Rice — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/coconut-rice</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Coconut Rice — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/tomato-rice</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Tomato Rice (Thakkali Sadam) — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/khichdi</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Moong Dal Khichdi — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/masala-rice</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Masala Rice — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/poha</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Indori Kanda Poha — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/upma</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1505576399279-565b52d4ac71?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Suji Upma — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/aloo-paratha</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1627308595229-7830a5c91f9f?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Punjabi Aloo Paratha — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/paneer-paratha</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1594911774802-8822a707caff?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Paneer Paratha — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/gobhi-paratha</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Gobhi Paratha — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/mooli-paratha</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Mooli Paratha — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/besan-chilla</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Besan Chilla — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/moong-dal-chilla</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Moong Dal Chilla — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/idli</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Soft Steamed Idli — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/dosa</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Crispy Masala Dosa — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/samosa</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://cook-with-prem.vercel.app/images/samosa.png</image:loc>
+      <image:title>Punjabi Samosa — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/kachori</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1623653387945-2fd25214f8fc?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Khasta Kachori — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/bread-pakora</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Bread Pakora — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/onion-pakoda</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1601702534365-f716c14e8615?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Crispy Onion Pakoda — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/aloo-tikki</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1529042410759-befb1204b468?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Aloo Tikki — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/veg-cutlet</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1512152272829-e3139592d56f?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Crispy Veg Cutlet — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/spring-roll</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1611143669185-af224c5e3252?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Veg Spring Roll — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/veg-momos</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1625220194771-7ebded050686?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Veg Steamed Momos — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/dahi-vada</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1478144592103-25e218a04891?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Dahi Vada — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/pav-bhaji</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1550547660-d9450f859349?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Mumbai Pav Bhaji — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/veg-noodles</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Street Style Veg Noodles — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/hakka-noodles</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1621972750749-0fbb1abb7736?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Veg Hakka Noodles — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/schezwan-noodles</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Schezwan Noodles — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/veg-manchurian</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1617196034183-421b4917c92d?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Veg Manchurian Gravy — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/chilli-potato</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1518219908412-a29a1bb7b86e?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Chilli Potato — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/honey-chilli-potato</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1613292443284-8d10ef9383fe?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Honey Chilli Potato — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/veg-fried-rice-chinese</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1603569283847-f43b2cfefe2c?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Classic Veg Fried Rice — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/gobi-manchurian</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1541832676-9b763b0239ab?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Gobi Manchurian — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/crispy-corn</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Crispy Corn — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/veg-spring-rolls-chinese</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Indo-Chinese Spring Rolls — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/gulab-jamun</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1608756687911-a1510f6e6f6a?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Gulab Jamun — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/rasmalai</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1634031634756-cd2e05b2f829?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Rasmalai — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/rasgulla</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1587314168485-3236d6710814?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Bengali Rasgulla — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/gajar-ka-halwa</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1626777552726-4a6b54c97e46?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Gajar Ka Halwa — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/suji-halwa</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Suji Ka Halwa — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/kheer</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1485962398696-8d8262410300?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Traditional Rice Kheer — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/rice-kheer</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1552590635-27c2c2128b83?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Chawal Ki Kheer — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/jalebi</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Instant Jalebi — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/rabri</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Lachha Rabri — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/moong-dal-halwa</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1547825407-2d060104b7c8?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Moong Dal Halwa — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/mango-shake</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Mango Shake — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/banana-shake</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1550558639-6f6fca292200?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Banana Milkshake — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/cold-coffee</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Cafe Style Cold Coffee — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/lassi</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Sweet Punjabi Lassi — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/green-tea</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1588675646184-f5bb0d9b9a45?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Honey Lemon Green Tea — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/lemon-juice</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1517093157656-b9ecdecfde26?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Fresh Lemon Juice (Shikanji) — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/watermelon-juice</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Fresh Watermelon Juice — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/badam-milk</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1514517604298-cf80e0fb7f1e?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Kesar Badam Milk — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/hot-chocolate</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1494314671902-3a6d7f9996be?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Rich Hot Chocolate — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/masala-chai</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1576092762791-dd9e2220abd4?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Masala Chai — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/filter-coffee</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1620067637841-8664150531bd?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>South Indian Filter Coffee — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/chole-bhature</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Amritsari Chole Bhature — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/kashmiri-pulao</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1543339308-43e59d6b73a6?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Royal Kashmiri Pulao — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/khaman-dhokla</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Khaman Dhokla — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/sev-puri</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1601050690597-df056fb4ce78?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Mumbai Sev Puri — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/kaju-katli</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1505253758473-96b7015fcd40?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Premium Kaju Katli — CookWithPrem</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://cook-with-prem.vercel.app/recipe/schezwan-fried-rice</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1596560548464-f040c5f87484?w=800&amp;auto=format&amp;fit=crop&amp;q=80</image:loc>
+      <image:title>Schezwan Fried Rice — CookWithPrem</image:title>
+    </image:image>
   </url>
 </urlset>

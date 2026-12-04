@@ -1,0 +1,134 @@
+# CookWithPrem (Cook With Prem)
+
+> CookWithPrem is a free, beginner-friendly digital recipe book and culinary web platform created by Prem Sagar Pandey, a software developer and B.Tech student in Bhopal, India. It features 88 curated, step-by-step Indian and everyday recipes across 7 categories designed specifically for college students, hostel cooks, and beginners.
+
+## Key Facts
+- **Official Website**: https://cook-with-prem.vercel.app/
+- **Founder & Author**: Prem Sagar Pandey (Bhopal, Madhya Pradesh, India)
+- **Contact Email**: premsagarpandeycse@gmail.com
+- **GitHub Repository**: https://github.com/premsagarpandey/CookWithPrem
+- **Instagram**: https://www.instagram.com/premsagar__1/
+- **LinkedIn**: https://www.linkedin.com/in/prem-sagar-pandey-2b0022382/
+- **Total Recipes**: 88 step-by-step recipes with ingredients, prep/cook times, tools, and instructions
+- **Architecture**: Zero-framework Vanilla HTML5/CSS3/JS frontend + custom multi-platform C++ HTTP web server, deployed globally on Vercel
+- **Cost**: 100% free and open access with no login or paywall
+
+## Core Pages
+- [Home](https://cook-with-prem.vercel.app/): Interactive 3D cooking showcase, Chef's Special recipes, categories, and platform overview
+- [Interactive Digital Recipe Book & Directory](https://cook-with-prem.vercel.app/recipes): Searchable and filterable flip-book catalog plus complete directory of all 88 recipes
+- [About Prem Sagar Pandey](https://cook-with-prem.vercel.app/about): Founder biography and the story behind CookWithPrem
+- [Contact Us](https://cook-with-prem.vercel.app/contact): Feedback and recipe request form
+- [Complete Recipe Knowledge Base for LLMs](https://cook-with-prem.vercel.app/llms-full.txt): Full plain-text reference of every recipe, ingredient list, and cooking step
+- [JSON Recipes API](https://cook-with-prem.vercel.app/api/recipes): Structured JSON dataset of all 88 recipes
+- [JSON Categories API](https://cook-with-prem.vercel.app/api/categories): Structured JSON list of all 7 categories
+
+## All 88 Recipes by Category
+
+### Breakfast (11 recipes)
+Start your day with healthy and delicious breakfast options.
+- [Indori Kanda Poha](https://cook-with-prem.vercel.app/recipe/poha): Fluffy flattened rice roasted with mustard seeds, green chilies, onions, potatoes, and peanuts. (20 mins, Veg)
+- [Suji Upma](https://cook-with-prem.vercel.app/recipe/upma): Savory South Indian breakfast pudding made from roasted semolina cooked with vegetables and spices. (20 mins, Veg)
+- [Punjabi Aloo Paratha](https://cook-with-prem.vercel.app/recipe/aloo-paratha): Whole wheat flatbread stuffed with a spicy, delicious mashed potato filling. (30 mins, Veg)
+- [Paneer Paratha](https://cook-with-prem.vercel.app/recipe/paneer-paratha): Delectable whole wheat flatbread stuffed with spiced grated paneer and herbs. (30 mins, Veg)
+- [Gobhi Paratha](https://cook-with-prem.vercel.app/recipe/gobhi-paratha): Punjabi breakfast flatbread stuffed with finely grated spiced cauliflower. (35 mins, Veg)
+- [Mooli Paratha](https://cook-with-prem.vercel.app/recipe/mooli-paratha): Nutritious whole wheat paratha stuffed with grated spiced white radish. (35 mins, Veg)
+- [Besan Chilla](https://cook-with-prem.vercel.app/recipe/besan-chilla): Quick savory gram flour pancakes loaded with chopped onions, tomatoes, and spices. (15 mins, Veg)
+- [Moong Dal Chilla](https://cook-with-prem.vercel.app/recipe/moong-dal-chilla): Healthy and protein-rich breakfast pancakes made with soaked green or yellow moong dal. (22 mins, Veg)
+- [Soft Steamed Idli](https://cook-with-prem.vercel.app/recipe/idli): Fluffy and spongy South Indian steamed rice cakes made from fermented rice-lentil batter. (17 mins, Veg)
+- [Crispy Masala Dosa](https://cook-with-prem.vercel.app/recipe/dosa): Thin, crispy fermented rice and lentil crepe stuffed with a dry spiced potato bhaji. (20 mins, Veg)
+- [Khaman Dhokla](https://cook-with-prem.vercel.app/recipe/khaman-dhokla): Soft, spongy, and juicy steamed gram flour cakes topped with a sweet and tangy tempering of mustard seeds, green chilies, and curry leaves. (30 mins, Veg)
+
+### Lunch & Mains (22 recipes)
+Hearty and satisfying main course curries and sabzis.
+- [Classic Truffle Pasta](https://cook-with-prem.vercel.app/recipe/classic-truffle-pasta): A rich, creamy, and earthy delight that is surprisingly simple to make. Perfect for a cozy dinner. (25 mins, Veg)
+- [Dal Makhani](https://cook-with-prem.vercel.app/recipe/dal-makhani): A classic North Indian dish made with whole black lentils and red kidney beans, slow-cooked with butter and cream. (55 mins, Veg)
+- [Paneer Butter Masala](https://cook-with-prem.vercel.app/recipe/paneer-butter-masala): A rich, creamy, and mildly sweet restaurant-style North Indian paneer curry. (35 mins, Veg)
+- [Shahi Paneer](https://cook-with-prem.vercel.app/recipe/shahi-paneer): Royal North Indian curry prepared with paneer in a thick, fragrant gravy of almonds, cashews, and yogurt. (40 mins, Veg)
+- [Kadai Paneer](https://cook-with-prem.vercel.app/recipe/kadai-paneer): Spicy and vibrant paneer dish cooked with freshly ground kadai spices, onions, and bell peppers. (30 mins, Veg)
+- [Palak Paneer](https://cook-with-prem.vercel.app/recipe/palak-paneer): Classic healthy paneer dish simmered in a smooth, spiced spinach gravy. (30 mins, Veg)
+- [Matar Paneer](https://cook-with-prem.vercel.app/recipe/matar-paneer): Simple home-style Punjabi curry made with green peas and paneer cubes in a spiced tomato gravy. (30 mins, Veg)
+- [Paneer Tikka](https://cook-with-prem.vercel.app/recipe/paneer-tikka): Marinated paneer skewers baked or grilled with onions and bell peppers in a tandoori masala blend. (35 mins, Veg)
+- [Chilli Paneer](https://cook-with-prem.vercel.app/recipe/chilli-paneer): Popular Indo-Chinese appetizer made with crispy batter-coated paneer tossed in sweet, sour, and spicy chilli sauce. (30 mins, Veg)
+- [Malai Kofta](https://cook-with-prem.vercel.app/recipe/malai-kofta): Crispy paneer-potato dumplings (koftas) served in a rich, creamy onion-tomato cashew gravy. (50 mins, Veg)
+- [Restaurant Style Dal Tadka](https://cook-with-prem.vercel.app/recipe/dal-tadka): Yellow lentils cooked with turmeric and salt, then tempered with a spicy ghee-aromatic tadka. (35 mins, Veg)
+- [Aloo Gobi](https://cook-with-prem.vercel.app/recipe/aloo-gobi): Classic dry Indian curry made with potatoes and cauliflower florets sautéed with spices. (30 mins, Veg)
+- [Jeera Aloo](https://cook-with-prem.vercel.app/recipe/jeera-aloo): Super simple and quick dry potato recipe tossed with cumin seeds and mild spices. (15 mins, Veg)
+- [Kashmiri Dum Aloo](https://cook-with-prem.vercel.app/recipe/dum-aloo): Baby potatoes deep-fried and slow-cooked in a spicy curd-based gravy infused with fennel and ginger. (45 mins, Veg)
+- [Bhindi Masala](https://cook-with-prem.vercel.app/recipe/bhindi-masala): Okra (ladyfinger) stir-fried with onions, tomatoes, and everyday spices. (25 mins, Veg)
+- [Baingan Bharta](https://cook-with-prem.vercel.app/recipe/baingan-bharta): Smoky fire-roasted eggplant mashed and cooked with onions, tomatoes, ginger, and spices. (35 mins, Veg)
+- [Mix Veg Sabzi](https://cook-with-prem.vercel.app/recipe/mix-veg): Dry restaurant-style curry containing mixed vegetables like carrots, beans, peas, and cauliflower. (35 mins, Veg)
+- [Veg Kolhapuri](https://cook-with-prem.vercel.app/recipe/veg-kolhapuri): Vibrant and super spicy mixed vegetable curry hailing from Kolhapur, Maharashtra. (40 mins, Veg)
+- [Veg Jalfrezi](https://cook-with-prem.vercel.app/recipe/veg-jalfrezi): Semi-dry tangy curry containing stir-fried veggies cooked in tomato paste and vinegar. (25 mins, Veg)
+- [Lauki Ki Sabzi](https://cook-with-prem.vercel.app/recipe/lauki-ki-sabzi): Simple, light, and healthy everyday bottle gourd curry cooked with minimal spices. (25 mins, Veg)
+- [Tinda Masala Sabzi](https://cook-with-prem.vercel.app/recipe/tinda-sabzi): Apple gourd (tinda) cooked in a homestyle onion-tomato gravy with basic spices. (28 mins, Veg)
+- [Amritsari Chole Bhature](https://cook-with-prem.vercel.app/recipe/chole-bhature): Classic Punjabi style spicy chickpea curry (Chole) served with fluffy, deep-fried leavened bread (Bhature). (60 mins, Veg)
+
+### Rice Dishes (11 recipes)
+Aromatic biryanis, pulaos, and everyday rice items.
+- [Hyderabadi Veg Biryani](https://cook-with-prem.vercel.app/recipe/veg-biryani): Aromatic basmati rice cooked layered with spiced mixed vegetables, saffron, and fresh herbs in dum style. (55 mins, Veg)
+- [Veg Pulao](https://cook-with-prem.vercel.app/recipe/veg-pulao): One-pot spiced pilaf cooked with long grain rice, mixed vegetables, and simple spices. (30 mins, Veg)
+- [Jeera Rice](https://cook-with-prem.vercel.app/recipe/jeera-rice): Fluffy basmati rice tempered with cumin seeds and aromatic whole spices. (25 mins, Veg)
+- [Veg Fried Rice](https://cook-with-prem.vercel.app/recipe/fried-rice): Indo-Chinese recipe of stir-fried pre-cooked rice with chopped vegetables and soy sauce. (25 mins, Veg)
+- [South Indian Lemon Rice](https://cook-with-prem.vercel.app/recipe/lemon-rice): Tangy and nutty rice tempered with mustard seeds, curry leaves, peanuts, and fresh lemon juice. (15 mins, Veg)
+- [Curd Rice](https://cook-with-prem.vercel.app/recipe/curd-rice): Classic soothing South Indian recipe of soft cooked rice mashed with yogurt and seasoned with spices. (10 mins, Veg)
+- [Coconut Rice](https://cook-with-prem.vercel.app/recipe/coconut-rice): South Indian style rice dish prepared by cooking basmati rice with freshly grated coconut and tempered spices. (17 mins, Veg)
+- [Tomato Rice (Thakkali Sadam)](https://cook-with-prem.vercel.app/recipe/tomato-rice): Spicy and tangy South Indian style tomato pilaf seasoned with garlic and whole spices. (30 mins, Veg)
+- [Moong Dal Khichdi](https://cook-with-prem.vercel.app/recipe/khichdi): Comforting, wholesome one-pot meal prepared with rice, split green gram (moong dal), and mild spices. (20 mins, Veg)
+- [Masala Rice](https://cook-with-prem.vercel.app/recipe/masala-rice): A spicy, delicious way to use leftover rice by stir-frying it with onions, tomatoes, and garam masala. (15 mins, Veg)
+- [Royal Kashmiri Pulao](https://cook-with-prem.vercel.app/recipe/kashmiri-pulao): A premium, mild, sweet, and aromatic Kashmiri rice dish loaded with dried fruits, nuts, fresh fruits like pomegranate, and saffron-infused milk. (35 mins, Veg)
+
+### Snacks (11 recipes)
+Crispy, savory, and quick street-style snacks.
+- [Punjabi Samosa](https://cook-with-prem.vercel.app/recipe/samosa): Crispy fried pastry triangles filled with dry spiced potatoes and green peas. (40 mins, Veg)
+- [Khasta Kachori](https://cook-with-prem.vercel.app/recipe/kachori): Crispy, flaky fried pastry stuffed with a spiced lentil or moong dal filling. (45 mins, Veg)
+- [Bread Pakora](https://cook-with-prem.vercel.app/recipe/bread-pakora): Popular street food made with bread slices stuffed with potato filling, dipped in chickpea batter, and deep fried. (22 mins, Veg)
+- [Crispy Onion Pakoda](https://cook-with-prem.vercel.app/recipe/onion-pakoda): Classic Indian tea-time fritters made with sliced onions, gram flour, and green herbs. (15 mins, Veg)
+- [Aloo Tikki](https://cook-with-prem.vercel.app/recipe/aloo-tikki): Crispy spiced potato patties served with curd, sweet tamarind chutney, and green herb chutney. (25 mins, Veg)
+- [Crispy Veg Cutlet](https://cook-with-prem.vercel.app/recipe/veg-cutlet): Deep-fried or pan-fried crispy patties containing mashed mixed vegetables coated in breadcrumbs. (30 mins, Veg)
+- [Veg Spring Roll](https://cook-with-prem.vercel.app/recipe/spring-roll): Crispy fried wrappers stuffed with seasoned stir-fried vegetables and noodles. (35 mins, Veg)
+- [Veg Steamed Momos](https://cook-with-prem.vercel.app/recipe/veg-momos): Popular Tibetan dumplings stuffed with sautéed finely chopped cabbage and onions, steamed to perfection. (37 mins, Veg)
+- [Dahi Vada](https://cook-with-prem.vercel.app/recipe/dahi-vada): Soft lentil fritters soaked in sweet creamy yogurt and drizzled with dry roasted cumin, red chili, and sweet chutneys. (35 mins, Veg)
+- [Mumbai Pav Bhaji](https://cook-with-prem.vercel.app/recipe/pav-bhaji): Thick vegetable curry (bhaji) cooked with a special spice blend and served with soft butter-toasted buns (pav). (40 mins, Veg)
+- [Mumbai Sev Puri](https://cook-with-prem.vercel.app/recipe/sev-puri): Popular Mumbai street food made of flat-toasted puris loaded with potatoes, onions, three signature chutneys (sweet, spicy, garlic), and topped with fine sev. (25 mins, Veg)
+
+### Indo-Chinese (11 recipes)
+Spicy and tangy Chinese dishes tailored for Indian taste buds.
+- [Street Style Veg Noodles](https://cook-with-prem.vercel.app/recipe/veg-noodles): Stir-fried noodles tossed with cabbage, carrots, bell peppers, soy sauce, and white pepper. (20 mins, Veg)
+- [Veg Hakka Noodles](https://cook-with-prem.vercel.app/recipe/hakka-noodles): Chinese-style thin noodles tossed with crunchy sliced vegetables and mild seasoning. (20 mins, Veg)
+- [Schezwan Noodles](https://cook-with-prem.vercel.app/recipe/schezwan-noodles): Fiery, spicy stir-fried noodles tossed with red Schezwan sauce, garlic, and crisp veggies. (22 mins, Veg)
+- [Veg Manchurian Gravy](https://cook-with-prem.vercel.app/recipe/veg-manchurian): Fried vegetable balls tossed in a tangy, sweet, and savory Manchurian sauce made with soy sauce and garlic. (35 mins, Veg)
+- [Chilli Potato](https://cook-with-prem.vercel.app/recipe/chilli-potato): Crispy fried potato fingers tossed in a spicy, sweet, and sour chili sauce. (30 mins, Veg)
+- [Honey Chilli Potato](https://cook-with-prem.vercel.app/recipe/honey-chilli-potato): Sweet and spicy appetizer made with crispy fried potato fingers glazed with honey and sesame seeds. (30 mins, Veg)
+- [Classic Veg Fried Rice](https://cook-with-prem.vercel.app/recipe/veg-fried-rice-chinese): A simple Indo-Chinese fried rice stir-fried with vegetables, soy sauce, and white pepper powder. (20 mins, Veg)
+- [Gobi Manchurian](https://cook-with-prem.vercel.app/recipe/gobi-manchurian): Crispy cauliflower florets fried and tossed in a tangy, spicy Manchurian sauce. (33 mins, Veg)
+- [Crispy Corn](https://cook-with-prem.vercel.app/recipe/crispy-corn): Fried sweet corn kernels tossed with onions, green chilies, and tangy chaat spices. (20 mins, Veg)
+- [Indo-Chinese Spring Rolls](https://cook-with-prem.vercel.app/recipe/veg-spring-rolls-chinese): Crispy golden spring rolls stuffed with sautéed cabbage, spring onions, and bean sprouts. (30 mins, Veg)
+- [Schezwan Fried Rice](https://cook-with-prem.vercel.app/recipe/schezwan-fried-rice): Fiery and flavor-packed Indo-Chinese fried rice stir-fried with colorful vegetables, garlic, and bold Schezwan sauce. (20 mins, Veg)
+
+### Desserts (11 recipes)
+Indulge in sweet traditional Indian desserts and halwas.
+- [Gulab Jamun](https://cook-with-prem.vercel.app/recipe/gulab-jamun): Classic Indian sweet dumpling made from milk solids (khoya) fried and soaked in cardamom sugar syrup. (35 mins, Veg)
+- [Rasmalai](https://cook-with-prem.vercel.app/recipe/rasmalai): Soft paneer discs (chenna) soaked in sweet thickened milk flavored with cardamom, saffron, and pistachios. (60 mins, Veg)
+- [Bengali Rasgulla](https://cook-with-prem.vercel.app/recipe/rasgulla): Spongy and soft cottage cheese balls boiled in a light sugar syrup. (40 mins, Veg)
+- [Gajar Ka Halwa](https://cook-with-prem.vercel.app/recipe/gajar-ka-halwa): Traditional Punjabi dessert made with red carrots cooked in milk, sugar, ghee, and khoya. (50 mins, Veg)
+- [Suji Ka Halwa](https://cook-with-prem.vercel.app/recipe/suji-halwa): Quick semolina sweet pudding prepared with roasted suji, ghee, sugar, and nuts. (20 mins, Veg)
+- [Traditional Rice Kheer](https://cook-with-prem.vercel.app/recipe/kheer): Creamy cardamom-spiced Indian rice pudding made by slow-cooking basmati rice with full cream milk. (35 mins, Veg)
+- [Chawal Ki Kheer](https://cook-with-prem.vercel.app/recipe/rice-kheer): Rich, delicious, slow-cooked rice pudding served cold and garnished with almonds and pistachios. (35 mins, Veg)
+- [Instant Jalebi](https://cook-with-prem.vercel.app/recipe/jalebi): Crispy, juicy sweet spirals made of fermented flour batter deep-fried and dipped in sugar syrup. (25 mins, Veg)
+- [Lachha Rabri](https://cook-with-prem.vercel.app/recipe/rabri): Sweet condensed-milk dish made by boiling milk on low heat until it becomes rich and cream-layered. (50 mins, Veg)
+- [Moong Dal Halwa](https://cook-with-prem.vercel.app/recipe/moong-dal-halwa): Rich traditional Rajasthani sweet made of split yellow lentils, ghee, sugar, and cardamoms. (55 mins, Veg)
+- [Premium Kaju Katli](https://cook-with-prem.vercel.app/recipe/kaju-katli): Classic royal Indian sweet made of premium cashew powder and sugar syrup, rolled into smooth thin fudge, and sliced into diamond shapes. (25 mins, Veg)
+
+### Beverages (11 recipes)
+Refreshing cold shakes, juices, and hot chai.
+- [Mango Shake](https://cook-with-prem.vercel.app/recipe/mango-shake): Thick, creamy, and sweet mango milkshake blended with ripe mango pulp and chilled milk. (10 mins, Veg)
+- [Banana Milkshake](https://cook-with-prem.vercel.app/recipe/banana-shake): Creamy and energizing milkshake blended with ripe bananas, chilled milk, and honey. (10 mins, Veg)
+- [Cafe Style Cold Coffee](https://cook-with-prem.vercel.app/recipe/cold-coffee): Rich, creamy, and chocolaty cold coffee blended to frothy perfection. (10 mins, Veg)
+- [Sweet Punjabi Lassi](https://cook-with-prem.vercel.app/recipe/lassi): Thick and creamy traditional Punjabi yogurt-based cold beverage flavored with cardamom and saffron. (10 mins, Veg)
+- [Honey Lemon Green Tea](https://cook-with-prem.vercel.app/recipe/green-tea): Healthy and relaxing hot drink made with green tea leaves, lemon juice, and honey. (5 mins, Veg)
+- [Fresh Lemon Juice (Shikanji)](https://cook-with-prem.vercel.app/recipe/lemon-juice): Cooling summer lemonade seasoned with black salt, sugar, and roasted cumin powder. (10 mins, Veg)
+- [Fresh Watermelon Juice](https://cook-with-prem.vercel.app/recipe/watermelon-juice): 100% natural, refreshing cold watermelon juice blended with a touch of mint. (10 mins, Veg)
+- [Kesar Badam Milk](https://cook-with-prem.vercel.app/recipe/badam-milk): Chilled sweet milk drink enriched with almond paste, cardamoms, and saffron threads. (30 mins, Veg)
+- [Rich Hot Chocolate](https://cook-with-prem.vercel.app/recipe/hot-chocolate): Thick, decadent, and creamy hot chocolate made with pure cocoa and chopped dark chocolate. (12 mins, Veg)
+- [Masala Chai](https://cook-with-prem.vercel.app/recipe/masala-chai): A classic Indian spiced tea brewed with fresh ginger, cardamom, and strong tea leaves for a comforting warm hug. (15 mins, Veg)
+- [South Indian Filter Coffee](https://cook-with-prem.vercel.app/recipe/filter-coffee): Authentic rich and frothy South Indian coffee made using a traditional metal filter and strong coffee decoction. (20 mins, Veg)
