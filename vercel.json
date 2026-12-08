@@ -5,7 +5,9 @@
   "trailingSlash": false,
   "rewrites": [
     { "source": "/api/categories", "destination": "/api/categories.json" },
-    { "source": "/api/recipes", "destination": "/api/recipes.json" }
+    { "source": "/api/recipes", "destination": "/api/recipes.json" },
+    { "source": "/.well-known/llms.txt", "destination": "/llms.txt" },
+    { "source": "/.well-known/llms-full.txt", "destination": "/llms-full.txt" }
   ],
   "headers": [
     {
@@ -16,7 +18,14 @@
       ]
     },
     {
-      "source": "/sitemap.xml",
+      "source": "/.well-known/(llms\\.txt|llms-full\\.txt)",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "X-Robots-Tag", "value": "all" }
+      ]
+    },
+    {
+      "source": "/(sitemap\\.xml|feed\\.xml)",
       "headers": [
         { "key": "Content-Type", "value": "application/xml; charset=utf-8" }
       ]

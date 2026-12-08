@@ -3468,6 +3468,19 @@ body.nav-open {
     }
 }
 
+.recipe-rating-pill {
+    background: #FFF3CD !important;
+    color: #7A4B00 !important;
+    border-color: #E6C875 !important;
+    font-weight: 600;
+}
+
+.active-cat-chip {
+    background: var(--primary) !important;
+    color: var(--white) !important;
+    border-color: var(--primary) !important;
+}
+
 
 
 

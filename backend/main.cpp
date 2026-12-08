@@ -183,6 +183,10 @@ void handleClient(SOCKET clientSocket, const std::string& clientIP) {
     else if (method == "GET" || method == "HEAD") {
         if (cleanPath == "/") {
             cleanPath = "/index.html";
+        } else if (cleanPath == "/.well-known/llms.txt") {
+            cleanPath = "/llms.txt";
+        } else if (cleanPath == "/.well-known/llms-full.txt") {
+            cleanPath = "/llms-full.txt";
         } else if (cleanPath.length() > 1 && cleanPath.back() == '/') {
             cleanPath.pop_back();
         }

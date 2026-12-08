@@ -10,7 +10,7 @@
     // Allow search engine, AI search, and accessibility/audit bots to inspect and index freely
     var ua = (typeof navigator !== 'undefined' && navigator.userAgent) ? navigator.userAgent : '';
     var isBotOrAudit = (typeof navigator !== 'undefined' && navigator.webdriver) ||
-        /googlebot|google-inspectiontool|bingbot|slurp|duckduckbot|baiduspider|yandexbot|oai-searchbot|gptbot|chatgpt-user|perplexitybot|claudebot|anthropic-ai|applebot|lighthouse|chrome-lighthouse|pagespeed|headlesschrome/i.test(ua);
+        /googlebot|google-inspectiontool|googleother|bingbot|slurp|duckduckbot|baiduspider|yandexbot|oai-searchbot|gptbot|chatgpt-user|perplexitybot|perplexity-user|claudebot|claude-searchbot|claude-user|anthropic-ai|meta-externalagent|meta-externalfetcher|mistralai-user|applebot|lighthouse|chrome-lighthouse|pagespeed|headlesschrome/i.test(ua);
     if (isBotOrAudit) {
         return;
     }

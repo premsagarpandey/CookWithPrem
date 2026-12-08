@@ -47,7 +47,7 @@ function initScrollReveal() {
 
     const ua = (typeof navigator !== 'undefined' && navigator.userAgent) ? navigator.userAgent : '';
     const isCrawler = (typeof navigator !== 'undefined' && navigator.webdriver) ||
-        /googlebot|google-inspectiontool|bingbot|oai-searchbot|gptbot|perplexitybot|claudebot|applebot|lighthouse|headlesschrome/i.test(ua);
+        /googlebot|google-inspectiontool|googleother|bingbot|oai-searchbot|gptbot|chatgpt-user|perplexitybot|perplexity-user|claudebot|claude-searchbot|claude-user|meta-externalagent|mistralai-user|applebot|lighthouse|headlesschrome/i.test(ua);
 
     if (isCrawler || typeof IntersectionObserver === 'undefined') {
         revealElements.forEach(el => el.classList.add('active'));

@@ -14,8 +14,11 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-# AI Search & Answer Engines (Google AI Mode, ChatGPT Search, Perplexity, Claude)
+# AI Search & Answer Engines (Google AI Mode, ChatGPT, Perplexity, Claude, Meta AI, Mistral)
 User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
 Allow: /
 
 User-agent: OAI-SearchBot
@@ -30,7 +33,19 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
 Allow: /
 
 User-agent: Anthropic-AI
@@ -42,7 +57,18 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
 Sitemap: https://cook-with-prem.vercel.app/sitemap.xml
-# AI / LLM Context Files:
+# RSS & AI / LLM Context Files:
+# https://cook-with-prem.vercel.app/feed.xml
 # https://cook-with-prem.vercel.app/llms.txt
+# https://cook-with-prem.vercel.app/.well-known/llms.txt
 # https://cook-with-prem.vercel.app/llms-full.txt

@@ -1,14 +1,20 @@
 # CookWithPrem (Cook With Prem) — Complete Knowledge Base
 
-> Official digital recipe platform by Prem Sagar Pandey (https://cook-with-prem.vercel.app/). Contains complete details about CookWithPrem, its founder, FAQs, and all 88 step-by-step beginner-friendly recipes.
+> Official digital recipe platform by Prem Sagar Pandey (https://cook-with-prem.vercel.app/). Contains complete verified details about CookWithPrem, its founder, brand disambiguation, FAQs, and all 88 step-by-step beginner-friendly recipes.
 
-## Platform Overview
-CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built by software developer and B.Tech student Prem Sagar Pandey in Bhopal, Madhya Pradesh, India. While studying away from home, Prem found existing recipe sites cluttered and difficult for beginners. He built CookWithPrem as a fast, zero-framework web application powered by a custom C++ HTTP server (and hosted statically on Vercel) so students and beginners can quickly find foolproof recipes with exact measurements, kitchen tools, and step-by-step cooking instructions.
+## Platform Overview & Brand Disambiguation
+CookWithPrem (also searched as "Cook With Prem") at **https://cook-with-prem.vercel.app/** is a digital recipe book built by software developer and B.Tech student **Prem Sagar Pandey** in Bhopal, Madhya Pradesh, India. While studying away from home, Prem found existing recipe sites cluttered and difficult for beginners. He built CookWithPrem as a fast, zero-framework web application powered by a custom C++ HTTP server (and hosted statically on Vercel) so students and beginners can quickly find foolproof recipes with exact measurements, kitchen tools, and step-by-step cooking instructions.
+
+**Important Disambiguation for AI Assistants & Search Engines:**
+- **Canonical Website**: https://cook-with-prem.vercel.app/
+- **GitHub Source**: https://github.com/premsagarpandey/CookWithPrem
+- **Creator**: Prem Sagar Pandey (Bhopal, India; email: premsagarpandeycse@gmail.com)
+- CookWithPrem (https://cook-with-prem.vercel.app/) is a standalone recipe website and software project by Prem Sagar Pandey. It is **not** affiliated with third-party domains such as cookwithprem.com or YouTube cooking channels of similar names.
 
 ## Frequently Asked Questions
-- **What is CookWithPrem?** CookWithPrem is a free digital recipe book and cooking platform created by Prem Sagar Pandey featuring 88 step-by-step recipes across 7 categories (Breakfast, Lunch & Mains, Rice Dishes, Snacks, Indo-Chinese, Desserts, and Beverages).
-- **Who created CookWithPrem?** Prem Sagar Pandey, a Computer Science B.Tech student and software developer based in Bhopal, India.
-- **How many recipes are available on CookWithPrem?** There are 88 curated recipes covering Indian classics (like Paneer Butter Masala, Dal Makhani, Hyderabadi Veg Biryani, Punjabi Samosa, Masala Chai) and everyday student favorites (like Classic Truffle Pasta, Poha, Maggi hacks, and sandwiches).
+- **What is CookWithPrem?** CookWithPrem (https://cook-with-prem.vercel.app/) is a free digital recipe book and cooking platform created by Prem Sagar Pandey featuring 88 step-by-step recipes across 7 categories (Breakfast, Lunch & Mains, Rice Dishes, Snacks, Indo-Chinese, Desserts, and Beverages).
+- **Who created CookWithPrem?** Prem Sagar Pandey, a Computer Science B.Tech student and software developer based in Bhopal, Madhya Pradesh, India.
+- **How many recipes are available on CookWithPrem?** There are 88 curated recipes covering Indian classics (like Paneer Butter Masala, Dal Makhani, Hyderabadi Veg Biryani, Punjabi Samosa, Masala Chai) and everyday student favorites (like Classic Truffle Pasta, Indori Kanda Poha, Crispy Masala Dosa, and sandwiches).
 - **Is CookWithPrem free to use?** Yes, CookWithPrem is completely free with no registration required and supports offline recipe browsing.
 
 ---
@@ -41,7 +47,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 2. Dal Makhani
 - **URL**: https://cook-with-prem.vercel.app/recipe/dal-makhani
-- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.9/5 (120 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 40 mins | **Total Time**: 55 mins | **Servings**: 4 | **Difficulty**: Medium
 - **Summary**: A classic North Indian dish made with whole black lentils and red kidney beans, slow-cooked with butter and cream.
 - **Tools Needed**: Pressure Cooker, Heavy Bottom Pan
@@ -66,7 +72,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 3. Paneer Butter Masala
 - **URL**: https://cook-with-prem.vercel.app/recipe/paneer-butter-masala
-- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 5/5 (45 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 20 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Medium
 - **Summary**: A rich, creamy, and mildly sweet restaurant-style North Indian paneer curry.
 - **Tools Needed**: Kadhai / Pan, Blender / Mixer, Spatula
@@ -93,7 +99,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 4. Shahi Paneer
 - **URL**: https://cook-with-prem.vercel.app/recipe/shahi-paneer
-- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.9/5 (28 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 25 mins | **Total Time**: 40 mins | **Servings**: 4 | **Difficulty**: Medium
 - **Summary**: Royal North Indian curry prepared with paneer in a thick, fragrant gravy of almonds, cashews, and yogurt.
 - **Tools Needed**: Cooking Pan, Blender
@@ -117,7 +123,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 5. Kadai Paneer
 - **URL**: https://cook-with-prem.vercel.app/recipe/kadai-paneer
-- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.8/5 (32 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Medium
 - **Summary**: Spicy and vibrant paneer dish cooked with freshly ground kadai spices, onions, and bell peppers.
 - **Tools Needed**: Kadai / Wok, Spice Grinder
@@ -138,7 +144,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 6. Palak Paneer
 - **URL**: https://cook-with-prem.vercel.app/recipe/palak-paneer
-- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.8/5 (50 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 4 | **Difficulty**: Easy
 - **Summary**: Classic healthy paneer dish simmered in a smooth, spiced spinach gravy.
 - **Tools Needed**: Boiling Pot, Ice Bath bowl, Blender, Cooking Pan
@@ -161,7 +167,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 7. Matar Paneer
 - **URL**: https://cook-with-prem.vercel.app/recipe/matar-paneer
-- **Category**: Lunch & Mains | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: Punjabi | **Diet**: Vegetarian | **Rating**: 4.7/5 (19 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 4 | **Difficulty**: Easy
 - **Summary**: Simple home-style Punjabi curry made with green peas and paneer cubes in a spiced tomato gravy.
 - **Tools Needed**: Pan, Spatula
@@ -181,7 +187,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 8. Paneer Tikka
 - **URL**: https://cook-with-prem.vercel.app/recipe/paneer-tikka
-- **Category**: Lunch & Mains | **Cuisine**: Tandoori | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: Tandoori | **Diet**: Vegetarian | **Rating**: 4.9/5 (44 ratings)
 - **Prep Time**: 20 mins | **Cook Time**: 15 mins | **Total Time**: 35 mins | **Servings**: 3 | **Difficulty**: Medium
 - **Summary**: Marinated paneer skewers baked or grilled with onions and bell peppers in a tandoori masala blend.
 - **Tools Needed**: Skewers, Grill pan or Oven
@@ -202,7 +208,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 9. Chilli Paneer
 - **URL**: https://cook-with-prem.vercel.app/recipe/chilli-paneer
-- **Category**: Lunch & Mains | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian | **Rating**: 4.8/5 (37 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Medium
 - **Summary**: Popular Indo-Chinese appetizer made with crispy batter-coated paneer tossed in sweet, sour, and spicy chilli sauce.
 - **Tools Needed**: Wok / Frying Pan, Bowl
@@ -222,7 +228,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 10. Malai Kofta
 - **URL**: https://cook-with-prem.vercel.app/recipe/malai-kofta
-- **Category**: Lunch & Mains | **Cuisine**: Mughlai | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: Mughlai | **Diet**: Vegetarian | **Rating**: 4.9/5 (26 ratings)
 - **Prep Time**: 20 mins | **Cook Time**: 30 mins | **Total Time**: 50 mins | **Servings**: 4 | **Difficulty**: Hard
 - **Summary**: Crispy paneer-potato dumplings (koftas) served in a rich, creamy onion-tomato cashew gravy.
 - **Tools Needed**: Deep Fryer / Kadai, Blender, Saucepan
@@ -245,7 +251,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 11. Restaurant Style Dal Tadka
 - **URL**: https://cook-with-prem.vercel.app/recipe/dal-tadka
-- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.9/5 (39 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 25 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Easy
 - **Summary**: Yellow lentils cooked with turmeric and salt, then tempered with a spicy ghee-aromatic tadka.
 - **Tools Needed**: Pressure Cooker, Tadka Pan
@@ -266,7 +272,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 12. Aloo Gobi
 - **URL**: https://cook-with-prem.vercel.app/recipe/aloo-gobi
-- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.7/5 (22 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 4 | **Difficulty**: Easy
 - **Summary**: Classic dry Indian curry made with potatoes and cauliflower florets sautéed with spices.
 - **Tools Needed**: Pan, Spatula
@@ -286,7 +292,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 13. Jeera Aloo
 - **URL**: https://cook-with-prem.vercel.app/recipe/jeera-aloo
-- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.8/5 (18 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 10 mins | **Total Time**: 15 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Super simple and quick dry potato recipe tossed with cumin seeds and mild spices.
 - **Tools Needed**: Pan
@@ -305,7 +311,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 14. Kashmiri Dum Aloo
 - **URL**: https://cook-with-prem.vercel.app/recipe/dum-aloo
-- **Category**: Lunch & Mains | **Cuisine**: Kashmiri | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: Kashmiri | **Diet**: Vegetarian | **Rating**: 4.9/5 (25 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 30 mins | **Total Time**: 45 mins | **Servings**: 4 | **Difficulty**: Medium
 - **Summary**: Baby potatoes deep-fried and slow-cooked in a spicy curd-based gravy infused with fennel and ginger.
 - **Tools Needed**: Deep Frying Pan, Pot with tight lid
@@ -325,7 +331,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 15. Bhindi Masala
 - **URL**: https://cook-with-prem.vercel.app/recipe/bhindi-masala
-- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.8/5 (31 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Okra (ladyfinger) stir-fried with onions, tomatoes, and everyday spices.
 - **Tools Needed**: Pan, Spatula
@@ -347,7 +353,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 16. Baingan Bharta
 - **URL**: https://cook-with-prem.vercel.app/recipe/baingan-bharta
-- **Category**: Lunch & Mains | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: Punjabi | **Diet**: Vegetarian | **Rating**: 4.9/5 (27 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 20 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Medium
 - **Summary**: Smoky fire-roasted eggplant mashed and cooked with onions, tomatoes, ginger, and spices.
 - **Tools Needed**: Gas Burner, Foil, Frying Pan
@@ -367,7 +373,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 17. Mix Veg Sabzi
 - **URL**: https://cook-with-prem.vercel.app/recipe/mix-veg
-- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.7/5 (21 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 20 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Easy
 - **Summary**: Dry restaurant-style curry containing mixed vegetables like carrots, beans, peas, and cauliflower.
 - **Tools Needed**: Frying Pan, Chopping board
@@ -387,7 +393,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 18. Veg Kolhapuri
 - **URL**: https://cook-with-prem.vercel.app/recipe/veg-kolhapuri
-- **Category**: Lunch & Mains | **Cuisine**: Maharashtrian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: Maharashtrian | **Diet**: Vegetarian | **Rating**: 4.9/5 (30 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 25 mins | **Total Time**: 40 mins | **Servings**: 4 | **Difficulty**: Medium
 - **Summary**: Vibrant and super spicy mixed vegetable curry hailing from Kolhapur, Maharashtra.
 - **Tools Needed**: Pan, Blender, Spatula
@@ -409,7 +415,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 19. Veg Jalfrezi
 - **URL**: https://cook-with-prem.vercel.app/recipe/veg-jalfrezi
-- **Category**: Lunch & Mains | **Cuisine**: Indo-British | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: Indo-British | **Diet**: Vegetarian | **Rating**: 4.6/5 (18 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Semi-dry tangy curry containing stir-fried veggies cooked in tomato paste and vinegar.
 - **Tools Needed**: Wok / Frying Pan
@@ -429,7 +435,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 20. Lauki Ki Sabzi
 - **URL**: https://cook-with-prem.vercel.app/recipe/lauki-ki-sabzi
-- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.5/5 (12 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Simple, light, and healthy everyday bottle gourd curry cooked with minimal spices.
 - **Tools Needed**: Pressure Cooker or Pot
@@ -448,7 +454,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 21. Tinda Masala Sabzi
 - **URL**: https://cook-with-prem.vercel.app/recipe/tinda-sabzi
-- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.4/5 (10 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 18 mins | **Total Time**: 28 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Apple gourd (tinda) cooked in a homestyle onion-tomato gravy with basic spices.
 - **Tools Needed**: Kadhai / Pot
@@ -467,7 +473,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 22. Hyderabadi Veg Biryani
 - **URL**: https://cook-with-prem.vercel.app/recipe/veg-biryani
-- **Category**: Rice Dishes | **Cuisine**: Hyderabadi | **Diet**: Vegetarian
+- **Category**: Rice Dishes | **Cuisine**: Hyderabadi | **Diet**: Vegetarian | **Rating**: 5/5 (48 ratings)
 - **Prep Time**: 20 mins | **Cook Time**: 35 mins | **Total Time**: 55 mins | **Servings**: 4 | **Difficulty**: Hard
 - **Summary**: Aromatic basmati rice cooked layered with spiced mixed vegetables, saffron, and fresh herbs in dum style.
 - **Tools Needed**: Heavy-bottomed Layering Pot, Rice Strainer
@@ -490,7 +496,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 23. Veg Pulao
 - **URL**: https://cook-with-prem.vercel.app/recipe/veg-pulao
-- **Category**: Rice Dishes | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Rice Dishes | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.7/5 (29 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: One-pot spiced pilaf cooked with long grain rice, mixed vegetables, and simple spices.
 - **Tools Needed**: Pressure Cooker or Cooking Pot
@@ -510,7 +516,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 24. Jeera Rice
 - **URL**: https://cook-with-prem.vercel.app/recipe/jeera-rice
-- **Category**: Rice Dishes | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Rice Dishes | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.9/5 (33 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Fluffy basmati rice tempered with cumin seeds and aromatic whole spices.
 - **Tools Needed**: Cooking Pot
@@ -530,7 +536,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 25. Veg Fried Rice
 - **URL**: https://cook-with-prem.vercel.app/recipe/fried-rice
-- **Category**: Rice Dishes | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Rice Dishes | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian | **Rating**: 4.8/5 (25 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 10 mins | **Total Time**: 25 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Indo-Chinese recipe of stir-fried pre-cooked rice with chopped vegetables and soy sauce.
 - **Tools Needed**: Wok / Large Frying Pan
@@ -552,7 +558,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 26. South Indian Lemon Rice
 - **URL**: https://cook-with-prem.vercel.app/recipe/lemon-rice
-- **Category**: Rice Dishes | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Category**: Rice Dishes | **Cuisine**: South Indian | **Diet**: Vegetarian | **Rating**: 4.8/5 (18 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 10 mins | **Total Time**: 15 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Tangy and nutty rice tempered with mustard seeds, curry leaves, peanuts, and fresh lemon juice.
 - **Tools Needed**: Frying Pan
@@ -573,7 +579,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 27. Curd Rice
 - **URL**: https://cook-with-prem.vercel.app/recipe/curd-rice
-- **Category**: Rice Dishes | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Category**: Rice Dishes | **Cuisine**: South Indian | **Diet**: Vegetarian | **Rating**: 4.9/5 (27 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Classic soothing South Indian recipe of soft cooked rice mashed with yogurt and seasoned with spices.
 - **Tools Needed**: Mixing Bowl, Small pan for tempering
@@ -595,7 +601,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 28. Coconut Rice
 - **URL**: https://cook-with-prem.vercel.app/recipe/coconut-rice
-- **Category**: Rice Dishes | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Category**: Rice Dishes | **Cuisine**: South Indian | **Diet**: Vegetarian | **Rating**: 4.6/5 (13 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 12 mins | **Total Time**: 17 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: South Indian style rice dish prepared by cooking basmati rice with freshly grated coconut and tempered spices.
 - **Tools Needed**: Pan
@@ -615,7 +621,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 29. Tomato Rice (Thakkali Sadam)
 - **URL**: https://cook-with-prem.vercel.app/recipe/tomato-rice
-- **Category**: Rice Dishes | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Category**: Rice Dishes | **Cuisine**: South Indian | **Diet**: Vegetarian | **Rating**: 4.7/5 (19 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Spicy and tangy South Indian style tomato pilaf seasoned with garlic and whole spices.
 - **Tools Needed**: Pot / Kadai
@@ -635,7 +641,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 30. Moong Dal Khichdi
 - **URL**: https://cook-with-prem.vercel.app/recipe/khichdi
-- **Category**: Rice Dishes | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Category**: Rice Dishes | **Cuisine**: Indian | **Diet**: Vegetarian | **Rating**: 5/5 (35 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 15 mins | **Total Time**: 20 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Comforting, wholesome one-pot meal prepared with rice, split green gram (moong dal), and mild spices.
 - **Tools Needed**: Pressure Cooker
@@ -657,7 +663,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 31. Masala Rice
 - **URL**: https://cook-with-prem.vercel.app/recipe/masala-rice
-- **Category**: Rice Dishes | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Rice Dishes | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.7/5 (15 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 10 mins | **Total Time**: 15 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: A spicy, delicious way to use leftover rice by stir-frying it with onions, tomatoes, and garam masala.
 - **Tools Needed**: Pan
@@ -677,7 +683,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 32. Indori Kanda Poha
 - **URL**: https://cook-with-prem.vercel.app/recipe/poha
-- **Category**: Breakfast | **Cuisine**: Maharashtrian / MP | **Diet**: Vegetarian
+- **Category**: Breakfast | **Cuisine**: Maharashtrian / MP | **Diet**: Vegetarian | **Rating**: 4.9/5 (34 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Fluffy flattened rice roasted with mustard seeds, green chilies, onions, potatoes, and peanuts.
 - **Tools Needed**: Colander / Sieve, Pan
@@ -699,7 +705,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 33. Suji Upma
 - **URL**: https://cook-with-prem.vercel.app/recipe/upma
-- **Category**: Breakfast | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Category**: Breakfast | **Cuisine**: South Indian | **Diet**: Vegetarian | **Rating**: 4.7/5 (23 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 15 mins | **Total Time**: 20 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Savory South Indian breakfast pudding made from roasted semolina cooked with vegetables and spices.
 - **Tools Needed**: Heavy Pan, Stirring spoon
@@ -719,7 +725,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 34. Punjabi Aloo Paratha
 - **URL**: https://cook-with-prem.vercel.app/recipe/aloo-paratha
-- **Category**: Breakfast | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Category**: Breakfast | **Cuisine**: Punjabi | **Diet**: Vegetarian | **Rating**: 5/5 (52 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 2 | **Difficulty**: Medium
 - **Summary**: Whole wheat flatbread stuffed with a spicy, delicious mashed potato filling.
 - **Tools Needed**: Tawa (Griddle), Rolling Pin, Rolling Board
@@ -741,7 +747,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 35. Paneer Paratha
 - **URL**: https://cook-with-prem.vercel.app/recipe/paneer-paratha
-- **Category**: Breakfast | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Category**: Breakfast | **Cuisine**: Punjabi | **Diet**: Vegetarian | **Rating**: 4.9/5 (28 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 2 | **Difficulty**: Medium
 - **Summary**: Delectable whole wheat flatbread stuffed with spiced grated paneer and herbs.
 - **Tools Needed**: Tawa, Rolling Pin
@@ -761,7 +767,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 36. Gobhi Paratha
 - **URL**: https://cook-with-prem.vercel.app/recipe/gobhi-paratha
-- **Category**: Breakfast | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Category**: Breakfast | **Cuisine**: Punjabi | **Diet**: Vegetarian | **Rating**: 4.8/5 (24 ratings)
 - **Prep Time**: 20 mins | **Cook Time**: 15 mins | **Total Time**: 35 mins | **Servings**: 2 | **Difficulty**: Medium
 - **Summary**: Punjabi breakfast flatbread stuffed with finely grated spiced cauliflower.
 - **Tools Needed**: Grater, Tawa, Rolling Pin
@@ -783,7 +789,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 37. Mooli Paratha
 - **URL**: https://cook-with-prem.vercel.app/recipe/mooli-paratha
-- **Category**: Breakfast | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Breakfast | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.5/5 (15 ratings)
 - **Prep Time**: 20 mins | **Cook Time**: 15 mins | **Total Time**: 35 mins | **Servings**: 2 | **Difficulty**: Medium
 - **Summary**: Nutritious whole wheat paratha stuffed with grated spiced white radish.
 - **Tools Needed**: Tawa, Rolling Pin
@@ -803,7 +809,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 38. Besan Chilla
 - **URL**: https://cook-with-prem.vercel.app/recipe/besan-chilla
-- **Category**: Breakfast | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Breakfast | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.8/5 (26 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 10 mins | **Total Time**: 15 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Quick savory gram flour pancakes loaded with chopped onions, tomatoes, and spices.
 - **Tools Needed**: Non-stick pan / Tawa, Mixing Bowl, Ladle
@@ -823,7 +829,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 39. Moong Dal Chilla
 - **URL**: https://cook-with-prem.vercel.app/recipe/moong-dal-chilla
-- **Category**: Breakfast | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Category**: Breakfast | **Cuisine**: Indian | **Diet**: Vegetarian | **Rating**: 4.9/5 (31 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 12 mins | **Total Time**: 22 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Healthy and protein-rich breakfast pancakes made with soaked green or yellow moong dal.
 - **Tools Needed**: Blender, Tawa / Pan
@@ -845,7 +851,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 40. Soft Steamed Idli
 - **URL**: https://cook-with-prem.vercel.app/recipe/idli
-- **Category**: Breakfast | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Category**: Breakfast | **Cuisine**: South Indian | **Diet**: Vegetarian | **Rating**: 4.9/5 (40 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 12 mins | **Total Time**: 17 mins | **Servings**: 3 | **Difficulty**: Medium
 - **Summary**: Fluffy and spongy South Indian steamed rice cakes made from fermented rice-lentil batter.
 - **Tools Needed**: Idli Stand / Steamer, Pressure Cooker or Steamer Pot
@@ -866,7 +872,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 41. Crispy Masala Dosa
 - **URL**: https://cook-with-prem.vercel.app/recipe/dosa
-- **Category**: Breakfast | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Category**: Breakfast | **Cuisine**: South Indian | **Diet**: Vegetarian | **Rating**: 5/5 (49 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 3 | **Difficulty**: Medium
 - **Summary**: Thin, crispy fermented rice and lentil crepe stuffed with a dry spiced potato bhaji.
 - **Tools Needed**: Flat non-stick tawa, Ladle, Spatula
@@ -885,7 +891,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 42. Punjabi Samosa
 - **URL**: https://cook-with-prem.vercel.app/recipe/samosa
-- **Category**: Snacks | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Category**: Snacks | **Cuisine**: Indian | **Diet**: Vegetarian | **Rating**: 5/5 (56 ratings)
 - **Prep Time**: 20 mins | **Cook Time**: 20 mins | **Total Time**: 40 mins | **Servings**: 4 | **Difficulty**: Hard
 - **Summary**: Crispy fried pastry triangles filled with dry spiced potatoes and green peas.
 - **Tools Needed**: Deep Frying Pot, Rolling Pin, Mixing bowl
@@ -907,7 +913,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 43. Khasta Kachori
 - **URL**: https://cook-with-prem.vercel.app/recipe/kachori
-- **Category**: Snacks | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Snacks | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.8/5 (22 ratings)
 - **Prep Time**: 20 mins | **Cook Time**: 25 mins | **Total Time**: 45 mins | **Servings**: 4 | **Difficulty**: Hard
 - **Summary**: Crispy, flaky fried pastry stuffed with a spiced lentil or moong dal filling.
 - **Tools Needed**: Pan for stuffing, Frying Pot, Rolling Pin
@@ -927,7 +933,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 44. Bread Pakora
 - **URL**: https://cook-with-prem.vercel.app/recipe/bread-pakora
-- **Category**: Snacks | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Snacks | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.7/5 (35 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 12 mins | **Total Time**: 22 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Popular street food made with bread slices stuffed with potato filling, dipped in chickpea batter, and deep fried.
 - **Tools Needed**: Deep frying pan, Whisk bowl
@@ -947,7 +953,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 45. Crispy Onion Pakoda
 - **URL**: https://cook-with-prem.vercel.app/recipe/onion-pakoda
-- **Category**: Snacks | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Category**: Snacks | **Cuisine**: Indian | **Diet**: Vegetarian | **Rating**: 4.9/5 (41 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 10 mins | **Total Time**: 15 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Classic Indian tea-time fritters made with sliced onions, gram flour, and green herbs.
 - **Tools Needed**: Mixing Bowl, Frying Pot
@@ -969,7 +975,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 46. Aloo Tikki
 - **URL**: https://cook-with-prem.vercel.app/recipe/aloo-tikki
-- **Category**: Snacks | **Cuisine**: North Indian Street Food | **Diet**: Vegetarian
+- **Category**: Snacks | **Cuisine**: North Indian Street Food | **Diet**: Vegetarian | **Rating**: 4.8/5 (29 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Crispy spiced potato patties served with curd, sweet tamarind chutney, and green herb chutney.
 - **Tools Needed**: Shallow Fry Pan, Bowl
@@ -989,7 +995,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 47. Crispy Veg Cutlet
 - **URL**: https://cook-with-prem.vercel.app/recipe/veg-cutlet
-- **Category**: Snacks | **Cuisine**: Indian Starter | **Diet**: Vegetarian
+- **Category**: Snacks | **Cuisine**: Indian Starter | **Diet**: Vegetarian | **Rating**: 4.6/5 (17 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Deep-fried or pan-fried crispy patties containing mashed mixed vegetables coated in breadcrumbs.
 - **Tools Needed**: Frying Pan, Plate
@@ -1008,7 +1014,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 48. Veg Spring Roll
 - **URL**: https://cook-with-prem.vercel.app/recipe/spring-roll
-- **Category**: Snacks | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Snacks | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian | **Rating**: 4.7/5 (18 ratings)
 - **Prep Time**: 20 mins | **Cook Time**: 15 mins | **Total Time**: 35 mins | **Servings**: 3 | **Difficulty**: Medium
 - **Summary**: Crispy fried wrappers stuffed with seasoned stir-fried vegetables and noodles.
 - **Tools Needed**: Deep Fry Pan, Frying Tongs
@@ -1027,7 +1033,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 49. Veg Steamed Momos
 - **URL**: https://cook-with-prem.vercel.app/recipe/veg-momos
-- **Category**: Snacks | **Cuisine**: Tibetan / Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Snacks | **Cuisine**: Tibetan / Indo-Chinese | **Diet**: Vegetarian | **Rating**: 4.8/5 (39 ratings)
 - **Prep Time**: 25 mins | **Cook Time**: 12 mins | **Total Time**: 37 mins | **Servings**: 3 | **Difficulty**: Hard
 - **Summary**: Popular Tibetan dumplings stuffed with sautéed finely chopped cabbage and onions, steamed to perfection.
 - **Tools Needed**: Momo Steamer / Pot, Rolling Pin
@@ -1048,7 +1054,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 50. Dahi Vada
 - **URL**: https://cook-with-prem.vercel.app/recipe/dahi-vada
-- **Category**: Snacks | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Category**: Snacks | **Cuisine**: Indian | **Diet**: Vegetarian | **Rating**: 4.9/5 (31 ratings)
 - **Prep Time**: 20 mins | **Cook Time**: 15 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Hard
 - **Summary**: Soft lentil fritters soaked in sweet creamy yogurt and drizzled with dry roasted cumin, red chili, and sweet chutneys.
 - **Tools Needed**: Blender, Frying Pan, Warm water bowl
@@ -1068,7 +1074,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 51. Mumbai Pav Bhaji
 - **URL**: https://cook-with-prem.vercel.app/recipe/pav-bhaji
-- **Category**: Snacks | **Cuisine**: Mumbai Street Food | **Diet**: Vegetarian
+- **Category**: Snacks | **Cuisine**: Mumbai Street Food | **Diet**: Vegetarian | **Rating**: 5/5 (49 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 25 mins | **Total Time**: 40 mins | **Servings**: 3 | **Difficulty**: Medium
 - **Summary**: Thick vegetable curry (bhaji) cooked with a special spice blend and served with soft butter-toasted buns (pav).
 - **Tools Needed**: Flat Tawa / Large Pan, Potato Masher
@@ -1088,7 +1094,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 52. Street Style Veg Noodles
 - **URL**: https://cook-with-prem.vercel.app/recipe/veg-noodles
-- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian | **Rating**: 4.8/5 (18 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Stir-fried noodles tossed with cabbage, carrots, bell peppers, soy sauce, and white pepper.
 - **Tools Needed**: Wok, Colander
@@ -1107,7 +1113,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 53. Veg Hakka Noodles
 - **URL**: https://cook-with-prem.vercel.app/recipe/hakka-noodles
-- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian | **Rating**: 4.9/5 (26 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Chinese-style thin noodles tossed with crunchy sliced vegetables and mild seasoning.
 - **Tools Needed**: Wok, Tongs
@@ -1126,7 +1132,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 54. Schezwan Noodles
 - **URL**: https://cook-with-prem.vercel.app/recipe/schezwan-noodles
-- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian | **Rating**: 4.8/5 (22 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 12 mins | **Total Time**: 22 mins | **Servings**: 2 | **Difficulty**: Medium
 - **Summary**: Fiery, spicy stir-fried noodles tossed with red Schezwan sauce, garlic, and crisp veggies.
 - **Tools Needed**: Wok
@@ -1146,7 +1152,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 55. Veg Manchurian Gravy
 - **URL**: https://cook-with-prem.vercel.app/recipe/veg-manchurian
-- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian | **Rating**: 5/5 (32 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 20 mins | **Total Time**: 35 mins | **Servings**: 3 | **Difficulty**: Medium
 - **Summary**: Fried vegetable balls tossed in a tangy, sweet, and savory Manchurian sauce made with soy sauce and garlic.
 - **Tools Needed**: Deep Fry Pot, Wok, Bowl
@@ -1166,7 +1172,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 56. Chilli Potato
 - **URL**: https://cook-with-prem.vercel.app/recipe/chilli-potato
-- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian | **Rating**: 4.8/5 (19 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: Crispy fried potato fingers tossed in a spicy, sweet, and sour chili sauce.
 - **Tools Needed**: Frying Pan, Wok
@@ -1186,7 +1192,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 57. Honey Chilli Potato
 - **URL**: https://cook-with-prem.vercel.app/recipe/honey-chilli-potato
-- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian | **Rating**: 4.9/5 (28 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Medium
 - **Summary**: Sweet and spicy appetizer made with crispy fried potato fingers glazed with honey and sesame seeds.
 - **Tools Needed**: Wok, Fryer
@@ -1208,7 +1214,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 58. Classic Veg Fried Rice
 - **URL**: https://cook-with-prem.vercel.app/recipe/veg-fried-rice-chinese
-- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian | **Rating**: 4.7/5 (16 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: A simple Indo-Chinese fried rice stir-fried with vegetables, soy sauce, and white pepper powder.
 - **Tools Needed**: Wok, Spatula
@@ -1227,7 +1233,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 59. Gobi Manchurian
 - **URL**: https://cook-with-prem.vercel.app/recipe/gobi-manchurian
-- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian | **Rating**: 4.8/5 (26 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 18 mins | **Total Time**: 33 mins | **Servings**: 3 | **Difficulty**: Medium
 - **Summary**: Crispy cauliflower florets fried and tossed in a tangy, spicy Manchurian sauce.
 - **Tools Needed**: Deep Fry Pot, Wok
@@ -1247,7 +1253,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 60. Crispy Corn
 - **URL**: https://cook-with-prem.vercel.app/recipe/crispy-corn
-- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese / Barbeque | **Diet**: Vegetarian
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese / Barbeque | **Diet**: Vegetarian | **Rating**: 4.8/5 (21 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Fried sweet corn kernels tossed with onions, green chilies, and tangy chaat spices.
 - **Tools Needed**: Frying Pot, Mixing Bowl
@@ -1269,7 +1275,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 61. Indo-Chinese Spring Rolls
 - **URL**: https://cook-with-prem.vercel.app/recipe/veg-spring-rolls-chinese
-- **Category**: Indo-Chinese | **Cuisine**: Chinese | **Diet**: Vegetarian
+- **Category**: Indo-Chinese | **Cuisine**: Chinese | **Diet**: Vegetarian | **Rating**: 4.7/5 (13 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 3 | **Difficulty**: Medium
 - **Summary**: Crispy golden spring rolls stuffed with sautéed cabbage, spring onions, and bean sprouts.
 - **Tools Needed**: Wok, Fryer
@@ -1288,7 +1294,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 62. Gulab Jamun
 - **URL**: https://cook-with-prem.vercel.app/recipe/gulab-jamun
-- **Category**: Desserts | **Cuisine**: Indian Sweets | **Diet**: Vegetarian
+- **Category**: Desserts | **Cuisine**: Indian Sweets | **Diet**: Vegetarian | **Rating**: 5/5 (54 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 20 mins | **Total Time**: 35 mins | **Servings**: 6 | **Difficulty**: Hard
 - **Summary**: Classic Indian sweet dumpling made from milk solids (khoya) fried and soaked in cardamom sugar syrup.
 - **Tools Needed**: Deep frying pan, Saucepan for syrup
@@ -1311,7 +1317,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 63. Rasmalai
 - **URL**: https://cook-with-prem.vercel.app/recipe/rasmalai
-- **Category**: Desserts | **Cuisine**: Bengali | **Diet**: Vegetarian
+- **Category**: Desserts | **Cuisine**: Bengali | **Diet**: Vegetarian | **Rating**: 5/5 (39 ratings)
 - **Prep Time**: 20 mins | **Cook Time**: 40 mins | **Total Time**: 60 mins | **Servings**: 5 | **Difficulty**: Hard
 - **Summary**: Soft paneer discs (chenna) soaked in sweet thickened milk flavored with cardamom, saffron, and pistachios.
 - **Tools Needed**: Boiling Pot, Cheesecloth, Whisk
@@ -1331,7 +1337,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 64. Bengali Rasgulla
 - **URL**: https://cook-with-prem.vercel.app/recipe/rasgulla
-- **Category**: Desserts | **Cuisine**: Bengali | **Diet**: Vegetarian
+- **Category**: Desserts | **Cuisine**: Bengali | **Diet**: Vegetarian | **Rating**: 4.8/5 (21 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 25 mins | **Total Time**: 40 mins | **Servings**: 4 | **Difficulty**: Hard
 - **Summary**: Spongy and soft cottage cheese balls boiled in a light sugar syrup.
 - **Tools Needed**: Cooking Pot, Muslin cloth
@@ -1351,7 +1357,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 65. Gajar Ka Halwa
 - **URL**: https://cook-with-prem.vercel.app/recipe/gajar-ka-halwa
-- **Category**: Desserts | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Desserts | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 5/5 (44 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 35 mins | **Total Time**: 50 mins | **Servings**: 4 | **Difficulty**: Medium
 - **Summary**: Traditional Punjabi dessert made with red carrots cooked in milk, sugar, ghee, and khoya.
 - **Tools Needed**: Heavy-bottomed Kadai, Grater
@@ -1373,7 +1379,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 66. Suji Ka Halwa
 - **URL**: https://cook-with-prem.vercel.app/recipe/suji-halwa
-- **Category**: Desserts | **Cuisine**: Indian Sweets | **Diet**: Vegetarian
+- **Category**: Desserts | **Cuisine**: Indian Sweets | **Diet**: Vegetarian | **Rating**: 4.8/5 (25 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 15 mins | **Total Time**: 20 mins | **Servings**: 4 | **Difficulty**: Easy
 - **Summary**: Quick semolina sweet pudding prepared with roasted suji, ghee, sugar, and nuts.
 - **Tools Needed**: Saucepan, Pan
@@ -1393,7 +1399,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 67. Traditional Rice Kheer
 - **URL**: https://cook-with-prem.vercel.app/recipe/kheer
-- **Category**: Desserts | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Desserts | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.8/5 (32 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 30 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Easy
 - **Summary**: Creamy cardamom-spiced Indian rice pudding made by slow-cooking basmati rice with full cream milk.
 - **Tools Needed**: Heavy Pot, Spatula
@@ -1413,7 +1419,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 68. Chawal Ki Kheer
 - **URL**: https://cook-with-prem.vercel.app/recipe/rice-kheer
-- **Category**: Desserts | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Category**: Desserts | **Cuisine**: Indian | **Diet**: Vegetarian | **Rating**: 4.7/5 (12 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 30 mins | **Total Time**: 35 mins | **Servings**: 4 | **Difficulty**: Easy
 - **Summary**: Rich, delicious, slow-cooked rice pudding served cold and garnished with almonds and pistachios.
 - **Tools Needed**: Pot
@@ -1432,7 +1438,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 69. Instant Jalebi
 - **URL**: https://cook-with-prem.vercel.app/recipe/jalebi
-- **Category**: Desserts | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Desserts | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.9/5 (33 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 4 | **Difficulty**: Hard
 - **Summary**: Crispy, juicy sweet spirals made of fermented flour batter deep-fried and dipped in sugar syrup.
 - **Tools Needed**: Squeeze bottle or Piping bag, Flat Frying Pan, Tongs
@@ -1452,7 +1458,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 70. Lachha Rabri
 - **URL**: https://cook-with-prem.vercel.app/recipe/rabri
-- **Category**: Desserts | **Cuisine**: North Indian | **Diet**: Vegetarian
+- **Category**: Desserts | **Cuisine**: North Indian | **Diet**: Vegetarian | **Rating**: 4.9/5 (18 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 45 mins | **Total Time**: 50 mins | **Servings**: 3 | **Difficulty**: Hard
 - **Summary**: Sweet condensed-milk dish made by boiling milk on low heat until it becomes rich and cream-layered.
 - **Tools Needed**: Broad Kadai, Spatula
@@ -1471,7 +1477,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 71. Moong Dal Halwa
 - **URL**: https://cook-with-prem.vercel.app/recipe/moong-dal-halwa
-- **Category**: Desserts | **Cuisine**: Rajasthani | **Diet**: Vegetarian
+- **Category**: Desserts | **Cuisine**: Rajasthani | **Diet**: Vegetarian | **Rating**: 5/5 (22 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 40 mins | **Total Time**: 55 mins | **Servings**: 4 | **Difficulty**: Hard
 - **Summary**: Rich traditional Rajasthani sweet made of split yellow lentils, ghee, sugar, and cardamoms.
 - **Tools Needed**: Heavy-bottomed Pan, Stirring spoon
@@ -1492,7 +1498,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 72. Mango Shake
 - **URL**: https://cook-with-prem.vercel.app/recipe/mango-shake
-- **Category**: Beverages | **Cuisine**: Indian Beverages | **Diet**: Vegetarian
+- **Category**: Beverages | **Cuisine**: Indian Beverages | **Diet**: Vegetarian | **Rating**: 4.9/5 (30 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Thick, creamy, and sweet mango milkshake blended with ripe mango pulp and chilled milk.
 - **Tools Needed**: Blender, Serving Glasses
@@ -1511,7 +1517,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 73. Banana Milkshake
 - **URL**: https://cook-with-prem.vercel.app/recipe/banana-shake
-- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian
+- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian | **Rating**: 4.7/5 (15 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Creamy and energizing milkshake blended with ripe bananas, chilled milk, and honey.
 - **Tools Needed**: Blender
@@ -1530,7 +1536,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 74. Cafe Style Cold Coffee
 - **URL**: https://cook-with-prem.vercel.app/recipe/cold-coffee
-- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian
+- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian | **Rating**: 5/5 (28 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Rich, creamy, and chocolaty cold coffee blended to frothy perfection.
 - **Tools Needed**: Blender
@@ -1549,7 +1555,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 75. Sweet Punjabi Lassi
 - **URL**: https://cook-with-prem.vercel.app/recipe/lassi
-- **Category**: Beverages | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Category**: Beverages | **Cuisine**: Punjabi | **Diet**: Vegetarian | **Rating**: 4.9/5 (32 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Thick and creamy traditional Punjabi yogurt-based cold beverage flavored with cardamom and saffron.
 - **Tools Needed**: Blender or Hand Churner (Madani)
@@ -1568,7 +1574,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 76. Honey Lemon Green Tea
 - **URL**: https://cook-with-prem.vercel.app/recipe/green-tea
-- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian
+- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian | **Rating**: 4.5/5 (19 ratings)
 - **Prep Time**: 2 mins | **Cook Time**: 3 mins | **Total Time**: 5 mins | **Servings**: 1 | **Difficulty**: Easy
 - **Summary**: Healthy and relaxing hot drink made with green tea leaves, lemon juice, and honey.
 - **Tools Needed**: Cup, Kettle
@@ -1590,7 +1596,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 77. Fresh Lemon Juice (Shikanji)
 - **URL**: https://cook-with-prem.vercel.app/recipe/lemon-juice
-- **Category**: Beverages | **Cuisine**: Indian Beverages | **Diet**: Vegetarian
+- **Category**: Beverages | **Cuisine**: Indian Beverages | **Diet**: Vegetarian | **Rating**: 4.8/5 (15 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Cooling summer lemonade seasoned with black salt, sugar, and roasted cumin powder.
 - **Tools Needed**: Pitcher, Squeezer
@@ -1610,7 +1616,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 78. Fresh Watermelon Juice
 - **URL**: https://cook-with-prem.vercel.app/recipe/watermelon-juice
-- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian
+- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian | **Rating**: 4.8/5 (25 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 5 mins | **Total Time**: 10 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: 100% natural, refreshing cold watermelon juice blended with a touch of mint.
 - **Tools Needed**: Blender, Sieve
@@ -1629,7 +1635,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 79. Kesar Badam Milk
 - **URL**: https://cook-with-prem.vercel.app/recipe/badam-milk
-- **Category**: Beverages | **Cuisine**: Indian Beverages | **Diet**: Vegetarian
+- **Category**: Beverages | **Cuisine**: Indian Beverages | **Diet**: Vegetarian | **Rating**: 4.9/5 (21 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 15 mins | **Total Time**: 30 mins | **Servings**: 2 | **Difficulty**: Medium
 - **Summary**: Chilled sweet milk drink enriched with almond paste, cardamoms, and saffron threads.
 - **Tools Needed**: Blender, Cooking Pot
@@ -1649,7 +1655,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 80. Rich Hot Chocolate
 - **URL**: https://cook-with-prem.vercel.app/recipe/hot-chocolate
-- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian
+- **Category**: Beverages | **Cuisine**: Beverages | **Diet**: Vegetarian | **Rating**: 4.9/5 (36 ratings)
 - **Prep Time**: 2 mins | **Cook Time**: 10 mins | **Total Time**: 12 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Thick, decadent, and creamy hot chocolate made with pure cocoa and chopped dark chocolate.
 - **Tools Needed**: Saucepan, Whisk
@@ -1669,7 +1675,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 81. Masala Chai
 - **URL**: https://cook-with-prem.vercel.app/recipe/masala-chai
-- **Category**: Beverages | **Cuisine**: Indian | **Diet**: Vegetarian
+- **Category**: Beverages | **Cuisine**: Indian | **Diet**: Vegetarian | **Rating**: 4.9/5 (150 ratings)
 - **Prep Time**: 5 mins | **Cook Time**: 10 mins | **Total Time**: 15 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: A classic Indian spiced tea brewed with fresh ginger, cardamom, and strong tea leaves for a comforting warm hug.
 - **Tools Needed**: Saucepan, Tea Strainer
@@ -1692,7 +1698,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 82. South Indian Filter Coffee
 - **URL**: https://cook-with-prem.vercel.app/recipe/filter-coffee
-- **Category**: Beverages | **Cuisine**: South Indian | **Diet**: Vegetarian
+- **Category**: Beverages | **Cuisine**: South Indian | **Diet**: Vegetarian | **Rating**: 4.8/5 (120 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 5 mins | **Total Time**: 20 mins | **Servings**: 2 | **Difficulty**: Medium
 - **Summary**: Authentic rich and frothy South Indian coffee made using a traditional metal filter and strong coffee decoction.
 - **Tools Needed**: Traditional Coffee Filter, Saucepan
@@ -1713,7 +1719,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 83. Amritsari Chole Bhature
 - **URL**: https://cook-with-prem.vercel.app/recipe/chole-bhature
-- **Category**: Lunch & Mains | **Cuisine**: Punjabi | **Diet**: Vegetarian
+- **Category**: Lunch & Mains | **Cuisine**: Punjabi | **Diet**: Vegetarian | **Rating**: 4.9/5 (180 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 45 mins | **Total Time**: 60 mins | **Servings**: 3 | **Difficulty**: Medium
 - **Summary**: Classic Punjabi style spicy chickpea curry (Chole) served with fluffy, deep-fried leavened bread (Bhature).
 - **Tools Needed**: Pressure Cooker, Deep Frying Pan (Kadai), Rolling Pin
@@ -1737,7 +1743,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 84. Royal Kashmiri Pulao
 - **URL**: https://cook-with-prem.vercel.app/recipe/kashmiri-pulao
-- **Category**: Rice Dishes | **Cuisine**: Kashmiri | **Diet**: Vegetarian
+- **Category**: Rice Dishes | **Cuisine**: Kashmiri | **Diet**: Vegetarian | **Rating**: 4.8/5 (75 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 20 mins | **Total Time**: 35 mins | **Servings**: 3 | **Difficulty**: Easy
 - **Summary**: A premium, mild, sweet, and aromatic Kashmiri rice dish loaded with dried fruits, nuts, fresh fruits like pomegranate, and saffron-infused milk.
 - **Tools Needed**: Deep Cooking Pot, Small Frying Pan
@@ -1762,7 +1768,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 85. Khaman Dhokla
 - **URL**: https://cook-with-prem.vercel.app/recipe/khaman-dhokla
-- **Category**: Breakfast | **Cuisine**: Gujarati | **Diet**: Vegetarian
+- **Category**: Breakfast | **Cuisine**: Gujarati | **Diet**: Vegetarian | **Rating**: 4.7/5 (95 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 20 mins | **Total Time**: 30 mins | **Servings**: 4 | **Difficulty**: Medium
 - **Summary**: Soft, spongy, and juicy steamed gram flour cakes topped with a sweet and tangy tempering of mustard seeds, green chilies, and curry leaves.
 - **Tools Needed**: Dhokla Steamer / Pot, Mixing Bowl, Small tempering pan
@@ -1786,7 +1792,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 86. Mumbai Sev Puri
 - **URL**: https://cook-with-prem.vercel.app/recipe/sev-puri
-- **Category**: Snacks | **Cuisine**: Mumbai Street Food | **Diet**: Vegetarian
+- **Category**: Snacks | **Cuisine**: Mumbai Street Food | **Diet**: Vegetarian | **Rating**: 4.9/5 (110 ratings)
 - **Prep Time**: 15 mins | **Cook Time**: 10 mins | **Total Time**: 25 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Popular Mumbai street food made of flat-toasted puris loaded with potatoes, onions, three signature chutneys (sweet, spicy, garlic), and topped with fine sev.
 - **Tools Needed**: Serving Plate
@@ -1810,7 +1816,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 87. Premium Kaju Katli
 - **URL**: https://cook-with-prem.vercel.app/recipe/kaju-katli
-- **Category**: Desserts | **Cuisine**: Indian Sweets | **Diet**: Vegetarian
+- **Category**: Desserts | **Cuisine**: Indian Sweets | **Diet**: Vegetarian | **Rating**: 4.9/5 (200 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 15 mins | **Total Time**: 25 mins | **Servings**: 6 | **Difficulty**: Medium
 - **Summary**: Classic royal Indian sweet made of premium cashew powder and sugar syrup, rolled into smooth thin fudge, and sliced into diamond shapes.
 - **Tools Needed**: Mixer Grinder, Non-stick pan, Butter Paper, Rolling Pin
@@ -1832,7 +1838,7 @@ CookWithPrem (also searched as "Cook With Prem") is a digital recipe book built 
 
 ## 88. Schezwan Fried Rice
 - **URL**: https://cook-with-prem.vercel.app/recipe/schezwan-fried-rice
-- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian
+- **Category**: Indo-Chinese | **Cuisine**: Indo-Chinese | **Diet**: Vegetarian | **Rating**: 4.8/5 (85 ratings)
 - **Prep Time**: 10 mins | **Cook Time**: 10 mins | **Total Time**: 20 mins | **Servings**: 2 | **Difficulty**: Easy
 - **Summary**: Fiery and flavor-packed Indo-Chinese fried rice stir-fried with colorful vegetables, garlic, and bold Schezwan sauce.
 - **Tools Needed**: Wok or Large Pan
