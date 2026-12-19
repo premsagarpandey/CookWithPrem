@@ -313,13 +313,15 @@ function buildRecipePageHtml(recipe) {
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="language" content="English">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
     <meta name="theme-color" content="#EFE9D9">
     <meta name="application-name" content="CookWithPrem">
     <meta name="apple-mobile-web-app-title" content="CookWithPrem">
     <link rel="manifest" href="/manifest.json">
     <title>${escapeHtml(title)} Recipe — Step-by-Step Guide | CookWithPrem</title>
-    <meta name="description" content="Learn how to make ${escapeHtml(title)} in ${total} minutes on CookWithPrem (cook-with-prem.vercel.app) by Prem Sagar Pandey. ${escapeHtml(desc)}">
+    <meta name="description" content="Learn how to make ${escapeHtml(title)} in ${total} minutes on CookWithPrem (Cook With Prem) by Prem Sagar Pandey. ${escapeHtml(desc)}">
     <meta name="keywords" content="${escapeHtml(keywords)}">
     <meta name="author" content="Prem Sagar Pandey">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -556,6 +558,8 @@ function buildCategoryPageHtml(cat) {
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="content-language" content="en">
+    <meta name="language" content="English">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
     <meta name="theme-color" content="#EFE9D9">
     <meta name="application-name" content="CookWithPrem">
