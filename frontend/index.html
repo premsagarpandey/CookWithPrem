@@ -7,9 +7,11 @@
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="default">
-    <link rel="manifest" href="manifest.json">
-    <title>CookWithPrem (Cook With Prem) — Digital Recipe Book | Easy Indian &amp; Student Recipes</title>
-    <meta name="description" content="Official CookWithPrem (Cook With Prem) website by Prem Sagar Pandey. Explore 88 step-by-step Indian &amp; beginner recipes: Paneer Butter Masala, Biryani, Masala Chai, Samosa, Breakfast, Snacks, and student meals.">
+    <meta name="application-name" content="CookWithPrem">
+    <meta name="apple-mobile-web-app-title" content="CookWithPrem">
+    <link rel="manifest" href="/manifest.json">
+    <title>CookWithPrem — Easy Indian Recipes &amp; Digital Recipe Book (Cook With Prem)</title>
+    <meta name="description" content="CookWithPrem (Cook With Prem) is the official digital recipe book by Prem Sagar Pandey. Explore 88 step-by-step Indian and everyday recipes for beginners &amp; students.">
     <meta name="keywords" content="CookWithPrem, Cook With Prem, CookWithPrem official, Digital Recipe Book, Khana kaise banaye, Chai kaise banaye, Paneer kaise banaye, Samosa kaise banaye, Biryani kaise banaye, Prem Sagar Pandey, Indian Recipes, Cooking for Beginners, Student Recipes">
     <meta name="author" content="Prem Sagar Pandey">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -17,24 +19,27 @@
     <link rel="alternate" type="text/plain" title="CookWithPrem LLMs Context" href="https://cook-with-prem.vercel.app/llms.txt">
     <link rel="alternate" type="application/rss+xml" title="CookWithPrem Recipes RSS Feed" href="https://cook-with-prem.vercel.app/feed.xml">
     <meta name="google-site-verification" content="google34f11aa0dbe2f8c0" />
-    <!-- Favicon / Browser Tab Logo Icon -->
-    <link rel="icon" type="image/svg+xml" href="images/logo.svg">
-    <link rel="shortcut icon" type="image/svg+xml" href="images/logo.svg">
-    <link rel="apple-touch-icon" href="images/logo.svg">
+    <!-- Favicon & App Icons (Google Search & Browser Icons) -->
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192x192.png">
+    <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 
     <!-- Open Graph / Social Media Sharing -->
     <meta property="og:site_name" content="CookWithPrem">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="CookWithPrem (Cook With Prem) — Official Digital Recipe Book">
-    <meta property="og:description" content="88 beginner-friendly Indian and everyday recipes by Prem Sagar Pandey. Step-by-step Paneer, Biryani, Chai, Samosa, Breakfast &amp; student cooking guides.">
+    <meta property="og:title" content="CookWithPrem — Official Digital Recipe Book (Cook With Prem)">
+    <meta property="og:description" content="88 beginner-friendly Indian and everyday recipes by Prem Sagar Pandey on CookWithPrem (Cook With Prem).">
     <meta property="og:url" content="https://cook-with-prem.vercel.app/">
-    <meta property="og:image" content="https://cook-with-prem.vercel.app/images/samosa.png">
+    <meta property="og:image" content="https://cook-with-prem.vercel.app/images/logo-512x512.png">
 
     <!-- Twitter Card Meta -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="CookWithPrem (Cook With Prem) — Digital Recipe Book">
+    <meta name="twitter:title" content="CookWithPrem — Digital Recipe Book">
     <meta name="twitter:description" content="88 easy step-by-step Indian and everyday recipes for beginners &amp; students by Prem Sagar Pandey.">
-    <meta name="twitter:image" content="https://cook-with-prem.vercel.app/images/samosa.png">
+    <meta name="twitter:image" content="https://cook-with-prem.vercel.app/images/logo-512x512.png">
 
     <!-- Schema.org Structured Data for Google Search & AI Mode -->
     <script type="application/ld+json">
@@ -45,7 +50,8 @@
           "@type": "WebSite",
           "@id": "https://cook-with-prem.vercel.app/#website",
           "name": "CookWithPrem",
-          "alternateName": ["Cook With Prem", "CookWithPrem Digital Recipe Book", "Prem Sagar Pandey Recipes"],
+          "alternateName": ["Cook With Prem"],
+          "inLanguage": "en",
           "url": "https://cook-with-prem.vercel.app/",
           "description": "Official Digital Recipe Book by Prem Sagar Pandey featuring 88 step-by-step Indian and everyday recipes across 7 categories for beginners and students.",
           "publisher": { "@id": "https://cook-with-prem.vercel.app/#organization" },
@@ -66,7 +72,9 @@
           "url": "https://cook-with-prem.vercel.app/",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://cook-with-prem.vercel.app/images/logo.svg"
+            "url": "https://cook-with-prem.vercel.app/images/logo-512x512.png",
+            "width": 512,
+            "height": 512
           },
           "description": "A beginner-friendly digital recipe platform founded by Prem Sagar Pandey offering 88 curated Indian and global recipes in an interactive flip-book and printable recipe guide format.",
           "founder": { "@id": "https://cook-with-prem.vercel.app/#person" },
@@ -184,8 +192,10 @@
         </div>
     </header>
 
+    <!-- Main Content -->
+    <main>
     <!-- Editorial Hero Section -->
-    <header class="homepage-hero" id="hero">
+    <section class="homepage-hero" id="hero">
         <!-- Floating Ingredients -->
         <div class="floating-item float-1">🍅</div>
         <div class="floating-item float-2">🌿</div>
@@ -203,8 +213,8 @@
 
         <div class="container hero-grid">
             <div class="hero-content reveal-left">
-                <h1 class="text-shimmer">CookWithPrem — <br><i>The Art of Simple Cooking</i></h1>
-                <p class="reveal-up delay-100">Curated, foolproof recipes for beginners and students who want to explore the joy of cooking without the overwhelming complexity.</p>
+                <h1 class="text-shimmer">CookWithPrem — <br><i>Cook With Prem: Simple Indian Recipes</i></h1>
+                <p class="reveal-up delay-100"><strong>CookWithPrem (Cook With Prem)</strong> is a free digital recipe book by <strong>Prem Sagar Pandey</strong> — 88 foolproof, step-by-step Indian and everyday recipes crafted for beginners and students.</p>
                 
                 <div class="hero-actions reveal-up delay-200" style="display: flex; align-items: center; gap: 20px;">
                     <a href="/recipes" class="cta-btn">Explore Recipes</a>
@@ -232,7 +242,7 @@
                 <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800" alt="Beautiful fresh ingredients" id="hero-img">
             </div>
         </div>
-    </header>
+    </section>
 
     <!-- 3D Automatic Cooking Animation Section -->
     <section class="section cooking-3d-showcase">
@@ -619,6 +629,7 @@
             </div>
         </div>
     </section>
+    </main>
 
     <!-- Footer -->
     <footer class="site-footer reveal-blur">

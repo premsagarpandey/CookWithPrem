@@ -6,7 +6,7 @@ const FRONTEND_DIR = path.join(ROOT_DIR, 'frontend');
 const RECIPE_OUT_DIR = path.join(FRONTEND_DIR, 'recipe');
 const CATEGORY_OUT_DIR = path.join(FRONTEND_DIR, 'category');
 const SITE_URL = 'https://cook-with-prem.vercel.app';
-const LASTMOD = '2026-12-08';
+const LASTMOD = '2026-12-20';
 
 const recipes = JSON.parse(fs.readFileSync(path.join(FRONTEND_DIR, 'recipes.json'), 'utf8'));
 const categories = JSON.parse(fs.readFileSync(path.join(FRONTEND_DIR, 'categories.json'), 'utf8'));
@@ -217,7 +217,9 @@ function buildRecipePageHtml(recipe) {
             "url": `${SITE_URL}/`,
             "logo": {
                 "@type": "ImageObject",
-                "url": `${SITE_URL}/images/logo.svg`
+                "url": `${SITE_URL}/images/logo-512x512.png`,
+                "width": 512,
+                "height": 512
             }
         },
         "datePublished": "2026-08-06",
@@ -313,7 +315,9 @@ function buildRecipePageHtml(recipe) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
     <meta name="theme-color" content="#EFE9D9">
-    <link rel="manifest" href="../manifest.json">
+    <meta name="application-name" content="CookWithPrem">
+    <meta name="apple-mobile-web-app-title" content="CookWithPrem">
+    <link rel="manifest" href="/manifest.json">
     <title>${escapeHtml(title)} Recipe — Step-by-Step Guide | CookWithPrem</title>
     <meta name="description" content="Learn how to make ${escapeHtml(title)} in ${total} minutes on CookWithPrem (cook-with-prem.vercel.app) by Prem Sagar Pandey. ${escapeHtml(desc)}">
     <meta name="keywords" content="${escapeHtml(keywords)}">
@@ -322,8 +326,12 @@ function buildRecipePageHtml(recipe) {
     <link rel="canonical" href="${canonicalUrl}">
     <link rel="alternate" type="text/plain" title="CookWithPrem LLMs Context" href="${SITE_URL}/llms.txt">
     <link rel="alternate" type="application/rss+xml" title="CookWithPrem Recipes RSS Feed" href="${SITE_URL}/feed.xml">
-    <link rel="icon" type="image/svg+xml" href="../images/logo.svg">
-    <link rel="apple-touch-icon" href="../images/logo.svg">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192x192.png">
+    <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 
     <meta property="og:site_name" content="CookWithPrem">
     <meta property="og:type" content="article">
@@ -550,8 +558,10 @@ function buildCategoryPageHtml(cat) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
     <meta name="theme-color" content="#EFE9D9">
-    <link rel="manifest" href="../manifest.json">
-    <title>${escapeHtml(cat.name)} Recipes (${catRecipes.length} Easy Dishes) — CookWithPrem</title>
+    <meta name="application-name" content="CookWithPrem">
+    <meta name="apple-mobile-web-app-title" content="CookWithPrem">
+    <link rel="manifest" href="/manifest.json">
+    <title>CookWithPrem — ${escapeHtml(cat.name)} Recipes (${catRecipes.length} Easy Dishes)</title>
     <meta name="description" content="${escapeHtml(cat.description)} Browse ${catRecipes.length} step-by-step ${escapeHtml(cat.name.toLowerCase())} recipes on CookWithPrem by Prem Sagar Pandey.">
     <meta name="keywords" content="CookWithPrem, Cook With Prem, ${escapeHtml(cat.name)} recipes, easy ${escapeHtml(cat.name.toLowerCase())}, Indian recipes for beginners, Prem Sagar Pandey">
     <meta name="author" content="Prem Sagar Pandey">
@@ -559,8 +569,12 @@ function buildCategoryPageHtml(cat) {
     <link rel="canonical" href="${canonicalUrl}">
     <link rel="alternate" type="text/plain" title="CookWithPrem LLMs Context" href="${SITE_URL}/llms.txt">
     <link rel="alternate" type="application/rss+xml" title="CookWithPrem Recipes RSS Feed" href="${SITE_URL}/feed.xml">
-    <link rel="icon" type="image/svg+xml" href="../images/logo.svg">
-    <link rel="apple-touch-icon" href="../images/logo.svg">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="48x48" href="/images/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/images/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/images/icon-192x192.png">
+    <link rel="icon" type="image/svg+xml" href="/images/logo.svg">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
 
     <meta property="og:site_name" content="CookWithPrem">
     <meta property="og:type" content="website">
@@ -897,7 +911,7 @@ function buildRecipesJsonLd() {
             {
                 "@type": "CollectionPage",
                 "@id": `${SITE_URL}/recipes`,
-                "name": "CookWithPrem Digital Recipe Book — All 88 Recipes",
+                "name": "CookWithPrem — Digital Recipe Book (88 Easy Recipes)",
                 "url": `${SITE_URL}/recipes`,
                 "description": `Browse all ${recipes.length} beginner-friendly Indian and global recipes across ${categories.length} categories on CookWithPrem by Prem Sagar Pandey.`,
                 "isPartOf": { "@id": `${SITE_URL}/#website` }

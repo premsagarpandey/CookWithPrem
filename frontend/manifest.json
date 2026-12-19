@@ -10,10 +10,22 @@
   "orientation": "any",
   "icons": [
     {
-      "src": "images/logo.svg",
-      "sizes": "192x192 512x512",
-      "type": "image/svg+xml",
+      "src": "/images/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
       "purpose": "any maskable"
+    },
+    {
+      "src": "/images/logo-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/images/logo.svg",
+      "sizes": "500x500",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }
