@@ -1,7 +1,13 @@
-# 🍳 CookWithPrem
+# 🍳 CookWithPrem (Cook With Prem)
 
 <p align="center">
-  <b>A lightweight, zero-framework recipe platform powered by a custom C++ HTTP web server.</b>
+  <b>Official Digital Recipe Book by Prem Sagar Pandey — 88 Step-by-Step Indian &amp; Student Recipes powered by a custom C++ HTTP web server.</b>
+</p>
+
+<p align="center">
+  🌐 <strong>Live Website: <a href="https://cook-with-prem.vercel.app/">https://cook-with-prem.vercel.app/</a></strong> &nbsp;|&nbsp;
+  📖 <a href="https://cook-with-prem.vercel.app/recipes">Browse 88 Recipes</a> &nbsp;|&nbsp;
+  👨‍💻 <a href="https://cook-with-prem.vercel.app/about">About Prem Sagar Pandey</a>
 </p>
 
 <p align="center">
@@ -16,9 +22,9 @@
 
 ## 🌟 Overview
 
-**CookWithPrem** is a modern, interactive web application built entirely from scratch without bulky frameworks. 
+**[Cook With Prem (CookWithPrem)](https://cook-with-prem.vercel.app/)** is the official digital recipe platform created by **Prem Sagar Pandey** (B.Tech CSE, Bhopal, India), built entirely from scratch without bulky frameworks. 
 
-By eliminating large dependencies like `node_modules`, **CookWithPrem delivers a fully functional recipe platform in under 1 MB**. The frontend relies on semantic HTML, CSS3, and Vanilla JavaScript, while the backend is powered by a high-performance, multi-platform C++ HTTP server capable of handling REST APIs, routing, and secure socket connections natively.
+By eliminating large dependencies like `node_modules`, **Cook With Prem delivers a complete 88-recipe culinary platform in under 1 MB**. The frontend relies on semantic HTML5, CSS3, and Vanilla JavaScript (hosted live at **[cook-with-prem.vercel.app](https://cook-with-prem.vercel.app/)**), while the backend is powered by a high-performance, multi-platform C++ HTTP server capable of handling REST APIs, routing, and secure socket connections natively.
 
 ---
 
@@ -95,8 +101,20 @@ Navigate to **`http://localhost:8080`**.
 
 ---
 
+## 📖 Live Recipe Categories on Cook With Prem
+
+- [Breakfast (11 Dishes)](https://cook-with-prem.vercel.app/category/breakfast)
+- [Lunch & Mains (22 Dishes)](https://cook-with-prem.vercel.app/category/lunch-mains)
+- [Rice Dishes (11 Dishes)](https://cook-with-prem.vercel.app/category/rice-dishes)
+- [Snacks (11 Dishes)](https://cook-with-prem.vercel.app/category/snacks)
+- [Indo-Chinese (11 Dishes)](https://cook-with-prem.vercel.app/category/indo-chinese)
+- [Desserts (11 Dishes)](https://cook-with-prem.vercel.app/category/desserts)
+- [Beverages (11 Dishes)](https://cook-with-prem.vercel.app/category/beverages)
+
+---
+
 ## 👨‍💻 Author & License
 
-Created by **Prem Sagar Pandey** ([@premsagarpandey](https://github.com/premsagarpandey)).
+Created by **Prem Sagar Pandey** ([@premsagarpandey](https://github.com/premsagarpandey)) — Official Site: **[Cook With Prem (CookWithPrem)](https://cook-with-prem.vercel.app/)**.
 
 This project is licensed under the **MIT License**.
