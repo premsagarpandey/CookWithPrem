@@ -1,98 +1,106 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
   <defs>
-    <!-- Color Gradients -->
+    <!-- Warm Vintage Bronze Ring Gradient -->
     <linearGradient id="bronzeBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#BA8865"/>
-      <stop offset="50%" stop-color="#8B5E3C"/>
-      <stop offset="100%" stop-color="#674125"/>
+      <stop offset="0%" stop-color="#C4956A"/>
+      <stop offset="50%" stop-color="#8B4513"/>
+      <stop offset="100%" stop-color="#5D3A1A"/>
     </linearGradient>
 
-    <linearGradient id="flameGrad" x1="0%" y1="100%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#E8621D"/>
-      <stop offset="50%" stop-color="#F28527"/>
-      <stop offset="100%" stop-color="#F9AD43"/>
+    <!-- Culinary Flame Gradient -->
+    <linearGradient id="flameGrad" x1="20%" y1="100%" x2="80%" y2="0%">
+      <stop offset="0%" stop-color="#E65100"/>
+      <stop offset="55%" stop-color="#F57C00"/>
+      <stop offset="100%" stop-color="#FFB74D"/>
     </linearGradient>
 
+    <!-- Fresh Leaf Green Gradient for 'P' -->
     <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#8CB944"/>
-      <stop offset="60%" stop-color="#608F2B"/>
-      <stop offset="100%" stop-color="#466B1D"/>
+      <stop offset="0%" stop-color="#8BC34A"/>
+      <stop offset="55%" stop-color="#558B2F"/>
+      <stop offset="100%" stop-color="#33691E"/>
     </linearGradient>
 
-    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#4E362F"/>
-      <stop offset="100%" stop-color="#34221C"/>
+    <!-- Deep Espresso Ribbon Gradient -->
+    <linearGradient id="ribbonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3E2723"/>
+      <stop offset="50%" stop-color="#4E342E"/>
+      <stop offset="100%" stop-color="#3E2723"/>
     </linearGradient>
 
-    <!-- Arc Path for Curved Text "COOK WITH PREM" -->
-    <path id="textArc" d="M 85 250 A 165 165 0 1 1 415 250" fill="none"/>
+    <!-- Exact 'P' Clip Path so leaf vein never bleeds outside -->
+    <clipPath id="pShapeClip">
+      <path d="M 196 300 L 196 176 C 196 164, 204 158, 218 158 L 258 158 C 295 158, 316 179, 316 208 C 316 237, 295 258, 256 258 L 228 258 L 228 286 C 228 296, 222 300, 212 300 Z"/>
+    </clipPath>
+
+    <!-- Top Semicircle Text Path -->
+    <path id="topTextArc" d="M 76 250 A 174 174 0 1 1 424 250" fill="none"/>
+    <!-- Centered Ribbon Text Path -->
+    <path id="ribbonTextArc" d="M 126 350 Q 250 382 374 350" fill="none"/>
   </defs>
 
-  <!-- Background Circle (Off-White Warm Clean) -->
-  <circle cx="250" cy="250" r="235" fill="#FAF8F5"/>
+  <!-- Outer Warm Cream Seal -->
+  <circle cx="250" cy="250" r="240" fill="#FAF8F5"/>
+  <!-- Double Bronze Rings -->
+  <circle cx="250" cy="250" r="226" fill="none" stroke="url(#bronzeBorder)" stroke-width="9"/>
+  <circle cx="250" cy="250" r="210" fill="none" stroke="url(#bronzeBorder)" stroke-width="2.5" opacity="0.75"/>
 
-  <!-- Outer Double Bronze Rings -->
-  <circle cx="250" cy="250" r="215" fill="none" stroke="url(#bronzeBorder)" stroke-width="6"/>
-  <circle cx="250" cy="250" r="198" fill="none" stroke="url(#bronzeBorder)" stroke-width="3"/>
-
-  <!-- Curved Top Text: COOK WITH PREM -->
-  <text font-family="'Inter', 'Arial Black', sans-serif" font-weight="900" font-size="34" fill="#3D3735" letter-spacing="4">
-    <textPath href="#textArc" startOffset="50%" text-anchor="middle">
-      COOK WITH PREM
-    </textPath>
+  <!-- Curved Header Text: COOK WITH PREM -->
+  <text font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="29" fill="#3E2723" letter-spacing="4.5">
+    <textPath href="#topTextArc" startOffset="50%" text-anchor="middle">COOK WITH PREM</textPath>
   </text>
 
-  <!-- Center Icon Group (Flame + Leaf P) -->
-  <g transform="translate(160, 115) scale(0.95)">
-    <!-- Orange Flame (Top Right of P) -->
-    <path d="M 95 30 C 95 30, 110 5, 115 -10 C 120 -25, 115 -45, 100 -55 C 100 -55, 115 -35, 125 -15 C 135 5, 140 30, 125 55 C 115 70, 95 75, 95 75 C 95 75, 110 55, 105 40 C 100 25, 95 30, 95 30 Z" fill="url(#flameGrad)" />
+  <!-- Minimalist Culinary 'P' + Leaf + Flame Monogram -->
+  <g id="emblem-mark">
+    <!-- Subtle Warm Flame emerging cleanly above upper curve of P -->
+    <path d="M 266 172 C 254 156, 256 135, 272 120 C 271 133, 277 140, 284 134 C 292 146, 290 163, 278 174 Z" fill="url(#flameGrad)"/>
+    <path d="M 271 168 C 266 158, 267 146, 275 137 C 276 146, 280 151, 282 158 C 282 163, 278 168, 271 168 Z" fill="#FFD54F" opacity="0.85"/>
 
-    <path d="M 75 40 C 75 40, 85 15, 90 0 C 95 -15, 90 -35, 75 -50 C 85 -35, 95 -15, 95 5 C 95 25, 85 40, 75 40 Z" fill="#F49533" opacity="0.85"/>
+    <!-- Bold Clean Leaf 'P' -->
+    <path d="M 196 300
+             L 196 176
+             C 196 164, 204 158, 218 158
+             L 258 158
+             C 295 158, 316 179, 316 208
+             C 316 237, 295 258, 256 258
+             L 228 258
+             L 228 286
+             C 228 296, 222 300, 212 300
+             Z"
+          fill="url(#leafGrad)"/>
 
-    <!-- Green Leaf 'P' Stem & Loop -->
-    <path d="M 40 160 C 40 160, 40 100, 40 70 C 40 30, 65 10, 100 10 C 135 10, 160 30, 160 65 C 160 95, 135 120, 95 120 C 75 120, 65 110, 65 110 L 65 160 Z" fill="url(#leafGrad)" />
+    <!-- Clipped Leaf Vein Accent strictly inside P -->
+    <path d="M 196 278 C 218 252, 256 242, 304 236 C 276 255, 240 264, 196 300 Z" fill="#1B3B0A" opacity="0.22" clip-path="url(#pShapeClip)"/>
 
-    <!-- Inner Cutout of 'P' -->
-    <path d="M 68 38 C 85 36, 130 40, 130 65 C 130 88, 95 95, 68 90 Z" fill="#FAF8F5" />
-    
-    <!-- Smooth Leaf Accent Curve inside P -->
-    <path d="M 40 115 C 60 85, 95 70, 130 68 C 110 85, 75 100, 40 160 Z" fill="#4B731F" opacity="0.4"/>
+    <!-- Clean Inner Counter Cutout of 'P' -->
+    <path d="M 228 186
+             L 254 186
+             C 275 186, 285 194, 285 208
+             C 285 222, 275 230, 254 230
+             L 228 230
+             Z"
+          fill="#FAF8F5"/>
   </g>
 
-  <!-- Bottom Dark Ribbon Banner for "VEG RECIPES" -->
-  <g transform="translate(0, 10)">
-    <!-- Ribbon Shadow/Fold End Left -->
-    <polygon points="80,340 110,320 110,360" fill="#231510" />
-    <!-- Ribbon Shadow/Fold End Right -->
-    <polygon points="420,340 390,320 390,360" fill="#231510" />
-
-    <!-- Main Curved Ribbon Path -->
-    <path d="M 100 335 Q 250 375 400 335 L 390 380 Q 250 420 110 380 Z" fill="url(#ribbonGrad)" />
-
-    <!-- Ribbon Text: VEG RECIPES -->
-    <path id="ribbonTextArc" d="M 115 352 Q 250 390 385 352" fill="none" />
-    <text font-family="'Inter', 'Arial Black', sans-serif" font-weight="800" font-size="28" fill="#FFFFFF" letter-spacing="3">
-      <textPath href="#ribbonTextArc" startOffset="50%" text-anchor="middle">
-        VEG RECIPES
-      </textPath>
+  <!-- Sleek Dark Espresso Ribbon Banner -->
+  <g id="ribbon-banner">
+    <!-- Left & Right Folded Tails aligned smoothly behind ribbon ends -->
+    <path d="M 90 330 L 116 326 L 122 368 L 96 362 L 106 346 Z" fill="#291915"/>
+    <path d="M 410 330 L 384 326 L 378 368 L 404 362 L 394 346 Z" fill="#291915"/>
+    <!-- Ribbon Body -->
+    <path d="M 108 322 Q 250 354 392 322 L 382 368 Q 250 398 118 368 Z" fill="url(#ribbonGrad)"/>
+    <!-- Crisp Centered Text inside Ribbon -->
+    <text font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="20" fill="#FAF8F5" letter-spacing="3">
+      <textPath href="#ribbonTextArc" startOffset="50%" text-anchor="middle">VEG RECIPES</textPath>
     </text>
   </g>
 
-  <!-- Bottom Culinary Emblems (Whisk, Spoon, Leaf Accent) -->
-  <g transform="translate(250, 435) scale(0.85)" text-anchor="middle">
-    <!-- Crossed Whisk & Spoon -->
-    <path d="M -25 -10 L 25 15 M -20 15 L 20 -10" stroke="#7A563A" stroke-width="4" stroke-linecap="round"/>
-    <!-- Whisk Head -->
-    <ellipse cx="-25" cy="-12" rx="8" ry="14" fill="none" stroke="#7A563A" stroke-width="3" transform="rotate(-30 -25 -12)"/>
-    <!-- Spoon Head -->
-    <ellipse cx="23" cy="-12" rx="7" ry="11" fill="#7A563A" transform="rotate(30 23 -12)"/>
-
-    <!-- Green Center Leaf -->
-    <path d="M 0 -22 C 12 -22, 18 -10, 0 5 C -18 -10, -12 -22, 0 -22 Z" fill="#5B8C36"/>
-    <path d="M 0 -20 L 0 2" stroke="#FAF8F5" stroke-width="1.5"/>
-
-    <!-- Bottom Curved Accent Lines -->
-    <path d="M -60 10 Q 0 25 60 10" fill="none" stroke="#BA8865" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Minimal Bottom Leaf & Utensil Emblem -->
+  <g transform="translate(250, 416)" id="bottom-emblem">
+    <path d="M -20 -6 L 20 10 M -20 10 L 20 -6" stroke="#8B4513" stroke-width="3.2" stroke-linecap="round"/>
+    <ellipse cx="-21" cy="-7" rx="6" ry="10" fill="none" stroke="#8B4513" stroke-width="2.4" transform="rotate(-35 -21 -7)"/>
+    <ellipse cx="21" cy="-7" rx="5.5" ry="9" fill="#8B4513" transform="rotate(35 21 -7)"/>
+    <path d="M 0 -17 C 9 -17, 13 -7, 0 4 C -13 -7, -9 -17, 0 -17 Z" fill="#558B2F"/>
+    <path d="M 0 -14 L 0 2" stroke="#FAF8F5" stroke-width="1.3" stroke-linecap="round"/>
   </g>
-
 </svg>
