@@ -115,6 +115,6 @@ Navigate to **`http://localhost:8080`**.
 
 ## 👨‍💻 Author & License
 
-Created by **Prem Sagar Pandey** ([@premsagarpandey](https://github.com/premsagarpandey)) — Official Site: **[Cook With Prem (CookWithPrem)](https://cook-with-prem.vercel.app/)**.
+Created by **Prem Sagar Pandey** ([@premsagarpandey](https://github.com/premsagarpandey)) — Portfolio: **[premsagarpandey.is-a.dev](https://premsagarpandey.is-a.dev/)** | Official Site: **[Cook With Prem (CookWithPrem)](https://cook-with-prem.vercel.app/)**.
 
 This project is licensed under the **MIT License**.
