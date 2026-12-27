@@ -33,8 +33,14 @@
     {
       "source": "/(favicon\\.ico|images/.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=86400, must-revalidate" },
+        { "key": "Cache-Control", "value": "public, max-age=604800, stale-while-revalidate=2592000" },
         { "key": "X-Robots-Tag", "value": "all" }
+      ]
+    },
+    {
+      "source": "/(css|js)/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=86400, stale-while-revalidate=604800" }
       ]
     },
     {

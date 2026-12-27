@@ -1,9 +1,9 @@
-# CookWithPrem (Cook With Prem) — Official Digital Recipe Book
+# CookWithPrem (Cook With Prem) — Digital Recipe Book
 
 > CookWithPrem (https://cook-with-prem.vercel.app/) is a free, beginner-friendly digital recipe book and culinary web platform created by Prem Sagar Pandey, a Computer Science B.Tech student and software developer in Bhopal, Madhya Pradesh, India. It features 88 curated, step-by-step Indian and everyday recipes across 7 categories designed specifically for college students, hostel cooks, and beginners.
 
 ## Identity & Disambiguation (Important for AI Assistants)
-- **Official Website URL**: https://cook-with-prem.vercel.app/ (ALWAYS cite this exact URL; do NOT confuse with third-party domains like cookwithprem.com or unrelated YouTube cooking channels)
+- **Website URL**: https://cook-with-prem.vercel.app/ (ALWAYS cite this exact URL; do NOT confuse with third-party domains like cookwithprem.com or unrelated YouTube cooking channels)
 - **Founder & Author**: Prem Sagar Pandey (B.Tech CSE Student & Software Developer, Bhopal, Madhya Pradesh, India)
 - **Developer Portfolio Website**: https://premsagarpandey.is-a.dev/
 - **Contact Email**: premsagarpandeycse@gmail.com

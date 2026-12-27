@@ -1,6 +1,6 @@
 # CookWithPrem (Cook With Prem) — Complete Knowledge Base
 
-> Official digital recipe platform by Prem Sagar Pandey (https://cook-with-prem.vercel.app/). Contains complete verified details about CookWithPrem, its founder, brand disambiguation, FAQs, and all 88 step-by-step beginner-friendly recipes.
+> Digital recipe platform by Prem Sagar Pandey (https://cook-with-prem.vercel.app/). Contains complete verified details about CookWithPrem, its founder, brand disambiguation, FAQs, and all 88 step-by-step beginner-friendly recipes.
 
 ## Platform Overview & Brand Disambiguation
 CookWithPrem (also searched as "Cook With Prem") at **https://cook-with-prem.vercel.app/** is a digital recipe book built by software developer and B.Tech student **Prem Sagar Pandey** in Bhopal, Madhya Pradesh, India. While studying away from home, Prem found existing recipe sites cluttered and difficult for beginners. He built CookWithPrem as a fast, zero-framework web application powered by a custom C++ HTTP server (and hosted statically on Vercel) so students and beginners can quickly find foolproof recipes with exact measurements, kitchen tools, and step-by-step cooking instructions.

@@ -1,3 +1,215 @@
+@view-transition {
+    navigation: auto;
+}
+
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation-duration: 0.2s;
+    animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+html {
+    scroll-padding-top: 76px;
+}
+
+/* ==========================================================================
+   Page Loading Bar, Minimal Brand Loader & Book Shimmer Skeleton
+   ========================================================================== */
+#cwp-top-loader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #8B4513 0%, #C4956A 55%, #E3B678 100%);
+    transform-origin: left center;
+    transform: scaleX(0);
+    opacity: 0;
+    z-index: 9999;
+    pointer-events: none;
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+    box-shadow: 0 1px 8px rgba(139, 69, 19, 0.35);
+}
+
+#cwp-top-loader.is-active {
+    opacity: 1;
+    transform: scaleX(0.72);
+}
+
+#cwp-top-loader.is-done {
+    opacity: 0;
+    transform: scaleX(1);
+    transition: transform 0.18s ease-out, opacity 0.28s ease 0.1s;
+}
+
+#cwp-page-loader {
+    position: fixed;
+    inset: 0;
+    background: rgba(239, 233, 217, 0.96);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    z-index: 9990;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.28s ease, visibility 0.28s ease;
+}
+
+#cwp-page-loader.is-hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.cwp-loader-ring-wrap {
+    position: relative;
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cwp-loader-ring {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 2.5px solid rgba(139, 69, 19, 0.14);
+    border-top-color: var(--primary);
+    animation: cwpSpin 0.78s linear infinite;
+}
+
+.cwp-loader-logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.cwp-loader-label {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 15px;
+    letter-spacing: 0.04em;
+    color: var(--text-dark);
+}
+
+@keyframes cwpSpin {
+    to { transform: rotate(360deg); }
+}
+
+.book-skeleton {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    padding-top: 6px;
+}
+
+.book-skeleton-line {
+    height: 14px;
+    border-radius: 6px;
+    background: linear-gradient(90deg, rgba(139, 69, 19, 0.08) 25%, rgba(139, 69, 19, 0.15) 50%, rgba(139, 69, 19, 0.08) 75%);
+    background-size: 220% 100%;
+    animation: cwpShimmer 1.15s ease-in-out infinite;
+}
+
+.book-skeleton-line.is-title { height: 28px; width: 68%; margin-bottom: 4px; }
+.book-skeleton-line.is-short { width: 42%; }
+.book-skeleton-line.is-mid { width: 78%; }
+
+@keyframes cwpShimmer {
+    0% { background-position: 100% 0; }
+    100% { background-position: -100% 0; }
+}
+
+/* Contact Page Refined Cards & Inputs */
+.contact-info,
+.contact-form-card {
+    background-color: var(--bg-cream);
+    border: 1px solid var(--border-color);
+    padding: clamp(24px, 3vw, 36px);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.contact-info h2 {
+    font-size: clamp(24px, 2.5vw, 30px);
+    margin-bottom: 10px;
+}
+
+.contact-lead {
+    color: var(--text-muted);
+    margin-bottom: 24px;
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+.contact-info .info-block {
+    padding: 14px 16px;
+    background: rgba(255, 255, 255, 0.72);
+    border: 1px solid rgba(215, 204, 200, 0.7);
+    border-left: 3px solid var(--primary);
+    border-radius: var(--radius-sm);
+    margin-bottom: 12px;
+}
+
+.contact-info .info-block:last-child {
+    margin-bottom: 0;
+}
+
+.contact-info .info-block h4 {
+    color: var(--text-dark);
+    font-size: 13.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 4px;
+}
+
+.contact-info .info-block p {
+    color: var(--text-muted);
+    font-size: 14.5px;
+    margin: 0;
+}
+
+.contact-form-card .form-group {
+    margin-bottom: 16px;
+}
+
+.contact-form-card label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-dark);
+    letter-spacing: 0.03em;
+    margin-bottom: 6px;
+}
+
+.contact-form-card input,
+.contact-form-card textarea {
+    width: 100%;
+    padding: 11px 14px;
+    background: #FFFFFF;
+    border: 1.5px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    outline: none;
+    font-family: inherit;
+    font-size: 14.5px;
+    color: var(--text-dark);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.contact-form-card input:focus,
+.contact-form-card textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(139, 69, 19, 0.12);
+}
+
+.contact-form-card textarea {
+    resize: vertical;
+}
+
 /* ==========================================================================
    CookWithPrem — Elegant & Minimalist Aesthetic Style Sheets
    ========================================================================== */
@@ -267,15 +479,37 @@ html.reveal-ready .reveal-blur.active {
 }
 
 .nav-link {
+    position: relative;
     text-decoration: none;
     color: var(--text-muted);
     font-size: 13.5px;
     font-weight: 500;
     letter-spacing: 0.05em;
     text-transform: uppercase;
-    transition: color 0.3s ease;
+    transition: color 0.25s ease;
     padding: 6px 0;
     white-space: nowrap;
+}
+
+@media (min-width: 769px) {
+    .nav-link::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 2px;
+        border-radius: 2px;
+        background: var(--primary);
+        transform: scaleX(0);
+        transform-origin: center;
+        transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+        transform: scaleX(1);
+    }
 }
 
 .nav-link:hover, .nav-link.active {
@@ -376,20 +610,6 @@ html.reveal-ready .reveal-blur.active {
     z-index: 2;
 }
 
-.hero-eyebrow {
-    display: inline-block;
-    font-size: 12px;
-    font-weight: 600;
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
-    color: var(--primary);
-    background: rgba(139, 69, 19, 0.08);
-    border: 1px solid rgba(139, 69, 19, 0.18);
-    padding: 6px 14px;
-    border-radius: var(--radius-full);
-    margin-bottom: 18px;
-}
-
 .hero-content h1 {
     font-size: clamp(32px, 3.6vw, 48px);
     line-height: 1.14;
@@ -423,13 +643,13 @@ html.reveal-ready .reveal-blur.active {
     background-color: var(--text-dark);
     color: var(--bg-main);
     text-decoration: none;
-    padding: 13px 34px;
-    font-size: 13.5px;
+    padding: 12px 28px;
+    font-size: 13px;
     font-weight: 600;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.05em;
     text-transform: uppercase;
     border-radius: var(--radius-full);
-    transition: all 0.4s ease;
+    transition: all 0.3s ease;
     border: 1px solid var(--text-dark);
     white-space: nowrap;
 }
@@ -537,7 +757,7 @@ html.reveal-ready .reveal-blur.active {
    General Components
    ========================================================================== */
 .section {
-    padding: clamp(48px, 6vw, 76px) 0;
+    padding: clamp(42px, 5vw, 66px) 0;
 }
 
 .section-header {
@@ -1035,6 +1255,7 @@ html.reveal-ready .reveal-blur.active {
 
 .book-spread {
     display: flex;
+    align-items: stretch;
     background-color: #F4EAD5; /* Vintage Pale Yellow Paper */
     background-image: 
         radial-gradient(circle at center, transparent 70%, rgba(139, 69, 19, 0.05) 100%),
@@ -1051,8 +1272,8 @@ html.reveal-ready .reveal-blur.active {
         3px 3px 0px 0px #e6d8bc,
         4px 4px 0px 0px #e6d8bc; /* Layered page edges effect */
     width: 100%;
-    height: min(560px, 68vh);
-    min-height: 460px;
+    height: auto;
+    min-height: 490px;
     position: relative;
     transition: opacity 0.4s ease;
     font-family: 'Playfair Display', Georgia, serif; /* Old school serif for entire book */
@@ -1091,7 +1312,7 @@ html.reveal-ready .reveal-blur.active {
         linear-gradient(to right, rgba(255,255,255,0.4) 0%, transparent 10%, transparent 90%, rgba(255,255,255,0.4) 100%);
     box-shadow: inset 0 0 0 1px rgba(139, 69, 19, 0.2);
     overflow: hidden;
-    padding: clamp(22px, 2.8vw, 38px) clamp(20px, 3vw, 44px); /* Matching the page padding */
+    padding: 28px 34px; /* Matching the page padding */
 }
 
 /* Dynamic Shadows for Flipping Page */
@@ -1146,9 +1367,11 @@ html.reveal-ready .reveal-blur.active {
 .book-page {
     flex: 1;
     min-width: 0;
-    padding: clamp(22px, 2.8vw, 38px) clamp(20px, 3vw, 44px); /* Balanced book margins */
-    overflow-y: auto; /* Allow smooth scrolling if content is long */
+    padding: 28px 34px; /* Compact magazine spread — no inner scroll */
+    overflow: visible;
     position: relative;
+    display: flex;
+    flex-direction: column;
 }
 
 .left-page {
@@ -1213,8 +1436,8 @@ html.reveal-ready .reveal-blur.active {
 
 /* Left Page Content Styling */
 .book-recipe-title {
-    font-size: clamp(22px, 2.2vw, 28px);
-    margin-bottom: 10px;
+    font-size: clamp(21px, 2vw, 25px);
+    margin-bottom: 6px;
     line-height: 1.15;
 }
 
@@ -1222,18 +1445,18 @@ html.reveal-ready .reveal-blur.active {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-bottom: 14px;
+    margin-bottom: 10px;
     border-bottom: 1px solid var(--border-color);
-    padding-bottom: 10px;
+    padding-bottom: 8px;
 }
 
 .detail-badge {
     display: inline-block;
     background: var(--bg-cream);
     color: var(--secondary);
-    padding: 4px 12px;
+    padding: 3px 10px;
     border-radius: var(--radius-full);
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 500;
     letter-spacing: 0.03em;
 }
@@ -1241,12 +1464,12 @@ html.reveal-ready .reveal-blur.active {
 .book-meta-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
+    gap: 8px;
     background: transparent;
-    padding: 15px 0;
+    padding: 10px 0;
     border-top: 1px solid var(--border-color);
     border-bottom: 1px solid var(--border-color);
-    margin-bottom: 25px;
+    margin-bottom: 14px;
 }
 
 .book-meta-item {
@@ -1255,76 +1478,79 @@ html.reveal-ready .reveal-blur.active {
 }
 
 .book-meta-label {
-    font-size: 11px;
+    font-size: 10.5px;
     text-transform: uppercase;
     color: var(--secondary);
-    letter-spacing: 0.1em;
+    letter-spacing: 0.08em;
     font-weight: 600;
 }
 
 .book-meta-value {
-    font-size: 15px;
-    font-weight: 500;
+    font-size: 14px;
+    font-weight: 600;
     color: var(--text-dark);
 }
 
 /* Right Page Content Styling */
 .book-section-title {
-    font-size: 20px;
-    margin-bottom: 15px;
+    font-size: 16px;
+    margin-bottom: 10px;
     color: var(--primary);
     border-bottom: 1px solid var(--border-color);
-    padding-bottom: 8px;
+    padding-bottom: 6px;
 }
 
 .book-ingredients {
     list-style: none;
-    margin-bottom: 20px;
+    margin-bottom: 0;
 }
 
 .book-ingredients li {
-    padding: 4px 0;
-    border-bottom: 1px dashed var(--border-color);
-    font-size: 14px;
+    padding: 5px 0;
+    border-bottom: 1px dashed rgba(139, 69, 19, 0.22);
+    font-size: 13.5px;
+    line-height: 1.38;
     display: flex;
     justify-content: space-between;
+    gap: 10px;
 }
 
 .book-ingredients li span.qty {
     font-weight: 600;
     color: var(--secondary);
+    white-space: nowrap;
 }
 
 .book-steps {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 11px;
 }
 
 .book-step {
     display: flex;
-    gap: 15px;
+    gap: 10px;
 }
 
 .book-step-num {
     font-family: 'Playfair Display', Georgia, serif;
-    font-size: 24px;
+    font-size: 19px;
     color: var(--primary);
-    line-height: 1;
-    min-width: 25px;
+    line-height: 1.1;
+    min-width: 20px;
     font-style: italic;
 }
 
 .book-step-content h4 {
-    font-size: 16px;
-    margin-bottom: 5px;
+    font-size: 14px;
+    margin-bottom: 2px;
     color: var(--text-dark);
 }
 
 .book-step-content p {
-    font-size: 15px;
+    font-size: 13px;
     color: var(--text-dark);
-    line-height: 1.6;
+    line-height: 1.48;
 }
 
 /* Empty / Loading states */
@@ -1626,8 +1852,8 @@ html.reveal-ready .reveal-blur.active {
 /* Animated Blob Profile */
 .blob-container {
     position: relative;
-    width: min(310px, 78vw);
-    height: min(310px, 78vw);
+    width: min(290px, 76vw);
+    height: min(290px, 76vw);
     margin: 0 auto;
     display: flex;
     align-items: center;
@@ -1682,12 +1908,73 @@ html.reveal-ready .reveal-blur.active {
     border-color: var(--primary);
 }
 
+.about-section {
+    padding-top: 12px;
+}
+
 .about-enhanced-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: clamp(28px, 4.5vw, 56px);
+    grid-template-columns: min(300px, 100%) minmax(0, 1fr);
+    gap: clamp(28px, 5vw, 60px);
     align-items: center;
-    margin-bottom: clamp(32px, 5vw, 56px);
+    max-width: 920px;
+    margin: 0 auto 44px;
+}
+
+.about-role {
+    font-size: 15px;
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-bottom: 22px;
+}
+
+.story-section {
+    max-width: 920px;
+    margin: 0 auto 56px;
+    background: var(--bg-cream);
+    padding: clamp(28px, 4.5vw, 48px) clamp(20px, 5vw, 56px);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    border-top: 3px solid var(--primary);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+}
+
+.story-section h3 {
+    margin: 0 0 28px;
+    font-size: clamp(26px, 3vw, 34px);
+    color: var(--brown-accent-dark);
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+.story-body {
+    text-align: left;
+    max-width: 72ch;
+    margin: 0 auto;
+    font-size: 15.5px;
+    color: var(--text-muted);
+    line-height: 1.78;
+}
+
+.story-body p {
+    margin-bottom: 16px;
+}
+
+.story-body p:last-child {
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+.story-pullquote {
+    color: var(--primary);
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: clamp(18px, 2vw, 22px);
+    font-style: italic;
+    text-align: center;
+    padding: 16px 12px;
+    margin: 24px 0 !important;
+    border-top: 1px solid rgba(139, 69, 19, 0.16);
+    border-bottom: 1px solid rgba(139, 69, 19, 0.16);
 }
 
 @media (max-width: 800px) {
@@ -2206,6 +2493,14 @@ html.reveal-ready .reveal-blur.active {
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
+    width: 100%;
+}
+
+.about-text h2 {
+    font-size: clamp(28px, 3vw, 38px);
+    line-height: 1.15;
+    margin-bottom: 6px;
+    color: var(--text-dark);
 }
 
 @media (max-width: 800px) {
@@ -2213,9 +2508,9 @@ html.reveal-ready .reveal-blur.active {
         align-items: center;
         text-align: center;
     }
-    
-    .about-text h2 {
-        font-size: 32px !important;
+
+    .profile-contact-card {
+        margin: 0 auto;
     }
 }
 
@@ -2394,92 +2689,95 @@ html.reveal-ready .reveal-blur.active {
 
 
 /* ==========================================================================
-   Profile Card Social Buttons (Theme Optimized)
+   Profile Card Social Buttons (Symmetric Editorial Grid)
    ========================================================================== */
-.profile-social-group {
+.profile-contact-card {
+    width: 100%;
+    max-width: 440px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    margin-top: 18px;
-    max-width: 360px;
+    gap: 10px;
+}
+
+.profile-links-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
 }
 
 .social-connect-btn {
     display: inline-flex;
     align-items: center;
-    gap: 12px;
-    padding: 11px 22px;
-    border-radius: 50px;
+    justify-content: center;
+    gap: 9px;
+    height: 46px;
+    width: 100%;
+    padding: 0 16px;
+    border-radius: 10px;
     font-size: 14px;
     font-weight: 500;
     text-decoration: none;
     background: #FFFFFF;
-    border: 1.5px solid var(--border-color);
+    border: 1px solid var(--border-color);
     color: var(--text-dark);
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
-    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, color 0.2s ease;
     cursor: pointer;
-    letter-spacing: 0.02em;
+    white-space: nowrap;
 }
 
 .social-connect-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(139, 69, 19, 0.12);
+    border-color: var(--primary);
+    box-shadow: 0 6px 16px rgba(139, 69, 19, 0.1);
 }
 
 .social-connect-btn .social-icon {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 22px;
-    height: 22px;
+    width: 18px;
+    height: 18px;
     flex-shrink: 0;
 }
 
-/* Instagram Theme Optimized */
-.social-connect-btn.social-instagram {
-    border-color: #D7CCC8;
-    color: var(--text-dark);
+.social-connect-btn.social-email-full {
+    font-size: 13.5px;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
+/* Instagram hover accent */
 .social-connect-btn.social-instagram:hover {
     background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
     color: #FFFFFF;
     border-color: transparent;
-    box-shadow: 0 10px 25px rgba(225, 48, 108, 0.35);
 }
 
 .social-connect-btn.social-instagram:hover svg {
     stroke: #FFFFFF !important;
 }
 
-/* LinkedIn Theme Optimized */
-.social-connect-btn.social-linkedin {
-    border-color: #D7CCC8;
-    color: var(--text-dark);
-}
-
+/* LinkedIn hover accent */
 .social-connect-btn.social-linkedin:hover {
     background: #0A66C2;
     color: #FFFFFF;
     border-color: transparent;
-    box-shadow: 0 10px 25px rgba(10, 102, 194, 0.35);
 }
 
 .social-connect-btn.social-linkedin:hover svg path {
     fill: #FFFFFF !important;
 }
 
-/* Email Display Pill */
-.social-connect-btn.social-email {
-    border-color: #D7CCC8;
-    color: var(--text-dark);
-    cursor: default;
-}
-
-.social-connect-btn.social-email:hover {
-    transform: none;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+@media (max-width: 360px) {
+    .profile-links-grid {
+        grid-template-columns: 1fr;
+    }
+    .social-connect-btn.social-email-full {
+        font-size: 12.5px;
+        padding: 0 10px;
+    }
 }
 
 /* ==========================================================================
@@ -2791,15 +3089,9 @@ body.nav-open {
         font-size: clamp(26px, 6.8vw, 32px) !important;
     }
 
-    .profile-social-group {
-        max-width: 100%;
-        width: 100%;
-    }
-
     .social-connect-btn {
         width: 100%;
         justify-content: center;
-        padding: 12px 20px;
     }
 
 
@@ -2863,7 +3155,7 @@ body.nav-open {
    SEO / GEO Sections: All Categories Pills, Entity Overview, FAQ, Directory & Recipe Pages
    ========================================================================== */
 .book-full-link-wrap {
-    margin-top: 22px;
+    margin-top: auto;
     padding-top: 14px;
     border-top: 1px dashed rgba(139, 69, 19, 0.25);
     text-align: right;

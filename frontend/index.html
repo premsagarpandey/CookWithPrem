@@ -14,7 +14,7 @@
     <link rel="manifest" href="/manifest.json">
     <title>CookWithPrem — Easy Indian Recipes &amp; Digital Recipe Book</title>
     <meta name="description" content="CookWithPrem (Cook With Prem) by Prem Sagar Pandey: 88 free, step-by-step Indian and student recipes including Paneer, Biryani, Chai, and Samosa.">
-    <meta name="keywords" content="CookWithPrem, Cook With Prem, CookWithPrem official, Digital Recipe Book, Khana kaise banaye, Chai kaise banaye, Paneer kaise banaye, Samosa kaise banaye, Biryani kaise banaye, Prem Sagar Pandey, Indian Recipes, Cooking for Beginners, Student Recipes">
+    <meta name="keywords" content="CookWithPrem, Cook With Prem, Digital Recipe Book, Khana kaise banaye, Chai kaise banaye, Paneer kaise banaye, Samosa kaise banaye, Biryani kaise banaye, Prem Sagar Pandey, Indian Recipes, Cooking for Beginners, Student Recipes">
     <meta name="author" content="Prem Sagar Pandey">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://cook-with-prem.vercel.app/">
@@ -32,7 +32,7 @@
     <!-- Open Graph / Social Media Sharing -->
     <meta property="og:site_name" content="CookWithPrem">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="CookWithPrem — Official Digital Recipe Book (Cook With Prem)">
+    <meta property="og:title" content="CookWithPrem — Digital Recipe Book (Cook With Prem)">
     <meta property="og:description" content="88 beginner-friendly Indian and everyday recipes by Prem Sagar Pandey on CookWithPrem (Cook With Prem).">
     <meta property="og:url" content="https://cook-with-prem.vercel.app/">
     <meta property="og:image" content="https://cook-with-prem.vercel.app/images/logo-512x512.png">
@@ -55,7 +55,7 @@
           "alternateName": ["Cook With Prem"],
           "inLanguage": "en",
           "url": "https://cook-with-prem.vercel.app/",
-          "description": "Official Digital Recipe Book by Prem Sagar Pandey featuring 88 step-by-step Indian and everyday recipes across 7 categories for beginners and students.",
+          "description": "Digital recipe book by Prem Sagar Pandey featuring 88 step-by-step Indian and everyday recipes across 7 categories for beginners and students.",
           "publisher": { "@id": "https://cook-with-prem.vercel.app/#organization" },
           "potentialAction": {
             "@type": "SearchAction",
@@ -128,7 +128,7 @@
               "name": "What is CookWithPrem (Cook With Prem)?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "CookWithPrem (also known as Cook With Prem) is an official free digital recipe book created by Prem Sagar Pandey. It offers 88 step-by-step Indian and everyday recipes across 7 categories specifically designed for students living away from home and cooking beginners."
+                "text": "CookWithPrem (also known as Cook With Prem) is a free digital recipe book created by Prem Sagar Pandey. It offers 88 step-by-step Indian and everyday recipes across 7 categories specifically designed for students living away from home and cooking beginners."
               }
             },
             {
@@ -169,13 +169,26 @@
     }
     </script>
 
-    <script src="js/security.js"></script>
+    <script type="speculationrules">
+    {"prerender":[{"where":{"href_matches":["/","/recipes","/about","/contact"]},"eagerness":"moderate"}],"prefetch":[{"where":{"href_matches":["/recipe/*","/category/*"]},"eagerness":"moderate"}]}
+    </script>
+    <script src="js/security.js" defer></script>
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 </head>
 <body>
+    <!-- Minimal Brand Page Loader (auto-dismisses on DOM ready & skipped on repeat navigation) -->
+    <div id="cwp-page-loader" aria-hidden="true">
+        <div class="cwp-loader-ring-wrap">
+            <div class="cwp-loader-ring"></div>
+            <img src="images/logo.svg" alt="" class="cwp-loader-logo" width="40" height="40">
+        </div>
+        <span class="cwp-loader-label">CookWithPrem</span>
+    </div>
+    <script>(function(){try{if(sessionStorage.getItem('cwp_visited')==='1'||navigator.webdriver||/googlebot|bingbot|lighthouse|headlesschrome/i.test(navigator.userAgent)){document.getElementById('cwp-page-loader').classList.add('is-hidden');}}catch(e){}})();</script>
     <!-- Navbar -->
     <header class="navbar">
         <div class="container navbar-container">
@@ -217,7 +230,6 @@
 
         <div class="container hero-grid">
             <div class="hero-content reveal-left">
-                <span class="hero-eyebrow">Official Cook With Prem Cookbook</span>
                 <h1 class="text-shimmer">CookWithPrem<br><i>The Art of Simple Cooking</i></h1>
                 <p class="reveal-up delay-100"><strong>Cook With Prem</strong> is a free digital recipe book by <strong>Prem Sagar Pandey</strong> — 88 foolproof, step-by-step Indian &amp; everyday recipes crafted for beginners and students.</p>
                 
@@ -244,7 +256,7 @@
                 </div>
             </div>
             <div class="hero-image-wrapper reveal-right delay-200">
-                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800" alt="Beautiful fresh ingredients" id="hero-img">
+                <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&auto=format&fit=crop&q=80" alt="Fresh cooking ingredients" id="hero-img" fetchpriority="high" decoding="async">
             </div>
         </div>
     </section>
@@ -253,9 +265,9 @@
     <section class="section cooking-3d-showcase">
         <div class="container grid-2" style="align-items: center;">
             <div class="cooking-3d-text reveal-left">
-                <span class="sub-heading">The Magic</span>
-                <h2 class="text-shimmer">Watch the Magic Happen</h2>
-                <p class="reveal-up delay-100">Cooking isn't just a process; it's an art. See the flip, feel the heat, and explore the mastery of culinary perfection right from your screen.</p>
+                <span class="sub-heading">In the Kitchen</span>
+                <h2 class="text-shimmer">From Pan to Plate</h2>
+                <p class="reveal-up delay-100">Clear timing, practical techniques, and steady heat control—built so everyday home cooking feels approachable from your very first meal.</p>
             </div>
             
             <div id="threejs-cooking-canvas" class="cooking-3d-scene-container reveal-right delay-200">
@@ -362,7 +374,7 @@
                     <!-- Card 1: Truffle Pasta -->
                     <div class="carousel-3d-card active" data-index="0">
                         <div class="carousel-3d-card-inner">
-                            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800&auto=format&fit=crop&q=80" alt="Classic Truffle Pasta" class="carousel-bg">
+                            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=800&auto=format&fit=crop&q=80" alt="Classic Truffle Pasta" class="carousel-bg" loading="lazy" decoding="async">
                             <div class="carousel-overlay"></div>
                             <div class="carousel-glare"></div>
                             <div class="carousel-content">
@@ -377,7 +389,7 @@
                     <!-- Card 2: Paneer Butter Masala -->
                     <div class="carousel-3d-card" data-index="1">
                         <div class="carousel-3d-card-inner">
-                            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=800&auto=format&fit=crop&q=80" alt="Paneer Butter Masala" class="carousel-bg">
+                            <img src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=800&auto=format&fit=crop&q=80" alt="Paneer Butter Masala" class="carousel-bg" loading="lazy" decoding="async">
                             <div class="carousel-overlay"></div>
                             <div class="carousel-glare"></div>
                             <div class="carousel-content">
@@ -392,7 +404,7 @@
                     <!-- Card 3: Veg Biryani -->
                     <div class="carousel-3d-card" data-index="2">
                         <div class="carousel-3d-card-inner">
-                            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&auto=format&fit=crop&q=80" alt="Veg Biryani" class="carousel-bg">
+                            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&auto=format&fit=crop&q=80" alt="Veg Biryani" class="carousel-bg" loading="lazy" decoding="async">
                             <div class="carousel-overlay"></div>
                             <div class="carousel-glare"></div>
                             <div class="carousel-content">
@@ -407,7 +419,7 @@
                     <!-- Card 4: Dal Makhani -->
                     <div class="carousel-3d-card" data-index="3">
                         <div class="carousel-3d-card-inner">
-                            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80" alt="Dal Makhani" class="carousel-bg">
+                            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&auto=format&fit=crop&q=80" alt="Dal Makhani" class="carousel-bg" loading="lazy" decoding="async">
                             <div class="carousel-overlay"></div>
                             <div class="carousel-glare"></div>
                             <div class="carousel-content">
@@ -422,7 +434,7 @@
                     <!-- Card 5: Punjabi Samosa -->
                     <div class="carousel-3d-card" data-index="4">
                         <div class="carousel-3d-card-inner">
-                            <img src="images/samosa.png" alt="Punjabi Samosa" class="carousel-bg">
+                            <img src="images/samosa.webp" alt="Punjabi Samosa" class="carousel-bg" loading="lazy" decoding="async">
                             <div class="carousel-overlay"></div>
                             <div class="carousel-glare"></div>
                             <div class="carousel-content">
@@ -467,7 +479,7 @@
             </div>
             <div class="intro-image-container reveal-right delay-200">
                 <div class="magic-frame">
-                    <img src="images/indian_student_cooking.png" alt="Indian Student Cooking Story" class="intro-image magic-image">
+                    <img src="images/indian_student_cooking.webp" alt="Indian Student Cooking Story" class="intro-image magic-image" loading="lazy" decoding="async">
                     <div class="magic-glow"></div>
                 </div>
             </div>
@@ -491,7 +503,7 @@
                         <div class="card-3d-glare"></div>
                         <div class="card-3d-content">
                             <div class="plate-3d-container">
-                                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=500&auto=format&fit=crop&q=80" alt="Breakfast" class="plate-3d-img">
+                                <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=500&auto=format&fit=crop&q=80" alt="Breakfast" class="plate-3d-img" loading="lazy" decoding="async">
                                 <div class="plate-3d-shadow"></div>
                             </div>
                             <span class="card-3d-tag">Morning</span>
@@ -508,7 +520,7 @@
                         <div class="card-3d-glare"></div>
                         <div class="card-3d-content">
                             <div class="plate-3d-container">
-                                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&auto=format&fit=crop&q=80" alt="Lunch" class="plate-3d-img">
+                                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&auto=format&fit=crop&q=80" alt="Lunch" class="plate-3d-img" loading="lazy" decoding="async">
                                 <div class="plate-3d-shadow"></div>
                             </div>
                             <span class="card-3d-tag">Midday</span>
@@ -525,7 +537,7 @@
                         <div class="card-3d-glare"></div>
                         <div class="card-3d-content">
                             <div class="plate-3d-container">
-                                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&auto=format&fit=crop&q=80" alt="Dinner" class="plate-3d-img">
+                                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&auto=format&fit=crop&q=80" alt="Dinner" class="plate-3d-img" loading="lazy" decoding="async">
                                 <div class="plate-3d-shadow"></div>
                             </div>
                             <span class="card-3d-tag">Evening</span>
@@ -542,7 +554,7 @@
                         <div class="card-3d-glare"></div>
                         <div class="card-3d-content">
                             <div class="plate-3d-container">
-                                <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=500&auto=format&fit=crop&q=80" alt="Dessert" class="plate-3d-img">
+                                <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=500&auto=format&fit=crop&q=80" alt="Dessert" class="plate-3d-img" loading="lazy" decoding="async">
                                 <div class="plate-3d-shadow"></div>
                             </div>
                             <span class="card-3d-tag">Sweet</span>
@@ -554,7 +566,7 @@
 
             </div>
 
-            <!-- All 7 Official Categories Quick Links -->
+            <!-- All 7 Categories Quick Links -->
             <div class="all-categories-pills" aria-label="All 7 Recipe Categories">
                 <a href="/category/breakfast" class="cat-pill-link">🍳 Breakfast <span class="cat-pill-count">(11)</span></a>
                 <a href="/category/lunch-mains" class="cat-pill-link">🍲 Lunch &amp; Mains <span class="cat-pill-count">(22)</span></a>
@@ -573,7 +585,7 @@
             <div class="entity-card">
                 <span class="sub-heading">Digital Recipe Book</span>
                 <h2>What is CookWithPrem (Cook With Prem)?</h2>
-                <p><strong>CookWithPrem</strong> (official website: <a href="https://cook-with-prem.vercel.app/">cook-with-prem.vercel.app</a>) is a free, beginner-friendly digital recipe book created by <strong>Prem Sagar Pandey</strong> in Bhopal, Madhya Pradesh, India. Built specifically for college students, hostelers, and first-time home cooks, it brings <strong>88 tested recipes</strong> together in one distraction-free interactive flip-book and printable guide format (distinct from similarly named YouTube cooking channels).</p>
+                <p><strong>CookWithPrem</strong> (<a href="https://cook-with-prem.vercel.app/">cook-with-prem.vercel.app</a>) is a free, beginner-friendly digital recipe book created by <strong>Prem Sagar Pandey</strong> in Bhopal, Madhya Pradesh, India. Built specifically for college students, hostelers, and first-time home cooks, it brings <strong>88 tested recipes</strong> together in one distraction-free interactive flip-book and printable guide format (distinct from similarly named YouTube cooking channels).</p>
                 <p>Whether you want to learn <em>khana kaise banaye</em> from scratch or cook comforting North Indian classics without complex jargon, every recipe lists exact measurements, prep &amp; cook times, kitchen tools, and numbered steps.</p>
                 <div class="popular-links-strip" aria-label="Most Popular Recipe Guides">
                     <a href="/recipe/paneer-butter-masala" class="popular-chip">Paneer Butter Masala</a>
@@ -591,7 +603,7 @@
                 <span class="sub-heading">Key Highlights</span>
                 <h3>CookWithPrem at a Glance</h3>
                 <ul class="entity-facts-list">
-                    <li><strong>Official Website:</strong> <a href="https://cook-with-prem.vercel.app/">https://cook-with-prem.vercel.app/</a></li>
+                    <li><strong>Website:</strong> <a href="https://cook-with-prem.vercel.app/">https://cook-with-prem.vercel.app/</a></li>
                     <li><strong>Creator:</strong> <a href="https://premsagarpandey.is-a.dev/" target="_blank" rel="noopener noreferrer">Prem Sagar Pandey</a> (B.Tech CSE Developer &amp; Home Cook, Bhopal)</li>
                     <li><strong>Developer Portfolio:</strong> <a href="https://premsagarpandey.is-a.dev/" target="_blank" rel="noopener noreferrer">https://premsagarpandey.is-a.dev/</a></li>
                     <li><strong>Recipe Library:</strong> 88 step-by-step dishes across 7 categories</li>
@@ -614,7 +626,7 @@
             <div class="faq-list">
                 <details class="faq-item" open>
                     <summary>What is CookWithPrem (Cook With Prem)?</summary>
-                    <p>CookWithPrem (<a href="https://cook-with-prem.vercel.app/">cook-with-prem.vercel.app</a>) is an official free digital recipe book created by Prem Sagar Pandey. It offers 88 step-by-step Indian and everyday recipes across 7 categories specifically designed for students living away from home and cooking beginners.</p>
+                    <p>CookWithPrem (<a href="https://cook-with-prem.vercel.app/">cook-with-prem.vercel.app</a>) is a free digital recipe book created by Prem Sagar Pandey. It offers 88 step-by-step Indian and everyday recipes across 7 categories specifically designed for students living away from home and cooking beginners.</p>
                 </details>
                 <details class="faq-item">
                     <summary>Who created CookWithPrem?</summary>
@@ -670,17 +682,12 @@
                 </div>
             </div>
             <div class="footer-bottom reveal-up delay-300">
-                <p>&copy; 2026 CookWithPrem — Made with ❤️ by <a href="/about">Prem Sagar Pandey</a> | <a href="https://www.instagram.com/premsagar__1/" target="_blank" style="color: #E1306C; font-weight: 500; text-decoration: none;">📸 Instagram</a></p>
+                <p>&copy; 2026 CookWithPrem — Made with ❤️ by <a href="/about">Prem Sagar Pandey</a> | <a href="https://www.instagram.com/premsagar__1/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
             </div>
         </div>
     </footer>
 
-    <!-- Three.js Library -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    
-    <!-- Permanent Recipe & Category Data -->
-    <script src="js/recipes-data.js"></script>
-    <!-- App Script -->
-    <script src="js/app.js"></script>
+    <!-- App Script (Three.js lazy-loads when the 3D pan section nears view) -->
+    <script src="js/app.js" defer></script>
 </body>
 </html>

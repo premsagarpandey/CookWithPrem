@@ -1,7 +1,7 @@
 # 🍳 CookWithPrem (Cook With Prem)
 
 <p align="center">
-  <b>Official Digital Recipe Book by Prem Sagar Pandey — 88 Step-by-Step Indian &amp; Student Recipes powered by a custom C++ HTTP web server.</b>
+  <b>Digital Recipe Book by Prem Sagar Pandey — 88 Step-by-Step Indian &amp; Student Recipes powered by a custom C++ HTTP web server.</b>
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@
 
 ## 🌟 Overview
 
-**[Cook With Prem (CookWithPrem)](https://cook-with-prem.vercel.app/)** is the official digital recipe platform created by **Prem Sagar Pandey** (B.Tech CSE, Bhopal, India), built entirely from scratch without bulky frameworks. 
+**[Cook With Prem (CookWithPrem)](https://cook-with-prem.vercel.app/)** is a digital recipe platform created by **Prem Sagar Pandey** (B.Tech CSE, Bhopal, India), built entirely from scratch without bulky frameworks. 
 
 By eliminating large dependencies like `node_modules`, **Cook With Prem delivers a complete 88-recipe culinary platform in under 1 MB**. The frontend relies on semantic HTML5, CSS3, and Vanilla JavaScript (hosted live at **[cook-with-prem.vercel.app](https://cook-with-prem.vercel.app/)**), while the backend is powered by a high-performance, multi-platform C++ HTTP server capable of handling REST APIs, routing, and secure socket connections natively.
 
@@ -115,6 +115,6 @@ Navigate to **`http://localhost:8080`**.
 
 ## 👨‍💻 Author & License
 
-Created by **Prem Sagar Pandey** ([@premsagarpandey](https://github.com/premsagarpandey)) — Portfolio: **[premsagarpandey.is-a.dev](https://premsagarpandey.is-a.dev/)** | Official Site: **[Cook With Prem (CookWithPrem)](https://cook-with-prem.vercel.app/)**.
+Created by **Prem Sagar Pandey** ([@premsagarpandey](https://github.com/premsagarpandey)) — Portfolio: **[premsagarpandey.is-a.dev](https://premsagarpandey.is-a.dev/)** | Website: **[Cook With Prem (CookWithPrem)](https://cook-with-prem.vercel.app/)**.
 
 This project is licensed under the **MIT License**.

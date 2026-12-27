@@ -10,8 +10,127 @@ let searchQuery = '';
 let currentRecipeIndex = 0;
 
 document.addEventListener("DOMContentLoaded", () => {
+    initPageLoaderAndNavSpeed();
     init();
 });
+
+// Sleek top progress bar, minimal first-visit brand loader, and instant link prefetching
+function initPageLoaderAndNavSpeed() {
+    const loaderEl = document.getElementById('cwp-page-loader');
+    const ua = (typeof navigator !== 'undefined' && navigator.userAgent) ? navigator.userAgent : '';
+    const isBot = (typeof navigator !== 'undefined' && navigator.webdriver) ||
+        /googlebot|google-inspectiontool|googleother|bingbot|oai-searchbot|gptbot|perplexitybot|claudebot|lighthouse|headlesschrome/i.test(ua);
+
+    const hideLoader = () => {
+        if (loaderEl) loaderEl.classList.add('is-hidden');
+        try { sessionStorage.setItem('cwp_visited', '1'); } catch (e) {}
+    };
+
+    if (loaderEl) {
+        let alreadyVisited = false;
+        try { alreadyVisited = sessionStorage.getItem('cwp_visited') === '1'; } catch (e) {}
+        if (isBot || alreadyVisited) {
+            loaderEl.classList.add('is-hidden');
+        } else {
+            // Brief clean dismissal as soon as DOM is ready (never artificially stalls content)
+            requestAnimationFrame(() => hideLoader());
+            setTimeout(hideLoader, 450);
+        }
+    }
+
+    // Create slim top navigation progress bar
+    let topBar = document.getElementById('cwp-top-loader');
+    if (!topBar) {
+        topBar = document.createElement('div');
+        topBar.id = 'cwp-top-loader';
+        topBar.setAttribute('aria-hidden', 'true');
+        document.body.appendChild(topBar);
+    }
+
+    const startTopBar = () => {
+        topBar.classList.remove('is-done');
+        void topBar.offsetWidth;
+        topBar.classList.add('is-active');
+    };
+
+    const finishTopBar = () => {
+        if (!topBar.classList.contains('is-active')) return;
+        topBar.classList.remove('is-active');
+        topBar.classList.add('is-done');
+    };
+
+    window.addEventListener('pageshow', () => {
+        hideLoader();
+        finishTopBar();
+    });
+
+    // Smart prefetch cache so page-to-page navigation feels instantaneous
+    const prefetched = new Set();
+    const prefetchUrl = (href, asType) => {
+        try {
+            const url = new URL(href, window.location.origin);
+            if (url.origin !== window.location.origin) return;
+            const key = url.pathname + url.search;
+            if (prefetched.has(key)) return;
+            prefetched.add(key);
+
+            const link = document.createElement('link');
+            link.rel = 'prefetch';
+            link.href = url.href;
+            if (asType) link.as = asType;
+            document.head.appendChild(link);
+        } catch (e) {}
+    };
+
+    // Prefetch internal page on hover / touch / focus
+    const onIntent = (e) => {
+        const a = e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+        const href = a.getAttribute('href') || '';
+        if (!href || href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('tel:')) return;
+        prefetchUrl(a.href, 'document');
+        if (href.startsWith('/recipes') && !window.COOK_WITH_PREM_RECIPES) {
+            prefetchUrl('/js/recipes-data.js', 'script');
+        }
+    };
+
+    document.addEventListener('pointerenter', onIntent, { capture: true, passive: true });
+    document.addEventListener('touchstart', onIntent, { capture: true, passive: true });
+    document.addEventListener('focusin', onIntent, { passive: true });
+
+    // Trigger instant top progress bar when navigating between internal pages
+    document.addEventListener('click', (e) => {
+        if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        const a = e.target.closest ? e.target.closest('a[href]') : null;
+        if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+        const rawHref = a.getAttribute('href') || '';
+        if (!rawHref || rawHref.startsWith('#') || rawHref.startsWith('mailto:') || rawHref.startsWith('tel:')) return;
+        try {
+            const targetUrl = new URL(a.href, window.location.origin);
+            if (targetUrl.origin !== window.location.origin) return;
+            if (targetUrl.pathname === window.location.pathname && targetUrl.search === window.location.search) return;
+            startTopBar();
+        } catch (err) {}
+    });
+
+    // Warm browser cache quietly while user is idle
+    const warmCorePages = () => {
+        ['/recipes', '/about', '/contact', '/'].forEach(p => {
+            if (p !== window.location.pathname) prefetchUrl(p, 'document');
+        });
+        if (!window.COOK_WITH_PREM_RECIPES && window.location.pathname !== '/recipes') {
+            prefetchUrl('/js/recipes-data.js', 'script');
+        }
+    };
+
+    if (!isBot) {
+        if (typeof requestIdleCallback === 'function') {
+            requestIdleCallback(warmCorePages, { timeout: 1800 });
+        } else {
+            setTimeout(warmCorePages, 1200);
+        }
+    }
+}
 
 async function init() {
     // Parse URL parameter to check for categories, search queries, or specific recipes
@@ -471,18 +590,26 @@ function renderCategoryButtons() {
     }
 }
 
-// Fetch categories with instant permanent fallback
+// Fetch categories with instant permanent fallback (skip unused network work on pages without category UI)
 async function loadCategories() {
-    // Tier 1: Immediately use preloaded window.COOK_WITH_PREM_CATEGORIES if available
+    if (!document.getElementById("category-list") && !document.getElementById("recipe-book-container")) {
+        return;
+    }
+
+    // Tier 1: Immediately use preloaded window.COOK_WITH_PREM_CATEGORIES if available (skip duplicate fetch)
     if (Array.isArray(window.COOK_WITH_PREM_CATEGORIES) && window.COOK_WITH_PREM_CATEGORIES.length > 0) {
         categories = window.COOK_WITH_PREM_CATEGORIES;
-    } else if (!categories || categories.length === 0) {
+        renderCategoryButtons();
+        return;
+    }
+
+    if (!categories || categories.length === 0) {
         categories = DEFAULT_CATEGORIES;
     }
     
     renderCategoryButtons();
 
-    // Tier 2: Background sync from API / JSON if running with web server
+    // Tier 2: Background sync from API / JSON only if preloaded dataset is unavailable
     try {
         let response = await fetch("/api/categories").catch(() => null);
         if (!response || !response.ok) {
@@ -538,13 +665,17 @@ async function loadRecipes(recipeParam) {
         }
     };
 
-    // Tier 1: Immediately use permanent window.COOK_WITH_PREM_RECIPES
+    // Tier 1: Immediately use permanent window.COOK_WITH_PREM_RECIPES (skip duplicate 186 KB fetch & double render)
     if (Array.isArray(window.COOK_WITH_PREM_RECIPES) && window.COOK_WITH_PREM_RECIPES.length > 0) {
         recipes = window.COOK_WITH_PREM_RECIPES;
         applyRecipeParamAndRender();
+        try {
+            localStorage.setItem("COOK_RECIPES_CACHE", JSON.stringify(recipes));
+        } catch (e) {}
+        return;
     }
 
-    // Tier 2: Try fetching from API / static JSON files (for live backend sync)
+    // Tier 2: Try fetching from API / static JSON files only if preloaded dataset is missing
     try {
         let response = await fetch("/api/recipes").catch(() => null);
         if (!response || !response.ok) {
@@ -1432,9 +1563,13 @@ function initThreeJSCookingScene() {
     });
 
     let time = 0;
-    
-    function animate() {
-        requestAnimationFrame(animate);
+    let isCanvasVisible = true;
+    let rafId = null;
+
+    function renderFrame() {
+        rafId = null;
+        if (!isCanvasVisible || document.hidden) return;
+        rafId = requestAnimationFrame(renderFrame);
         time += 0.016; 
         
         const tiltAmt = Math.sin(time * 5) * 0.03; 
@@ -1500,13 +1635,71 @@ function initThreeJSCookingScene() {
         renderer.render(scene, camera);
     }
 
-    animate();
+    function scheduleRender() {
+        if (rafId === null && isCanvasVisible && !document.hidden) {
+            rafId = requestAnimationFrame(renderFrame);
+        }
+    }
+
+    if (typeof IntersectionObserver !== 'undefined') {
+        const visObs = new IntersectionObserver((entries) => {
+            isCanvasVisible = entries.some(e => e.isIntersecting);
+            if (isCanvasVisible) scheduleRender();
+        }, { rootMargin: '100px 0px' });
+        visObs.observe(container);
+    }
+
+    document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) scheduleRender();
+    });
+
+    scheduleRender();
+}
+
+let threeJsLoadStarted = false;
+function loadThreeAndInit() {
+    const container = document.getElementById('threejs-cooking-canvas');
+    if (!container || threeJsLoadStarted) return;
+    threeJsLoadStarted = true;
+
+    if (typeof THREE !== 'undefined') {
+        initThreeJSCookingScene();
+        return;
+    }
+
+    const script = document.createElement('script');
+    script.src = 'https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';
+    script.async = true;
+    script.onload = () => initThreeJSCookingScene();
+    document.head.appendChild(script);
+}
+
+function setupLazyThreeJS() {
+    const container = document.getElementById('threejs-cooking-canvas');
+    if (!container) return;
+
+    if (typeof IntersectionObserver === 'undefined') {
+        loadThreeAndInit();
+        return;
+    }
+
+    const rect = container.getBoundingClientRect();
+    if (rect.top < window.innerHeight + 350) {
+        loadThreeAndInit();
+        return;
+    }
+
+    const lazyObs = new IntersectionObserver((entries) => {
+        if (entries.some(e => e.isIntersecting)) {
+            lazyObs.disconnect();
+            loadThreeAndInit();
+        }
+    }, { rootMargin: '350px 0px' });
+    lazyObs.observe(container);
 }
 
 if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => {
-        initThreeJSCookingScene();
-    });
+    document.addEventListener('DOMContentLoaded', setupLazyThreeJS);
 } else {
-    initThreeJSCookingScene();
+    setupLazyThreeJS();
 }

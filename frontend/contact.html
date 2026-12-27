@@ -65,13 +65,24 @@
     }
     </script>
 
-    <script src="js/security.js"></script>
+    <script type="speculationrules">
+    {"prerender":[{"where":{"href_matches":["/","/recipes","/about","/contact"]},"eagerness":"moderate"}],"prefetch":[{"where":{"href_matches":["/recipe/*","/category/*"]},"eagerness":"moderate"}]}
+    </script>
+    <script src="js/security.js" defer></script>
     <link rel="stylesheet" href="css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
 </head>
 <body>
+    <div id="cwp-page-loader" aria-hidden="true">
+        <div class="cwp-loader-ring-wrap">
+            <div class="cwp-loader-ring"></div>
+            <img src="images/logo.svg" alt="" class="cwp-loader-logo" width="40" height="40">
+        </div>
+        <span class="cwp-loader-label">CookWithPrem</span>
+    </div>
+    <script>(function(){try{if(sessionStorage.getItem('cwp_visited')==='1'||navigator.webdriver||/googlebot|bingbot|lighthouse|headlesschrome/i.test(navigator.userAgent)){document.getElementById('cwp-page-loader').classList.add('is-hidden');}}catch(e){}})();</script>
     <!-- Navbar -->
     <header class="navbar">
         <div class="container navbar-container">
@@ -102,49 +113,49 @@
 
     <!-- Contact Form Area -->
     <main class="container main-content">
-        <div class="grid-2" style="gap: 40px; align-items: start;">
+        <div class="grid-2" style="align-items: start;">
             <!-- Contact Details -->
-            <div class="contact-info" style="background-color: var(--white); border: 1px solid var(--border-color); padding: 40px; border-radius: var(--radius-md); box-shadow: var(--shadow-sm);">
+            <div class="contact-info">
                 <h2>Get in touch</h2>
-                <p style="color: var(--text-muted); margin-bottom: 25px;">If you have any feedback or want to share your recreation of one of my dishes, feel free to fill out the form!</p>
+                <p class="contact-lead">If you have any feedback or want to share your recreation of one of my dishes, feel free to fill out the form.</p>
                 
-                <div class="info-block" style="margin-bottom: 20px;">
-                    <h4 style="color: var(--primary-sage-dark); font-size: 16px; margin-bottom: 5px;">📍 Location</h4>
-                    <p style="color: var(--text-muted); font-size: 14px;">Bhopal, Madhya Pradesh</p>
-                </div>
-                <div class="info-block" style="margin-bottom: 20px;">
-                    <h4 style="color: var(--primary-sage-dark); font-size: 16px; margin-bottom: 5px;">📧 Email</h4>
-                    <p style="color: var(--text-muted); font-size: 14px;">premsagarpandeycse@gmail.com</p>
+                <div class="info-block">
+                    <h4>Location</h4>
+                    <p>Bhopal, Madhya Pradesh, India</p>
                 </div>
                 <div class="info-block">
-                    <h4 style="color: var(--primary-sage-dark); font-size: 16px; margin-bottom: 5px;">⏱️ Response Time</h4>
-                    <p style="color: var(--text-muted); font-size: 14px;">Typically within 24-48 hours.</p>
+                    <h4>Email</h4>
+                    <p>premsagarpandeycse@gmail.com</p>
+                </div>
+                <div class="info-block">
+                    <h4>Response Time</h4>
+                    <p>Typically within 24–48 hours.</p>
                 </div>
             </div>
 
             <!-- Form -->
-            <div class="contact-form-card" style="background-color: var(--white); border: 1px solid var(--border-color); padding: 40px; border-radius: var(--radius-md); box-shadow: var(--shadow-sm);">
+            <div class="contact-form-card">
                 <form id="contact-form">
-                    <div class="form-group" style="margin-bottom: 20px;">
-                        <label for="name" style="display: block; font-size: 14px; font-weight: 500; margin-bottom: 8px;">Your Name</label>
-                        <input type="text" id="name" required style="width: 100%; padding: 12px; border: 2px solid var(--border-color); border-radius: var(--radius-sm); outline: none; font-family: inherit; font-size: 14px;">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" required placeholder="Enter your name">
                     </div>
-                    <div class="form-group" style="margin-bottom: 20px;">
-                        <label for="email" style="display: block; font-size: 14px; font-weight: 500; margin-bottom: 8px;">Email Address</label>
-                        <input type="email" id="email" required style="width: 100%; padding: 12px; border: 2px solid var(--border-color); border-radius: var(--radius-sm); outline: none; font-family: inherit; font-size: 14px;">
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required placeholder="you@example.com">
                     </div>
-                    <div class="form-group" style="margin-bottom: 20px;">
-                        <label for="subject" style="display: block; font-size: 14px; font-weight: 500; margin-bottom: 8px;">Subject</label>
-                        <input type="text" id="subject" required style="width: 100%; padding: 12px; border: 2px solid var(--border-color); border-radius: var(--radius-sm); outline: none; font-family: inherit; font-size: 14px;">
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" required placeholder="Recipe request or feedback">
                     </div>
-                    <div class="form-group" style="margin-bottom: 25px;">
-                        <label for="message" style="display: block; font-size: 14px; font-weight: 500; margin-bottom: 8px;">Message</label>
-                        <textarea id="message" required rows="5" style="width: 100%; padding: 12px; border: 2px solid var(--border-color); border-radius: var(--radius-sm); outline: none; font-family: inherit; font-size: 14px; resize: vertical;"></textarea>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" required rows="5" placeholder="Write your message..."></textarea>
                     </div>
                     
-                    <button type="submit" class="cta-btn" style="width: 100%; border: none; cursor: pointer; text-align: center;">Send Message</button>
+                    <button type="submit" class="cta-btn" style="width: 100%; cursor: pointer; text-align: center;">Send Message</button>
                 </form>
-                <div id="form-feedback" style="display: none; margin-top: 20px; padding: 15px; border-radius: var(--radius-sm); text-align: center; font-size: 14px;"></div>
+                <div id="form-feedback" style="display: none; margin-top: 18px; padding: 14px; border-radius: var(--radius-sm); text-align: center; font-size: 14px;"></div>
             </div>
         </div>
     </main>
@@ -182,13 +193,13 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 CookWithPrem — Made with ❤️ by <a href="/about">Prem Sagar Pandey</a> | <a href="https://www.instagram.com/premsagar__1/" target="_blank" style="color: #E1306C; font-weight: 500; text-decoration: none;">📸 Instagram</a></p>
+                <p>&copy; 2026 CookWithPrem — Made with ❤️ by <a href="/about">Prem Sagar Pandey</a> | <a href="https://www.instagram.com/premsagar__1/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
             </div>
         </div>
     </footer>
 
     <!-- App script (navbar toggle, scroll reveal) -->
-    <script src="js/app.js"></script>
+    <script src="js/app.js" defer></script>
 
     <!-- Form script -->
     <script>
